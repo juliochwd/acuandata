@@ -26,7 +26,7 @@ _X = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
 @pytest.fixture(autouse=True)
 def folder(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
-    monkeypatch.setenv(export.FOLDER_VARIABLE, str(tmp_path))
+    monkeypatch.setenv("ACUANDATA_OUTPUT_DIR", str(tmp_path))
     return tmp_path
 
 

@@ -17,12 +17,10 @@ from .models import Cell, SaveResult
 from .provenance import table_ris
 from .workbook import Sheet, workbook
 
-FOLDER_VARIABLE = "ACUANDATA_OUTPUT_DIR"
-
 
 def output_folder(folder: str | None) -> Path:
     """The folder to write to. A configured folder is a boundary, otherwise the home folder is."""
-    configured = os.environ.get(FOLDER_VARIABLE, "").strip()
+    configured = os.environ.get("ACUANDATA_OUTPUT_DIR", "").strip()
     if configured.startswith("${"):
         configured = ""
     boundary = Path(configured).expanduser().resolve() if configured else Path.home().resolve()

@@ -12,9 +12,8 @@
   "privacyPolicyUrl": "https://github.com/juliochwd/acuandata/blob/main/PRIVACY.md",
   "termsOfServiceUrl": "https://github.com/juliochwd/acuandata/blob/main/TERMS.md",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["indonesia", "statistics", "open-data", "research", "citations", "academic-writing"],
-  "network": { "hosts": ["webapi.bps.go.id"] },
   "userConfig": {
     "bps_api_key": {
       "type": "string",

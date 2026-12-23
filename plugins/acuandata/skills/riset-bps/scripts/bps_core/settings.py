@@ -9,10 +9,9 @@ from pathlib import Path
 
 from .errors import BpsError
 
-KEY_VARIABLE = "BPS_API_KEY"
 KEY_HELP = (
-    "Create a free key at https://webapi.bps.go.id/developer/ and give it to this program through the "
-    f"{KEY_VARIABLE} environment variable, the key field of the installed extension, or the file {{path}}. "
+    "Create a free key at https://webapi.bps.go.id/developer/ and give it to this program through the key "
+    "field of the installed plugin or extension, the BPS_API_KEY environment variable, or the file {path}. "
     "Never paste a key into a chat."
 )
 
@@ -36,14 +35,13 @@ def cache_dir() -> Path | None:
 
 
 def load_key() -> str:
-    """Return the API key from the environment, then from the private key file."""
-    key = os.environ.get(KEY_VARIABLE, "").strip()
-    # A host that has no value for a setting may pass the placeholder through unchanged.
-    if key.startswith("${"):
-        key = ""
+    """Return the API key from the plugin settings, else the environment, else the private key file."""
     path = key_file()
-    if not key and path.is_file():
-        key = path.read_text(encoding="utf-8").strip()
+    key = (
+        _given(os.environ.get("CLAUDE_PLUGIN_OPTION_BPS_API_KEY"))
+        or _given(os.environ.get("BPS_API_KEY"))
+        or (path.read_text(encoding="utf-8").strip() if path.is_file() else "")
+    )
     if not key:
         raise BpsError("auth", "No BPS API key is configured.", KEY_HELP.format(path=path))
     return _checked(key)
@@ -58,6 +56,12 @@ def save_key(key: str) -> Path:
     with os.fdopen(os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as file:
         file.write(key + "\n")
     return path
+
+
+def _given(value: str | None) -> str:
+    """The value, or "" when the application passed the placeholder of an empty setting through unchanged."""
+    value = (value or "").strip()
+    return "" if value.startswith("${") else value
 
 
 def _checked(key: str) -> str:

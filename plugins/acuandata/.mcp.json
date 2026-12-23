@@ -4,7 +4,7 @@
       "command": "python3",
       "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"],
       "env": {
-        "BPS_API_KEY": "${user_config.bps_api_key}"
+        "CLAUDE_PLUGIN_OPTION_BPS_API_KEY": "${user_config.bps_api_key}"
       }
     }
   }

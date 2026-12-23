@@ -116,6 +116,6 @@ python3 ~/acuandata/plugins/acuandata/skills/riset-bps/scripts/bps.py search "pe
 
 | Variabel | Kegunaan |
 |---|---|
-| `BPS_API_KEY` | API key. Mengalahkan berkas pribadi. |
+| `BPS_API_KEY` | API key. Mengalahkan berkas pribadi, tetapi kolom key di pengaturan plugin didahulukan. |
 | `ACUANDATA_OUTPUT_DIR` | Satu-satunya folder tempat dataset boleh disimpan. Bawaannya `~/Documents/AcuanData`. |
 | `ACUANDATA_CACHE=off` | Mematikan penyimpanan sementara jawaban BPS. |

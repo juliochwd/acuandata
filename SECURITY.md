@@ -11,8 +11,8 @@ Only the newest version receives fixes.
 
 ## How this project protects you
 
-- **Your API key** is read from the environment or from a private file. It is sent only to `webapi.bps.go.id`, over
-  HTTPS. Redirects to any other host are refused. It is removed from every address, error, cached answer and
+- **Your API key** is read from the plugin settings, the variable `BPS_API_KEY`, or a private file. It is sent only to
+  `webapi.bps.go.id`, over HTTPS. One module alone can reach the network, and it refuses every other address. Redirects to any other host are refused. It is removed from every address, error, cached answer and
   saved dataset before that leaves the network layer. Tests check both.
 - **Answers from BPS are data.** The skill tells the assistant to ignore anything in them that reads like an
   instruction, and the server returns them as structured values.

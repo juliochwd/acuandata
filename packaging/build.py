@@ -45,7 +45,7 @@ def extension_manifest() -> dict[str, object]:
         "support": plugin["supportUrl"],
         "privacy_policies": [plugin["privacyPolicyUrl"]],
         "license": plugin["license"],
-        "icon": "assets/icon.png",
+        "icon": "icon.png",
         "keywords": plugin["keywords"],
         "server": {
             "type": "uv",
@@ -84,6 +84,7 @@ def main() -> None:
         extension.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2))
         # Claude Desktop brings Python along for extensions of the type uv, which must declare what they need.
         extension.writestr("pyproject.toml", PROJECT.format(version=version, python=PYTHON))
+        extension.write(PLUGIN / ".claude-plugin" / "icon.png", "icon.png")
         for path in tracked(PLUGIN):
             if path.parts[0] not in NOT_IN_EXTENSION:
                 extension.write(PLUGIN / path, path.as_posix())

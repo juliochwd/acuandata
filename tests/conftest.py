@@ -10,7 +10,6 @@ from typing import Any
 
 import pytest
 
-from bps_core import settings
 from bps_core.client import HOST, BpsClient, http_get
 from bps_core.service import Service
 
@@ -58,7 +57,7 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 def replay(request: pytest.FixtureRequest, monkeypatch: pytest.MonkeyPatch) -> Replay:
     record = bool(request.config.getoption("--record"))
     if not record:
-        monkeypatch.setenv(settings.KEY_VARIABLE, TEST_KEY)
+        monkeypatch.setenv("BPS_API_KEY", TEST_KEY)
     return Replay(record)
 
 

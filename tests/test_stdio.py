@@ -207,7 +207,7 @@ def test_the_plugin_command_starts_a_server_that_explains_a_missing_key(tmp_path
     entry = json.loads((PLUGIN / ".mcp.json").read_text(encoding="utf-8"))["mcpServers"]["acuandata"]
     assert entry["command"] == "python3"
     arguments = [arg.replace("${CLAUDE_PLUGIN_ROOT}", str(PLUGIN)) for arg in entry["args"]]
-    unset = {"BPS_API_KEY": "${user_config.bps_api_key}", "XDG_CONFIG_HOME": str(tmp_path)}
+    unset = {**entry["env"], "BPS_API_KEY": "", "XDG_CONFIG_HOME": str(tmp_path)}
     process = subprocess.Popen(  # noqa: S603
         [sys.executable, *arguments],
         env={**os.environ, **unset, "ACUANDATA_CACHE": "off"},

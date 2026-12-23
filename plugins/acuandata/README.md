@@ -51,7 +51,7 @@ repository, this command writes that file without showing the key:
 python3 plugins/acuandata/skills/riset-bps/scripts/bps.py set-key
 ```
 
-If you leave the field in the plugin settings empty, the server uses that file too.
+If you leave the field in the plugin settings empty, the server looks in the same two places.
 
 ## What it contains
 

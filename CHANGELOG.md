@@ -14,6 +14,9 @@ This project follows [Semantic Versioning](https://semver.org/) and the format o
 - Text in a CSV file that Excel would run as a formula is saved as text. No label of BPS seen so far is of that kind.
 - When Python is missing, the skill makes the assistant say so, with the step for macOS, Windows or Linux.
 - The evaluation cases answer from recordings, so they need neither an API key nor a connection to BPS.
+- Claude Code hands the key of the plugin settings to the server as `CLAUDE_PLUGIN_OPTION_BPS_API_KEY`. `BPS_API_KEY` works
+  as before everywhere, and now also when the field in the plugin settings is empty.
+- The icon is in `.claude-plugin/`. The field `network` is gone from `plugin.json`, because the plugin directory refuses it.
 
 ## [0.1.0] - not released yet
 

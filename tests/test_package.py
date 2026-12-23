@@ -1,5 +1,6 @@
 """What people install: one version everywhere, no stray files, and the rules of the plugin directory."""
 
+import ast
 import json
 import re
 import subprocess
@@ -50,3 +51,27 @@ def test_every_recording_named_in_the_documents_exists() -> None:
     }
     assert named
     assert [name for name in sorted(named) if not (ROOT / "tests" / name).is_file()] == []
+
+
+def test_one_module_alone_can_reach_the_network() -> None:
+    able = {
+        "asyncio",
+        "ctypes",
+        "ftplib",
+        "http",
+        "requests",
+        "smtplib",
+        "socket",
+        "ssl",
+        "subprocess",
+        "webbrowser",
+    }
+    found = set()
+    for file in sorted(PLUGIN.rglob("*.py")):
+        for node in ast.walk(ast.parse(file.read_text(encoding="utf-8"))):
+            names = [alias.name for alias in node.names] if isinstance(node, ast.Import) else []
+            if isinstance(node, ast.ImportFrom) and node.module:
+                names = [node.module, *(f"{node.module}.{alias.name}" for alias in node.names)]
+            if any(name.split(".")[0] in able or name.startswith("urllib.request") for name in names):
+                found.add(file.name)
+    assert found == {"client.py"}

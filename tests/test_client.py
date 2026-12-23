@@ -48,7 +48,7 @@ class Script:
 
 @pytest.fixture(autouse=True)
 def key(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setenv(settings.KEY_VARIABLE, KEY)
+    monkeypatch.setenv("BPS_API_KEY", KEY)
 
 
 OK = answer({"status": "OK", "data": [{"page": 1, "pages": 1, "total": 1}, [1]]})
@@ -208,16 +208,33 @@ def test_failures_are_not_cached(tmp_path: Path) -> None:
 def test_missing_and_malformed_keys(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
     for value in ("", "${user_config.bps_api_key}"):
-        monkeypatch.setenv(settings.KEY_VARIABLE, value)
+        monkeypatch.setenv("CLAUDE_PLUGIN_OPTION_BPS_API_KEY", value)
+        monkeypatch.setenv("BPS_API_KEY", value)
         with pytest.raises(BpsError, match=r"webapi\.bps\.go\.id/developer"):
             client(Script()).get("/v1/api/x")
-    monkeypatch.setenv(settings.KEY_VARIABLE, "abc def")
+    monkeypatch.setenv("BPS_API_KEY", "abc def")
     with pytest.raises(BpsError) as caught:
         client(Script()).get("/v1/api/x")
     assert "abc def" not in str(caught.value)
-    monkeypatch.delenv(settings.KEY_VARIABLE)
+    monkeypatch.delenv("BPS_API_KEY")
     settings.key_file().parent.mkdir()
     settings.key_file().write_text("filekey\n")
+    assert settings.load_key() == "filekey"
+
+
+def test_the_plugin_setting_comes_before_the_environment_and_the_file(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
+    settings.save_key("filekey")
+    monkeypatch.setenv("BPS_API_KEY", "environmentkey")
+    monkeypatch.setenv("CLAUDE_PLUGIN_OPTION_BPS_API_KEY", "settingkey")
+    assert settings.load_key() == "settingkey"
+    # A setting left empty must not hide the key that Codex, OpenCode, Pi or Claude Desktop hand over.
+    for empty in ("", "${user_config.bps_api_key}"):
+        monkeypatch.setenv("CLAUDE_PLUGIN_OPTION_BPS_API_KEY", empty)
+        assert settings.load_key() == "environmentkey"
+    monkeypatch.delenv("BPS_API_KEY")
     assert settings.load_key() == "filekey"
 
 
@@ -225,7 +242,7 @@ def test_a_saved_key_is_private_and_replaces_the_old_one(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
-    monkeypatch.delenv(settings.KEY_VARIABLE)
+    monkeypatch.delenv("BPS_API_KEY")
     settings.save_key("first")
     path = settings.save_key(" second\n")
     assert settings.load_key() == "second"
@@ -283,16 +300,26 @@ def test_the_key_does_not_follow_a_redirect_to_another_host(monkeypatch: pytest.
     assert KEY not in str(caught.value)
 
 
-def test_only_the_bps_host_is_contacted() -> None:
+@pytest.mark.parametrize(
+    "address",
+    [
+        "https://webapi.bps.go.id.example.org/v1",
+        "https://webapi.bps.go.id@example.org/v1",
+        "https://webapi.bps.go.id:443@example.org/v1",
+        "http://webapi.bps.go.id/v1",
+        "https://www.bps.go.id/v1",
+    ],
+)
+def test_only_the_bps_host_is_contacted(address: str) -> None:
     with pytest.raises(ValueError, match="Only the BPS"):
-        network.http_get("https://webapi.bps.go.id.example.org/v1", {})
+        network.http_get(address, {})
 
 
 @pytest.mark.parametrize("folder", [".ssh", ".claude/skills", "Documents/.hidden", "../elsewhere", "/etc"])
 def test_datasets_stay_in_ordinary_folders(
     folder: str, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:
-    monkeypatch.setenv(export.FOLDER_VARIABLE, str(tmp_path))
+    monkeypatch.setenv("ACUANDATA_OUTPUT_DIR", str(tmp_path))
     with pytest.raises(BpsError) as caught:
         export.output_folder(folder)
     assert caught.value.kind == "invalid_folder"

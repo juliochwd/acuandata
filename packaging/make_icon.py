@@ -22,5 +22,5 @@ for left, top, color in ((232, 604, PAPER), (440, 476, PAPER), (648, 348, ACCENT
 for left in (232, 356):
     draw.ellipse(box(left, 236, left + 96, 332), fill=ACCENT)
     draw.polygon([box(left + 48, 236), box(left + 96, 284), box(left + 28, 408), box(left, 392)], fill=ACCENT)
-target = Path(__file__).parent.parent / "plugins" / "acuandata" / "assets" / "icon.png"
+target = Path(__file__).parent.parent / "plugins" / "acuandata" / ".claude-plugin" / "icon.png"
 image.resize((SIZE, SIZE), Image.Resampling.LANCZOS).save(target, optimize=True)
