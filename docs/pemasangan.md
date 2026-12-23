@@ -50,6 +50,13 @@ ada paket tambahan yang perlu dipasang.
   `python3: command not found`.
 - **Linux:** biasanya sudah ada.
 
+## Git
+
+Claude Code dan Codex memakai Git untuk mengambil AcuanData dari GitHub. Di Windows, Git tidak terpasang sejak awal. Tanpa Git,
+unduh [berkas zip repo ini](https://github.com/juliochwd/acuandata/archive/refs/heads/main.zip), ekstrak ke folder tetap, lalu pakai
+alamat folder itu sebagai pengganti `juliochwd/acuandata` pada perintah pemasangan. Apit alamat dengan tanda petik bila mengandung
+spasi.
+
 ## Codex dan ChatGPT desktop
 
 Keduanya memakai pengaturan yang sama. Dua perintah ini memasang server dan skill sekaligus:

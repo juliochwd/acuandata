@@ -35,14 +35,20 @@ from bps_core.ranking import LEVELS, ORDERS
 from bps_core.service import Service
 from bps_core.trade import GROUPS
 
+_WAIT = 600  # seconds for the person to find and paste the key
+_QUESTION = """\
+Tempelkan API key BPS Anda. Key hanya disimpan di komputer ini.
+
+Paste your BPS API key. It is stored on this computer only."""
 # AppleScript, because the Python of macOS has no window library that works.
-_KEY_WINDOW = """\
+_KEY_WINDOW = f"""\
 activate
-display dialog "Tempelkan API key BPS Anda. Key hanya disimpan di komputer ini." & return & return & \
-"Paste your BPS API key. It is stored on this computer only." \
-with title "AcuanData" default answer "" with hidden answer giving up after 600
+display dialog "{_QUESTION}" ¬
+    with title "AcuanData" default answer "" with hidden answer giving up after {_WAIT}
 text returned of result
 """
+_COMMAND = f'python3 "{Path(__file__).resolve()}" set-key'
+_OWN_TERMINAL = f"Ask the user to run this in their own terminal: {_COMMAND}"
 _REF = "ref from a search or browse result, e.g. var:3500:497, or a bps.go.id table address"
 
 
@@ -143,7 +149,8 @@ def _parser() -> argparse.ArgumentParser:
 
 def _typed_key() -> str:
     """The key as a person types it: in the terminal, or in a window when an AI agent runs this command."""
-    if sys.stdin.isatty():
+    # Both, because empty input counts as a terminal on Windows, while an agent always collects the output.
+    if sys.stdin.isatty() and sys.stdout.isatty():
         return getpass.getpass("BPS API key (hidden while typing): ")
     try:
         if sys.platform == "darwin":
@@ -152,32 +159,53 @@ def _typed_key() -> str:
             if run.returncode and "(-128)" not in run.stderr:  # -128: the person chose Cancel.
                 raise OSError(run.stderr.strip())
             return run.stdout
-        from tkinter import Tk, simpledialog
-
-        window = Tk()
+        return _window()
     except Exception as error:  # no tkinter, no screen, or a sandbox that forbids windows
-        raise BpsError(
-            "auth",
-            "No window could be opened to type the key in.",
-            f'Ask the user to run this in their own terminal: python3 "{Path(__file__).resolve()}" set-key',
-        ) from error
-    window.withdraw()
+        raise BpsError("auth", "No window could be opened to type the key in.", _OWN_TERMINAL) from error
+
+
+def _window() -> str:
+    """The window for Windows and Linux."""
+    import tkinter as tk
+
+    typed: list[str] = []
+    window = tk.Tk()
+    window.title("AcuanData")
+    window.resizable(False, False)
     window.attributes("-topmost", True)
-    question = "Tempelkan API key BPS Anda. Key hanya disimpan di komputer ini.\n\nPaste your BPS API key."
-    return simpledialog.askstring("AcuanData", question, show="*", parent=window) or ""
+    tk.Label(window, text=_QUESTION, justify="left", padx=24, pady=16).pack()
+    entry = tk.Entry(window, show="*", width=48)
+    entry.pack(padx=24)
+
+    def accept(_: object = None) -> None:
+        typed.append(entry.get())
+        window.destroy()
+
+    tk.Button(window, text="OK", width=12, command=accept).pack(pady=16)
+    window.bind("<Return>", accept)
+    window.bind("<Escape>", lambda _: window.destroy())
+    window.after(_WAIT * 1000, window.destroy)
+    entry.focus_force()
+    window.mainloop()
+    return "".join(typed)
 
 
 def _set_key() -> dict[str, str]:
-    settings.key_file().parent.mkdir(parents=True, exist_ok=True)  # Fails before the person types, not after.
+    path = settings.key_file()
+    path.parent.mkdir(parents=True, exist_ok=True)  # Fails before the person types, not after.
     key = _typed_key().strip()
     if not key:
-        raise BpsError("auth", "No key was entered, so nothing was saved.", "Run set-key again.")
+        hint = f"Run set-key again. If the user saw no window: {_OWN_TERMINAL}"
+        raise BpsError("auth", "No key was entered, so nothing was saved.", hint)
     accepted = "yes"
     try:
         BpsClient(load_key=lambda: settings.checked(key)).get("/v1/api/domain/type/all")
     except BpsError as error:
         if error.kind == "auth":
             raise BpsError("auth", f"{error.message} It was not saved.", error.hint) from None
+        if path.is_file():
+            problem = f"{error.message} The new key could not be checked, so the one stored before was kept."
+            raise BpsError(error.kind, problem, "Run set-key again later.") from None
         accepted = f"not known: {error.message}"
     return {"saved": str(settings.save_key(key)), "accepted_by_bps": accepted}
 

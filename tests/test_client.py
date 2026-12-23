@@ -247,23 +247,32 @@ def test_an_agent_can_ask_for_the_key_without_seeing_it(
     monkeypatch.delenv("BPS_API_KEY")
     monkeypatch.setattr("sys.stdin", io.StringIO("a key sent by the agent is not read"))
     monkeypatch.setattr("sys.argv", ["bps.py", "set-key"])
-    rejected = answer({"status": "Error", "message": "Invalid API Key"}, 401)
-    script = Script(OK, rejected)
+    script = Script()
     monkeypatch.setattr(
         bps, "BpsClient", lambda **options: BpsClient(transport=script, sleep=lambda _: None, **options)
     )
-    # Nothing typed, a good key, a key BPS rejects, and a key typed while BPS does not answer.
-    steps = (("", 1, "missing"), (KEY, 0, KEY), ("cutoff", 1, KEY), (KEY + "2", 0, KEY + "2"))
-    for typed, code, stored in steps:
-        if typed == KEY + "2":
-            script.answers = [answer("<html>", 503)] * 9
+    good, bad, down = (
+        OK,
+        answer({"status": "Error", "message": "Invalid API Key"}, 401),
+        answer("<html>", 503),
+    )
+    path = settings.key_file()
+    steps: tuple[tuple[str, Answer, str, str], ...] = (
+        ("", good, "nothing was saved", "missing"),
+        ("cutoff", bad, "rejected", "missing"),
+        ("untested", down, "not known", "untested"),
+        (KEY, good, '"accepted_by_bps":"yes"', KEY),
+        ("cutoff", bad, "rejected", KEY),
+        ("untested", down, "stored before was kept", KEY),
+    )
+    for typed, reply, said, stored in steps:
+        script.answers = [reply] * 9
         monkeypatch.setattr(bps, "_typed_key", lambda typed=typed: typed + "\n")
-        assert bps.main() == code
+        assert bps.main() == (0 if stored == typed else 1)
         shown = "".join(capsys.readouterr())
+        assert said in shown
         assert not typed or typed not in shown
-        path = settings.key_file()
         assert (path.read_text().strip() if path.is_file() else "missing") == stored
-    assert "not known" in shown
 
 
 def test_without_a_window_the_person_is_sent_to_a_terminal(
@@ -272,7 +281,10 @@ def test_without_a_window_the_person_is_sent_to_a_terminal(
     def forbidden(*_: object, **__: object) -> None:
         raise PermissionError("Operation not permitted")
 
-    monkeypatch.setattr("sys.stdin", io.StringIO())
+    # On Windows empty input says that it is a terminal, so only the output tells an agent from a person.
+    terminal = io.StringIO()
+    monkeypatch.setattr(terminal, "isatty", lambda: True, raising=False)
+    monkeypatch.setattr("sys.stdin", terminal)
     monkeypatch.setattr("sys.platform", "darwin")
     monkeypatch.setattr("subprocess.run", forbidden)
     monkeypatch.setattr("sys.argv", ["bps.py", "set-key"])

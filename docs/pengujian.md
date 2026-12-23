@@ -121,14 +121,28 @@ Claude Code. Satu lagi memasang di OpenCode, yang sudah berisi server MCP lain d
 - Server lain dan catatan pengguna tetap ada. OpenCode hanya merapikan susunan barisnya.
 - Pagar uji sengaja melarang jendela dibuka. Keduanya mengatakan sebabnya, lalu memberi satu perintah untuk Terminal.
 - Key uji yang salah dilaporkan sebagai ditolak BPS, dan pemasangan tidak dinyatakan berhasil. Dari percobaan ini `set-key` diubah:
-  key kini diperiksa ke BPS lebih dulu, dan yang ditolak tidak disimpan.
+  key kini diperiksa ke BPS lebih dulu, dan yang ditolak tidak disimpan. Bila BPS tidak dapat dihubungi, key lama tidak diganti.
 
 **Perintahnya saja.** Perintah dalam panduan dijalankan di Claude Code, Codex, OpenCode, dan Pi tanpa model AI. Dari keempat salinan yang
 terpasang, angka kemiskinan Jawa Timur terambil langsung dari BPS. Codex, OpenCode, dan Pi melaporkan servernya tersambung. Claude Code
-baru menjalankan server di folder yang sudah dipercaya pengguna, dan bagian itu tidak diulang di sini.
+baru menjalankan server di folder yang sudah dipercaya pengguna, dan bagian itu tidak diulang di sini. Pemasangan dari berkas zip, tanpa Git
+dan di folder yang namanya memuat spasi, juga berhasil di keempatnya, begitu pula penghapusannya di Claude Code, Codex, dan Pi.
 
-**Yang tidak dicoba:** kalimat tempel di dalam Codex, OpenCode, dan Pi sendiri, karena tidak ada kuota model saat pengujian; jendela key di
-Windows dan Linux; dan jalur Claude Desktop.
+**Jendela key di Windows dan Linux.** Auditor menduga jendelanya tidak muncul di Windows, dan percobaan di mesin Windows membenarkannya:
+perintahnya menunggu ketikan di terminal yang tidak terlihat. Sesudah diperbaiki, hasil dengan key palsu di mesin uji GitHub adalah:
+
+| Sistem | Dijalankan lewat | Hasil |
+|---|---|---|
+| Windows Server 2022 dan 2025 | cmd, PowerShell 5 dan 7, Git Bash, dan langsung, semuanya tersembunyi seperti cara agen | Jendela tampil paling depan. Key yang ditempel diperiksa ke BPS, ditolak, tidak disimpan, dan tidak tampil di keluaran |
+| Windows Server 2025, Python install manager | Sama | Sama |
+| Windows Server 2025 | Terminal sendiri | Key diminta di terminal dan tidak tampil saat diketik |
+| Ubuntu dengan layar | Seperti cara agen | Jendela tampil dan key diperiksa |
+| Ubuntu tanpa layar atau tanpa tkinter | Seperti cara agen | Agen diminta memberi pengguna satu perintah untuk terminalnya sendiri |
+
+Sejak itu, tes otomatis membuka jendela ini di Windows pada setiap perubahan.
+
+**Yang tidak dicoba:** kalimat tempel di dalam Codex, OpenCode, dan Pi sendiri, karena tidak ada kuota model saat pengujian; pemasangan
+lengkap di Windows dan Linux; dan jalur Claude Desktop.
 
 ## Pertanyaan jebakan, dengan dan tanpa AcuanData
 

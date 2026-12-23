@@ -45,7 +45,12 @@ python3 --version
 
 ## 2. Install
 
-Every way ends with a folder that holds `server.py`. Remember its full path. It is called `PLUGIN` below.
+Every way ends with a folder that holds `server.py`. Below, `PLUGIN` stands for the full path of that folder and `HOME` for the full
+path of the person's home folder. Write both out, and keep the quotes, because names of people can contain spaces.
+
+The commands for Claude Code and Codex need Git, which Windows does not bring. If `git --version` fails, do not make the person
+install it. Unpack <https://github.com/juliochwd/acuandata/archive/refs/heads/main.zip> to a folder that stays, such as
+`HOME/acuandata`, and give the full path of the folder that holds `README.md` in place of `juliochwd/acuandata`.
 
 ### Claude Code
 
@@ -70,25 +75,21 @@ The second command prints `PLUGIN` as `Installed plugin root`. If `codex` is not
 
 ### OpenCode and Pi
 
-Download AcuanData to a folder that stays, such as `acuandata` in the home folder. If that folder holds something else, choose
-another name.
+Download AcuanData to a folder that stays. If `HOME/acuandata` holds something else, choose another name.
 
 ```
-git clone --depth 1 https://github.com/juliochwd/acuandata ~/acuandata
+git clone --depth 1 https://github.com/juliochwd/acuandata "HOME/acuandata"
 ```
 
-Without git, unpack <https://github.com/juliochwd/acuandata/archive/refs/heads/main.zip> there. `PLUGIN` is
-`plugins/acuandata` inside it.
+Without Git, unpack the zip file named above. `PLUGIN` is the folder `plugins/acuandata` inside the download.
 
-Copy the folder `PLUGIN/skills/riset-bps` to `.agents/skills/riset-bps` in the home folder, where both applications look for
-skills. Then add the server, with the full path instead of `PLUGIN`:
+Copy the folder `PLUGIN/skills/riset-bps` to `HOME/.agents/skills/riset-bps`, where both applications look for skills. Then add
+the server. Run only the line of the application you are in:
 
 ```
-opencode mcp add acuandata --global -- python3 PLUGIN/server.py
-pi mcp add acuandata -- python3 PLUGIN/server.py
+opencode mcp add acuandata --global -- python3 "PLUGIN/server.py"
+pi mcp add acuandata -- python3 "PLUGIN/server.py"
 ```
-
-Run only the line of the application you are in.
 
 ### Claude Desktop
 
@@ -104,14 +105,14 @@ Then ask the person to start a new conversation with the question in step 4.
 
 ### Other applications
 
-Download AcuanData as for OpenCode, and add a local MCP server (stdio) named `acuandata` that runs `python3 PLUGIN/server.py`, in
+Download AcuanData as for OpenCode, and add a local MCP server (stdio) named `acuandata` that runs `python3 "PLUGIN/server.py"`, in
 the way the application describes. If it reads skills, add `PLUGIN/skills/riset-bps`. Tell the person that this
 application has not been tested. If it knows no MCP servers, the script in the skill does the same work:
-`python3 PLUGIN/skills/riset-bps/scripts/bps.py --help`.
+`python3 "PLUGIN/skills/riset-bps/scripts/bps.py" --help`.
 
 ## 3. The API key
 
-If `~/.config/acuandata/bps_api_key` exists already (check that it is there, do not read it), go to step 4.
+If `HOME/.config/acuandata/bps_api_key` exists already (check that it is there, do not read it), go to step 4.
 
 If the person has no key yet, they register one application at <https://webapi.bps.go.id/developer/>. It is free, and only they
 can do it. These entries fit: title `AcuanData`, address `https://github.com/juliochwd/acuandata`, type *Web Application*,
@@ -126,8 +127,8 @@ python3 "PLUGIN/skills/riset-bps/scripts/bps.py" set-key
 
 It checks the key with BPS, saves it in that file, outside every project folder and readable only by the person, and prints
 where, never the key itself. It has worked when the output says `"accepted_by_bps": "yes"`. A key that BPS rejects is not saved: most
-often it was not copied completely. If no window can open, ask the person to run the same command in their own terminal. If
-your application blocks windows, the network or files outside the project, ask the person for permission through the application.
+often it was not copied completely. If no window can open, or the person sees none, ask them to run the same command in their own
+terminal, where typing stays hidden. If your application blocks windows, the network or files outside the project, ask the person for permission through the application.
 
 ## 4. Prove that it works
 
@@ -162,9 +163,14 @@ table, the unit, the BPS link and the access date:
 
 | | Update | Remove |
 |---|---|---|
-| Claude Code | `claude plugin update acuandata@acuandata` | `claude plugin uninstall acuandata@acuandata` |
-| Codex | `codex plugin marketplace upgrade acuandata`, then `codex plugin add acuandata@acuandata` | `codex plugin remove acuandata@acuandata` |
-| OpenCode | `git -C ~/acuandata pull`, then copy the skill again | Remove `acuandata` from the settings file it was added to |
-| Pi | As for OpenCode | `pi mcp remove acuandata` |
+| Claude Code | `claude plugin update acuandata@acuandata` | `claude plugin uninstall acuandata@acuandata`, then `claude plugin marketplace remove acuandata` |
+| Codex | `codex plugin marketplace upgrade acuandata`, then `codex plugin add acuandata@acuandata` | `codex plugin remove acuandata@acuandata`, then `codex plugin marketplace remove acuandata` |
+| OpenCode | `git -C "HOME/acuandata" pull`, then copy the skill again | Take `acuandata` out of the settings file it was added to, then see below |
+| Pi | As for OpenCode | `pi mcp remove acuandata`, then see below |
 
-The key is the file `~/.config/acuandata/bps_api_key`. Ask before you delete it.
+An installation from the zip file is updated by unpacking a new one in the same place.
+
+For OpenCode and Pi, removing also means deleting the folders `HOME/.agents/skills/riset-bps` and `HOME/acuandata`. First make sure
+that no other application still uses them.
+
+The key is the file `HOME/.config/acuandata/bps_api_key`. Name what you are about to delete, and ask before you do.
