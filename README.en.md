@@ -4,7 +4,27 @@
 language. The answer holds figures from the tables of Badan Pusat Statistik (BPS, Statistics Indonesia) with their unit,
 source link, access date and what to watch out for. No programming needed.
 
-[Example](#example) · [Get started](#get-started) · [Supported applications](#supported-applications) · [Bahasa Indonesia](README.md)
+[Get started](#get-started) · [Example](#example) · [Supported applications](#supported-applications) · [Bahasa Indonesia](README.md)
+
+## Get started
+
+Open an AI application on your computer (Claude Code, Codex, OpenCode or Pi), start a new conversation and paste this sentence:
+
+```
+Please install AcuanData in this application. Follow the instructions at https://raw.githubusercontent.com/juliochwd/acuandata/main/INSTALL_FOR_AGENTS.md. First explain what will be added, then wait for my approval.
+```
+
+The AI does the rest: it installs AcuanData, asks for your BPS API key in a small window (not in the conversation), and reads one
+figure to prove that it works. The key is free, at <https://webapi.bps.go.id/developer/>.
+
+In **Claude Desktop** the same sentence makes the AI guide you step by step. AcuanData cannot be used in a browser or on a phone.
+To install it yourself, see [Installation](#installation).
+
+> **This service uses the API of Badan Pusat Statistik (BPS).** AcuanData is a personal project. Its author is an
+> employee of BPS, but AcuanData is not an official BPS product, does not represent BPS, and is not endorsed by BPS or
+> Anthropic.
+
+**Status:** version 0.1.0, still being tested. See the [results per application](#supported-applications).
 
 ## Example
 
@@ -28,20 +48,6 @@ source link, access date and what to watch out for. No programming needed.
 
 Codex gave this answer with AcuanData on 23 December 2026; question and answer were in Indonesian and are translated and shortened
 here. The figures were compared with the BPS table; the column with the change is calculated.
-
-## Get started
-
-1. **Get your own BPS API key.** It is free, at <https://webapi.bps.go.id/developer/>. The
-   [plugin README](plugins/acuandata/README.md#what-you-need) shows how to fill in the form.
-2. **Install it in your AI application.** In Claude Code one line is enough, and it asks for the key:
-   `/plugin install acuandata --marketplace juliochwd/acuandata`. For other applications see [Installation](#installation).
-3. **Ask a question** like the one above.
-
-> **This service uses the API of Badan Pusat Statistik (BPS).** AcuanData is a personal project. Its author is an
-> employee of BPS, but AcuanData is not an official BPS product, does not represent BPS, and is not endorsed by BPS or
-> Anthropic.
-
-**Status:** version 0.1.0, still being tested. See the [results per application](#supported-applications).
 
 ## Why it is safe for scientific work
 
@@ -76,11 +82,14 @@ Windows, install the [Python install manager](https://www.python.org/downloads/w
 /plugin install acuandata --marketplace juliochwd/acuandata
 ```
 
-**Claude Desktop:** no terminal and no Python needed. Download the `.mcpb` file from the releases page (from the first
-release on), drag it onto the **Extensions** page in the settings, and enter the key.
+**Claude Desktop:** no terminal and no Python needed. Download the `.mcpb` file from the
+[releases page](https://github.com/juliochwd/acuandata/releases/latest), drag it onto the **Extensions** page in the settings, and enter the key.
 
-**Codex, ChatGPT desktop, OpenCode, Pi:** see [docs/pemasangan.md](docs/pemasangan.md) (in Indonesian; the commands are
-the same in any language).
+**Codex and ChatGPT desktop:** run `codex plugin marketplace add juliochwd/acuandata`, then
+`codex plugin add acuandata@acuandata`. How to store the key is in [docs/pemasangan.md](docs/pemasangan.md#menyimpan-key).
+
+**OpenCode and Pi:** see [docs/pemasangan.md](docs/pemasangan.md#opencode-dan-pi) (in Indonesian; the commands are the same in any
+language), or let your agent follow [INSTALL_FOR_AGENTS.md](INSTALL_FOR_AGENTS.md).
 
 ## Supported applications
 

@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import getpass
 import json
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
@@ -27,12 +28,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from bps_core import settings
 from bps_core.catalog import SEARCH_KINDS, TOPICS
+from bps_core.client import BpsClient
 from bps_core.dataset import Selection
 from bps_core.errors import BpsError
 from bps_core.ranking import LEVELS, ORDERS
 from bps_core.service import Service
 from bps_core.trade import GROUPS
 
+# AppleScript, because the Python of macOS has no window library that works.
+_KEY_WINDOW = """\
+activate
+display dialog "Tempelkan API key BPS Anda. Key hanya disimpan di komputer ini." & return & return & \
+"Paste your BPS API key. It is stored on this computer only." \
+with title "AcuanData" default answer "" with hidden answer giving up after 600
+text returned of result
+"""
 _REF = "ref from a search or browse result, e.g. var:3500:497, or a bps.go.id table address"
 
 
@@ -124,20 +134,64 @@ def _parser() -> argparse.ArgumentParser:
     )
     _selection_options(save)
 
-    commands.add_parser("set-key", help="store your BPS API key in a private file; typed text stays hidden")
+    commands.add_parser(
+        "set-key",
+        help="ask for your BPS API key, hidden, check it with BPS, and store it in a private file",
+    )
     return parser
 
 
+def _typed_key() -> str:
+    """The key as a person types it: in the terminal, or in a window when an AI agent runs this command."""
+    if sys.stdin.isatty():
+        return getpass.getpass("BPS API key (hidden while typing): ")
+    try:
+        if sys.platform == "darwin":
+            command = ["/usr/bin/osascript", "-e", _KEY_WINDOW]
+            run = subprocess.run(command, capture_output=True, text=True, check=False)  # noqa: S603
+            if run.returncode and "(-128)" not in run.stderr:  # -128: the person chose Cancel.
+                raise OSError(run.stderr.strip())
+            return run.stdout
+        from tkinter import Tk, simpledialog
+
+        window = Tk()
+    except Exception as error:  # no tkinter, no screen, or a sandbox that forbids windows
+        raise BpsError(
+            "auth",
+            "No window could be opened to type the key in.",
+            f'Ask the user to run this in their own terminal: python3 "{Path(__file__).resolve()}" set-key',
+        ) from error
+    window.withdraw()
+    window.attributes("-topmost", True)
+    question = "Tempelkan API key BPS Anda. Key hanya disimpan di komputer ini.\n\nPaste your BPS API key."
+    return simpledialog.askstring("AcuanData", question, show="*", parent=window) or ""
+
+
 def _set_key() -> dict[str, str]:
-    if not sys.stdin.isatty():
-        raise BpsError("auth", "set-key has to be run by a person in a terminal, so the key stays private.")
-    path = settings.save_key(getpass.getpass("BPS API key (hidden while typing): "))
-    return {"saved": str(path), "next_step": "Try: python3 bps.py lookup region Bandung"}
+    settings.key_file().parent.mkdir(parents=True, exist_ok=True)  # Fails before the person types, not after.
+    key = _typed_key().strip()
+    if not key:
+        raise BpsError("auth", "No key was entered, so nothing was saved.", "Run set-key again.")
+    accepted = "yes"
+    try:
+        BpsClient(load_key=lambda: settings.checked(key)).get("/v1/api/domain/type/all")
+    except BpsError as error:
+        if error.kind == "auth":
+            raise BpsError("auth", f"{error.message} It was not saved.", error.hint) from None
+        accepted = f"not known: {error.message}"
+    return {"saved": str(settings.save_key(key)), "accepted_by_bps": accepted}
 
 
 def _run(service: Service, args: argparse.Namespace) -> Any:
     if args.command == "set-key":
-        return _set_key()
+        try:
+            return _set_key()
+        except OSError as error:
+            raise BpsError(
+                "unexpected",
+                f"The key was not saved: {error}.",
+                "Allow this command to write that file, or let the user run it in their own terminal.",
+            ) from error
     if args.command == "search":
         return service.search(
             args.query, args.kind, args.region, args.page, args.released_from, args.released_to

@@ -45,8 +45,8 @@ If `${CLAUDE_SKILL_DIR}` is not filled in by your harness, use the folder that h
 | Write CSV, Excel, RIS citation and source record | `bps_save_dataset` | `save` |
 
 Both need the user's own BPS API key. The script takes it from `BPS_API_KEY` or the private key file; it does not see a
-key that was entered in the settings of a plugin. If none is set, the error says where it belongs. Never ask for the key in the
-chat and never print it.
+key that was entered in the settings of a plugin. If none is set, tell the user that a small window will ask for the key,
+then run `set-key` of the script. Never ask for the key in the chat and never print it.
 
 If there are no `bps_*` tools and the script fails because Python is missing (`command not found`, `not recognized`,
 `xcrun: error`, `xcode-select`, or a hint to the Microsoft Store), stop. Tell the user that AcuanData needs Python 3.9 or

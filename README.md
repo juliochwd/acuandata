@@ -4,7 +4,26 @@
 sehari-hari. Jawabannya membawa angka dari tabel BPS, satuan, tautan sumber, tanggal akses, dan hal yang perlu diwaspadai.
 Tidak perlu bisa memprogram.
 
-[Contoh](#contoh) · [Mulai](#mulai) · [Aplikasi yang didukung](#aplikasi-yang-didukung) · [English](README.en.md)
+[Mulai](#mulai) · [Contoh](#contoh) · [Aplikasi yang didukung](#aplikasi-yang-didukung) · [English](README.en.md)
+
+## Mulai
+
+Buka aplikasi AI di komputer Anda (Claude Code, Codex, OpenCode, atau Pi), mulai percakapan baru, lalu tempelkan kalimat ini:
+
+```
+Tolong pasang AcuanData di aplikasi ini. Ikuti petunjuk di https://raw.githubusercontent.com/juliochwd/acuandata/main/INSTALL_FOR_AGENTS.md. Jelaskan dulu apa yang akan ditambahkan, lalu tunggu persetujuan saya.
+```
+
+AI yang mengerjakan sisanya: memasang, meminta API key BPS lewat jendela kecil (bukan di percakapan), lalu mengambil satu
+angka untuk membuktikan bahwa semuanya berfungsi. Key itu gratis, dan [cara mendapatkannya](#api-key-bps) ada di bawah.
+
+Di **Claude Desktop** kalimat yang sama membuat AI memandu Anda langkah demi langkah. Di browser dan ponsel AcuanData tidak bisa
+dipakai. Bila ingin memasang sendiri, lihat [Pemasangan](#pemasangan).
+
+> **Layanan ini menggunakan API Badan Pusat Statistik (BPS).** AcuanData adalah proyek pribadi. Pembuatnya
+> pegawai BPS, tetapi AcuanData bukan produk resmi BPS, tidak mewakili BPS, dan tidak didukung oleh BPS atau Anthropic.
+
+**Status:** versi 0.1.0, masih diuji. Lihat [hasil uji per aplikasi](#aplikasi-yang-didukung).
 
 ## Contoh
 
@@ -37,19 +56,6 @@ Pertanyaan lain yang bisa dicoba:
 - Kabupaten atau kota mana yang persentase penduduk miskinnya paling tinggi? Simpan daftar lengkapnya untuk Excel.
 - Tampilkan nilai ekspor kopi Indonesia per bulan tahun 2025 beserta kode HS yang dipakai.
 - Periksa naskah artikel saya sebelum dikirim ke jurnal.
-
-## Mulai
-
-1. **Ambil API key BPS milik Anda sendiri.** Key itu gratis, di <https://webapi.bps.go.id/developer/>.
-   [Contoh isian formulirnya](#api-key-bps) ada di bawah.
-2. **Pasang di aplikasi AI Anda.** Untuk Claude Code cukup satu baris, dan key diminta saat pemasangan:
-   `/plugin install acuandata --marketplace juliochwd/acuandata`. Untuk aplikasi lain, ikuti [Pemasangan](#pemasangan).
-3. **Ajukan pertanyaan** seperti contoh di atas.
-
-> **Layanan ini menggunakan API Badan Pusat Statistik (BPS).** AcuanData adalah proyek pribadi. Pembuatnya
-> pegawai BPS, tetapi AcuanData bukan produk resmi BPS, tidak mewakili BPS, dan tidak didukung oleh BPS atau Anthropic.
-
-**Status:** versi 0.1.0, masih diuji. Lihat [hasil uji per aplikasi](#aplikasi-yang-didukung).
 
 ## Yang membuatnya aman untuk karya ilmiah
 
@@ -102,13 +108,22 @@ Isi key saat diminta. Server hanya memerlukan Python 3.9 atau lebih baru dan tid
 
 ### Claude Desktop
 
-Tidak perlu terminal dan tidak perlu memasang Python. Unduh berkas `.mcpb` dari halaman rilis (tersedia mulai rilis
-pertama), seret ke halaman **Extensions** di pengaturan, lalu isi key. Langkah lengkapnya, termasuk memasang panduan
+Tidak perlu terminal dan tidak perlu memasang Python. Unduh berkas `.mcpb` dari
+[halaman rilis](https://github.com/juliochwd/acuandata/releases/latest), seret ke halaman **Extensions** di pengaturan, lalu isi key. Langkah lengkapnya, termasuk memasang panduan
 risetnya, ada di [docs/pemasangan.md](docs/pemasangan.md#claude-desktop).
 
-### Codex, ChatGPT desktop, OpenCode, dan Pi
+### Codex dan ChatGPT desktop
 
-Langkahnya ada di [docs/pemasangan.md](docs/pemasangan.md#aplikasi-lain).
+```
+codex plugin marketplace add juliochwd/acuandata
+codex plugin add acuandata@acuandata
+```
+
+Python diperlukan seperti pada Claude Code. Cara menyimpan key ada di [docs/pemasangan.md](docs/pemasangan.md#menyimpan-key).
+
+### OpenCode dan Pi
+
+Langkahnya ada di [docs/pemasangan.md](docs/pemasangan.md#opencode-dan-pi).
 
 ## Aplikasi yang didukung
 

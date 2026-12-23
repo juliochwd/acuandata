@@ -48,7 +48,7 @@ Lalu daftarkan servernya. Di Claude Code:
 claude mcp add acuandata-library -- uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library serve
 ```
 
-Di aplikasi lain, pakai perintah yang sama dengan cara di [docs/pemasangan.md](../../docs/pemasangan.md#aplikasi-lain).
+Di aplikasi lain, pakai perintah yang sama dengan cara di [docs/pemasangan.md](../../docs/pemasangan.md#opencode-dan-pi).
 
 ## Pemakaian
 

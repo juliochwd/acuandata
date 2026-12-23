@@ -50,7 +50,7 @@ claude mcp add acuandata-library -- uv run --project ~/acuandata/extensions/libr
 ```
 
 In other applications, use the same command in the way shown in
-[docs/pemasangan.md](../../docs/pemasangan.md#aplikasi-lain) (in Indonesian).
+[docs/pemasangan.md](../../docs/pemasangan.md#opencode-dan-pi) (in Indonesian).
 
 ## Use
 

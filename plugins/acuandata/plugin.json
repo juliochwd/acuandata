@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "acuandata",
+  "version": "0.1.0",
+  "description": "Find, read and cite official Indonesian statistics from the BPS WebAPI for journal articles, theses and dissertations. Unofficial. Each user needs a free BPS API key.",
+  "author": { "name": "juliochwd", "url": "https://github.com/juliochwd" },
+  "homepage": "https://github.com/juliochwd/acuandata",
+  "repository": "https://github.com/juliochwd/acuandata",
+  "license": "MIT",
+  "keywords": ["indonesia", "statistics", "open-data", "research", "citations", "academic-writing"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AcuanData",
+        "shortDescription": "Official Indonesian statistics with sources and citations",
+        "category": "Research",
+        "privacyPolicyURL": "https://github.com/juliochwd/acuandata/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/juliochwd/acuandata/blob/main/TERMS.md"
+      }
+    }
+  }
+}

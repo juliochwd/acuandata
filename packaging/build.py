@@ -12,7 +12,7 @@ ROOT = Path(__file__).parent.parent
 PLUGIN = ROOT / "plugins" / "acuandata"
 SKILL = PLUGIN / "skills" / "riset-bps"
 DIST = ROOT / "dist"
-NOT_IN_EXTENSION = {".claude-plugin", ".mcp.json", "evals"}
+NOT_IN_EXTENSION = {".claude-plugin", ".mcp.json", "plugin.json", "mcp.json", "evals"}
 PYTHON = ">=3.9"
 PROJECT = """\
 [project]

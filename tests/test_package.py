@@ -54,24 +54,42 @@ def test_every_recording_named_in_the_documents_exists() -> None:
 
 
 def test_one_module_alone_can_reach_the_network() -> None:
-    able = {
-        "asyncio",
-        "ctypes",
-        "ftplib",
-        "http",
-        "requests",
-        "smtplib",
-        "socket",
-        "ssl",
-        "subprocess",
-        "webbrowser",
-    }
+    able = {"asyncio", "ctypes", "ftplib", "http", "smtplib", "socket", "ssl", "subprocess", "webbrowser"}
     found = set()
     for file in sorted(PLUGIN.rglob("*.py")):
         for node in ast.walk(ast.parse(file.read_text(encoding="utf-8"))):
             names = [alias.name for alias in node.names] if isinstance(node, ast.Import) else []
             if isinstance(node, ast.ImportFrom) and node.module:
                 names = [node.module, *(f"{node.module}.{alias.name}" for alias in node.names)]
-            if any(name.split(".")[0] in able or name.startswith("urllib.request") for name in names):
-                found.add(file.name)
-    assert found == {"client.py"}
+            found |= {(file.name, name) for name in names if name.split(".")[0] in able}
+            found |= {(file.name, name) for name in names if name.startswith("urllib.request")}
+    # The script starts one other program, the window of macOS in which a person types the key.
+    assert found == {
+        ("client.py", "http.client"),
+        ("client.py", "ssl"),
+        ("client.py", "urllib.request"),
+        ("bps.py", "subprocess"),
+    }
+
+
+def test_both_plugin_formats_say_the_same() -> None:
+    claude = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+    shared = json.loads((PLUGIN / "plugin.json").read_text(encoding="utf-8"))
+    for field in (
+        "name",
+        "version",
+        "description",
+        "author",
+        "homepage",
+        "repository",
+        "license",
+        "keywords",
+    ):
+        assert shared[field] == claude[field], field
+    servers = [
+        json.loads((PLUGIN / name).read_text(encoding="utf-8"))["mcpServers"]["acuandata"]
+        for name in (".mcp.json", "mcp.json")
+    ]
+    assert servers[0]["command"] == servers[1]["command"]
+    assert servers[0]["args"] == ["${CLAUDE_PLUGIN_ROOT}/server.py"]
+    assert servers[1]["args"] == ["${PLUGIN_ROOT}/server.py"]

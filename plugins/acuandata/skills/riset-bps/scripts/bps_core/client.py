@@ -112,12 +112,14 @@ class BpsClient:
         now: Callable[[], float] = time.time,
         sleep: Callable[[float], None] = time.sleep,
         stopped: Callable[[], bool] = lambda: False,
+        load_key: Callable[[], str] = settings.load_key,
     ) -> None:
         self._transport = transport
         self._cache = cache_dir
         self._now = now
         self._sleep = sleep
         self._stopped = stopped
+        self._load_key = load_key
         self._remaining: int | None = None
         self._sent: list[float] = []
         self._lock = threading.Lock()
@@ -139,7 +141,7 @@ class BpsClient:
         if cached is not None:
             return cached
 
-        key = settings.load_key()
+        key = self._load_key()
         headers = {"Accept": "application/json", "User-Agent": f"acuandata/{__version__}"}
         if token_service:
             headers["Token"] = key

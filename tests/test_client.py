@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import http.client
+import io
 import json
 import os
 import threading
@@ -14,6 +15,7 @@ from typing import Any
 
 import pytest
 
+import bps
 from bps_core import client as network
 from bps_core import export, settings
 from bps_core.client import BpsClient
@@ -236,6 +238,59 @@ def test_the_plugin_setting_comes_before_the_environment_and_the_file(
         assert settings.load_key() == "environmentkey"
     monkeypatch.delenv("BPS_API_KEY")
     assert settings.load_key() == "filekey"
+
+
+def test_an_agent_can_ask_for_the_key_without_seeing_it(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
+    monkeypatch.delenv("BPS_API_KEY")
+    monkeypatch.setattr("sys.stdin", io.StringIO("a key sent by the agent is not read"))
+    monkeypatch.setattr("sys.argv", ["bps.py", "set-key"])
+    rejected = answer({"status": "Error", "message": "Invalid API Key"}, 401)
+    script = Script(OK, rejected)
+    monkeypatch.setattr(
+        bps, "BpsClient", lambda **options: BpsClient(transport=script, sleep=lambda _: None, **options)
+    )
+    # Nothing typed, a good key, a key BPS rejects, and a key typed while BPS does not answer.
+    steps = (("", 1, "missing"), (KEY, 0, KEY), ("cutoff", 1, KEY), (KEY + "2", 0, KEY + "2"))
+    for typed, code, stored in steps:
+        if typed == KEY + "2":
+            script.answers = [answer("<html>", 503)] * 9
+        monkeypatch.setattr(bps, "_typed_key", lambda typed=typed: typed + "\n")
+        assert bps.main() == code
+        shown = "".join(capsys.readouterr())
+        assert not typed or typed not in shown
+        path = settings.key_file()
+        assert (path.read_text().strip() if path.is_file() else "missing") == stored
+    assert "not known" in shown
+
+
+def test_without_a_window_the_person_is_sent_to_a_terminal(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    def forbidden(*_: object, **__: object) -> None:
+        raise PermissionError("Operation not permitted")
+
+    monkeypatch.setattr("sys.stdin", io.StringIO())
+    monkeypatch.setattr("sys.platform", "darwin")
+    monkeypatch.setattr("subprocess.run", forbidden)
+    monkeypatch.setattr("sys.argv", ["bps.py", "set-key"])
+    assert bps.main() == 1
+    error = json.loads(capsys.readouterr().err)
+    assert "own terminal" in error["message"]
+    assert "set-key" in error["message"]
+
+
+def test_a_folder_that_cannot_be_written_is_reported_before_the_key_is_typed(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    (tmp_path / "file").write_text("")
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path / "file"))
+    monkeypatch.setattr(bps, "_typed_key", lambda: pytest.fail("asked for the key"))
+    monkeypatch.setattr("sys.argv", ["bps.py", "set-key"])
+    assert bps.main() == 1
+    assert "not saved" in json.loads(capsys.readouterr().err)["message"]
 
 
 def test_a_saved_key_is_private_and_replaces_the_old_one(

@@ -44,13 +44,13 @@ def load_key() -> str:
     )
     if not key:
         raise BpsError("auth", "No BPS API key is configured.", KEY_HELP.format(path=path))
-    return _checked(key)
+    return checked(key)
 
 
 def save_key(key: str) -> Path:
     """Write the key to the private key file, readable only by its owner."""
     path = key_file()
-    key = _checked(key.strip())
+    key = checked(key.strip())
     path.parent.mkdir(parents=True, exist_ok=True)
     path.unlink(missing_ok=True)
     with os.fdopen(os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as file:
@@ -64,7 +64,8 @@ def _given(value: str | None) -> str:
     return "" if value.startswith("${") else value
 
 
-def _checked(key: str) -> str:
+def checked(key: str) -> str:
+    """The key, unless it cannot be a key of BPS."""
     if not re.fullmatch(r"[A-Za-z0-9]+", key):
         raise BpsError(
             "auth",

@@ -42,10 +42,21 @@ Install it in Claude Code with one line:
 /plugin install acuandata --marketplace juliochwd/acuandata
 ```
 
+In Codex and the ChatGPT desktop app:
+
+```
+codex plugin marketplace add juliochwd/acuandata
+codex plugin add acuandata@acuandata
+```
+
+For OpenCode, Pi and Claude Desktop, or to let your AI agent do it, see
+[INSTALL_FOR_AGENTS.md](https://github.com/juliochwd/acuandata/blob/main/INSTALL_FOR_AGENTS.md).
+
 When you enable the plugin, Claude Code asks for the key and keeps it in its credential store. Only the server sees a key
 entered there. The script inside the skill, used where the server is not available, reads the environment variable
-`BPS_API_KEY` if you have set one, and otherwise the private file `~/.config/acuandata/bps_api_key`. In a copy of this
-repository, this command writes that file without showing the key:
+`BPS_API_KEY` if you have set one, and otherwise the private file `~/.config/acuandata/bps_api_key`. The assistant can write
+that file for you with the command below: it opens a small window for the key, so the key does not pass through the chat. In
+your own terminal the same command asks for the key without showing it:
 
 ```
 python3 plugins/acuandata/skills/riset-bps/scripts/bps.py set-key
