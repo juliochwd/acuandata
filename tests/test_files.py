@@ -140,3 +140,13 @@ def test_texts_that_would_damage_a_workbook_are_repaired() -> None:
     assert "A" not in rows[2] and len(str(rows[2]["B"])) < 32_767
     wide = workbook([Sheet("Lebar", [[str(number) for number in range(28)]], [10] * 28)])
     assert list(cells(wide)[0])[24:] == ["Y", "Z", "AA", "AB"]
+
+
+@pytest.mark.parametrize("text", ["=1+1", "+1", "@x"])
+def test_text_that_excel_would_run_is_saved_as_text(text: str) -> None:
+    assert export._csv_cell(text) == "'" + text
+
+
+@pytest.mark.parametrize("cell", ["-", "- Padi", "Jawa Timur", -9.5, 2025])
+def test_labels_and_figures_reach_the_csv_file_unchanged(cell: str | float) -> None:
+    assert export._csv_cell(cell) == cell
