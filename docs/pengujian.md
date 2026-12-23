@@ -27,7 +27,7 @@ Berkas ini mencatat apa yang sudah diuji, dengan cara apa, dan apa yang belum. U
 | Claude Code | 2.1.355 macOS, 2.1.357 Windows | Tersambung, 8 tool | Terbaca | 63 pertanyaan: 58 memakai skill dengan skripnya, 5 lewat server plugin |
 | Pi | 1.11.0, macOS | Tersambung, 8 tool | Belum diuji | Belum, karena belum ada model yang masuk |
 | ChatGPT desktop | | Memakai pengaturan yang sama dengan Codex | | Tampilan aplikasinya belum diuji |
-| Claude Desktop | | Berkas `.mcpb` lolos pemeriksaan format | Berkas zip lolos pemeriksaan format | Belum dipasang di aplikasi |
+| Claude Desktop | | Berkas `.mcpb` lolos pemeriksaan format, dan servernya menjawab dengan 8 tool di luar aplikasi | Berkas zip lolos pemeriksaan format | Belum dipasang di aplikasi |
 | Claude dan ChatGPT di browser atau ponsel | | Tidak didukung | | |
 
 Sebelas pertanyaan pertama memakai varian server dengan SDK MCP resmi, selebihnya varian tanpa paket tambahan. Keduanya
@@ -325,7 +325,8 @@ Yang sengaja tidak dikerjakan:
 
 ## Yang belum diuji
 
-- Pemasangan `.mcpb` dan zip skill di aplikasi Claude Desktop.
+- Pemasangan `.mcpb` dan zip skill di aplikasi Claude Desktop, dan percakapan di sana. Yang sudah diperiksa: server dalam paket itu,
+  dijalankan persis menurut manifesnya, mengurutkan data dan menyimpan dataset dengan benar.
 - Pemasangan dengan kalimat tempel di dalam Codex, OpenCode, dan Pi. Perintahnya sudah diuji, lihat
   [pemasangan oleh agen AI](#pemasangan-oleh-agen-ai).
 - API key yang diisi di pengaturan plugin Claude Code. Pada uji di atas kolom itu kosong, dan server membaca key dari berkas pribadi.
