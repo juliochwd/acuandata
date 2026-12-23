@@ -24,5 +24,5 @@ This project follows [Semantic Versioning](https://semver.org/) and the format o
 - Names are matched by whole words, and every reading that could surprise is named in a warning.
 - Saved datasets come as CSV and Excel files, with a citation in RIS format and a record of the source.
 - Claude Code plugin, Claude Desktop extension, and instructions for Codex, ChatGPT desktop, OpenCode and Pi.
-- Optional extension `extensions/library`: search in the text of BPS publications, built on LightRAG, with the free
-  Nemotron models at OpenRouter or a small model on your own computer.
+- Optional extension `extensions/library`: search in the text of BPS publications, built on LightRAG, with a
+  small model on your own computer or, if you choose them, the free Nemotron models at OpenRouter.

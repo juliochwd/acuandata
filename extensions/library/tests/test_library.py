@@ -337,19 +337,21 @@ def test_old_indexes_are_cleared(make: Make, tmp_path: Path, monkeypatch: pytest
     assert "newest" in names and len(names) == 2
 
 
-def test_openrouter_is_used_only_with_a_key_and_when_wanted(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-) -> None:
-    assert [name for _, name, _ in default_models(tmp_path).embedders] == ["local"]
-    monkeypatch.setenv("OPENROUTER_API_KEY", "sk-or-v1-abc")
-    models = default_models(tmp_path)
-    assert [name for _, name, _ in models.embedders] == ["nemotron", "local"]
-    assert models.reranker is not None
-    monkeypatch.setenv(library.MODELS_VARIABLE, "local")
-    assert default_models(tmp_path).reranker is None
-    monkeypatch.setenv(library.MODELS_VARIABLE, "other")
+def test_openrouter_is_used_only_by_choice(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def chosen(value: str) -> list[str]:
+        monkeypatch.setenv(library.MODELS_VARIABLE, value)
+        return [name for _, name, _ in default_models(tmp_path).embedders]
+
+    with pytest.raises(LibraryError, match="no OpenRouter key"):
+        chosen("nemotron")
+    monkeypatch.setenv("OPENROUTER_API_KEY", "sk-or-v1-abc")  # A key alone sends nothing.
+    for value in ("", "local", "${user_config.models}"):
+        assert chosen(value) == ["local"]
+        assert default_models(tmp_path).reranker is None
+    assert chosen("Nemotron") == ["nemotron", "local"]
+    assert default_models(tmp_path).reranker is not None
     with pytest.raises(LibraryError, match="unknown value"):
-        default_models(tmp_path)
+        chosen("other")
 
 
 def test_merge_prefers_what_several_lists_agree_on() -> None:

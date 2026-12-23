@@ -23,11 +23,10 @@ to check, which is read on your computer and not sent anywhere by AcuanData.
 | Answers from BPS, without your key | `~/.cache/acuandata`, on Windows `%LOCALAPPDATA%\acuandata` | Reused for up to seven days. Older files are removed at the next use, and the last ones stay until you delete them |
 | Datasets you save | `Documents/AcuanData` or the folder you choose | Until you delete them |
 
-**The optional library extension** (`extensions/library`) is separate and not installed with AcuanData. If you store an
-OpenRouter key for it, it sends your questions, the concept notes and the text of the publications you add to
+**The optional library extension** (`extensions/library`) is separate and not installed with AcuanData. It works on
+your computer. Only if you choose Nemotron with `ACUANDATA_LIBRARY_MODELS=nemotron`, it sends your questions, the concept notes and the text of the publications you add to
 `openrouter.ai`, which passes them to NVIDIA. For these free models NVIDIA logs the use and may use it to improve its products,
-so do not enter personal or confidential text. Without a key, or with `ACUANDATA_LIBRARY_MODELS=local`, this text stays on your
-computer. The local model is downloaded once from `huggingface.co`. The extension stores its files in
+so do not enter personal or confidential text. An OpenRouter key alone sends nothing. The local model is downloaded once from `huggingface.co`. The extension stores its files in
 `~/.local/share/acuandata/library` and `~/.cache/acuandata/library` until you delete them.
 
 **Your choices.** Set `ACUANDATA_CACHE=off` to store no answers. Delete the folders above at any time. Remove your key by
@@ -54,11 +53,11 @@ key di `~/.cache/acuandata` (di Windows `%LOCALAPPDATA%\acuandata`) dan dipakai 
 lebih tua dihapus saat pemakaian berikutnya, dan yang terakhir tetap ada sampai Anda menghapusnya. Dataset yang Anda simpan
 berada di `Documents/AcuanData` atau folder pilihan Anda.
 
-**Ekstensi pustaka** (`extensions/library`) bersifat pilihan dan tidak ikut terpasang bersama AcuanData. Bila Anda menyimpan key
-OpenRouter untuknya, ekstensi itu mengirim pertanyaan Anda, catatan konsep, dan teks publikasi yang Anda tambahkan ke
+**Ekstensi pustaka** (`extensions/library`) bersifat pilihan dan tidak ikut terpasang bersama AcuanData. Ekstensi ini bekerja di
+komputer Anda. Hanya bila Anda memilih Nemotron dengan `ACUANDATA_LIBRARY_MODELS=nemotron`, ekstensi itu mengirim pertanyaan Anda, catatan konsep, dan teks publikasi yang Anda tambahkan ke
 `openrouter.ai`, yang meneruskannya ke NVIDIA. Untuk model gratis ini NVIDIA mencatat pemakaian dan dapat memakainya untuk
-memperbaiki produknya, jadi jangan memasukkan teks pribadi atau rahasia. Tanpa key, atau dengan
-`ACUANDATA_LIBRARY_MODELS=local`, teks itu tetap di komputer Anda. Model lokal diunduh sekali dari `huggingface.co`. Berkasnya
+memperbaiki produknya, jadi jangan memasukkan teks pribadi atau rahasia. Key
+OpenRouter saja tidak mengirim apa pun. Model lokal diunduh sekali dari `huggingface.co`. Berkasnya
 tersimpan di `~/.local/share/acuandata/library` dan `~/.cache/acuandata/library` sampai Anda menghapusnya.
 
 **Pilihan Anda.** Atur `ACUANDATA_CACHE=off` agar jawaban tidak disimpan. Hapus folder di atas kapan saja. Hapus key dari

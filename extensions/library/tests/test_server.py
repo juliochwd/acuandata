@@ -115,6 +115,7 @@ def test_the_server_starts_without_model_key_or_network(knowledge: Path, tmp_pat
         "NO_PROXY": "",
         "no_proxy": "",
         "OPENROUTER_API_KEY": "sk-or-v1-not-a-real-key",
+        "ACUANDATA_LIBRARY_MODELS": "nemotron",
     }
     program = mcp.StdioServerParameters(
         command=sys.executable, args=["-m", "acuandata_library.cli", "serve"], env=environment

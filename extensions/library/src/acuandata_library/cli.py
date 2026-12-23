@@ -13,7 +13,7 @@ from typing import Any
 
 from . import __version__, openrouter, paths, publications, server
 from .errors import LibraryError
-from .library import LIMIT, Library
+from .library import LIMIT, MODELS_VARIABLE, Library
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -25,6 +25,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         if options.command == "key":
             print(f"Stored in {openrouter.save_key(getpass.getpass('OpenRouter key (not shown): '))}")
+            print(f"It is used only when {MODELS_VARIABLE} is set to nemotron.")
             return 0
         library = Library(paths.knowledge_dirs(), paths.data_dir(), paths.cache_dir())
         try:
@@ -58,7 +59,7 @@ def _ask_consent(pdf: Path) -> None:
             "Run this command yourself in a terminal, or let the assistant add the link from bps.go.id.",
         )
     print(
-        f"The text of {pdf.name} will be stored in the library. If an OpenRouter key is set, now or later, "
+        f"The text of {pdf.name} will be stored in the library. If you choose Nemotron, now or later, "
         "it is also sent to OpenRouter and NVIDIA, which may keep it. Add only publications of BPS, never a "
         "manuscript or anything private.",
         file=sys.stderr,

@@ -1,7 +1,7 @@
 """The library: knowledge files and publications, kept searchable while they change.
 
-Keyword search always works. The LightRAG index joins in with the best model that can be used at the moment:
-the free Nemotron models at OpenRouter when the user has a key, otherwise a small model on their own computer.
+Keyword search always works. The LightRAG index joins in with a small model on the computer of the user, so no
+text leaves it. Who chooses Nemotron at OpenRouter gets that first, and the small model when it fails.
 Every result says which way was used and what was missing.
 """
 
@@ -157,7 +157,11 @@ def _name(text: str) -> str:
 
 
 def default_models(cache: Path) -> Models:
-    """OpenRouter first when there is a key, then the model on this computer."""
+    """The model on this computer. Nemotron goes before it only when the user chose it.
+
+    A key alone is not a choice: many people have one in their environment for something else, and the free
+    models may keep what they are sent.
+    """
 
     def local() -> Embedder:
         folder = cache / "model"
@@ -167,11 +171,16 @@ def default_models(cache: Path) -> Models:
 
     on_this_computer = ("the model on this computer", "local", local)
     choice = os.environ.get(MODELS_VARIABLE, "").strip().lower()
-    if choice not in {"", "auto", "local"} and not choice.startswith("${"):
-        raise LibraryError(f"{MODELS_VARIABLE} has an unknown value.", "Use auto or local.")
-    key = None if choice == "local" else openrouter.load_key()
-    if not key:
+    if choice in {"", "local"} or choice.startswith("${"):
         return Models([on_this_computer])
+    if choice != "nemotron":
+        raise LibraryError(f"{MODELS_VARIABLE} has an unknown value.", "Use local or nemotron.")
+    key = openrouter.load_key()
+    if not key:
+        raise LibraryError(
+            f"{MODELS_VARIABLE} asks for Nemotron, but there is no OpenRouter key.",
+            "Store one with acuandata-library key, or remove the setting to use the model on this computer.",
+        )
     service = openrouter.OpenRouter(key)
     nemotron = ("Nemotron at OpenRouter", "nemotron", lambda: openrouter.NemotronEmbedder(service))
     return Models([nemotron, on_this_computer], service)

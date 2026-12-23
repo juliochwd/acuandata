@@ -23,15 +23,14 @@ works fully without it.
    RAG (retrieval-augmented generation): the assistant reads the relevant passages first and answers after that.
 3. Both results are merged. Notes and pages of publications are shown side by side.
 
-To compare meanings, a model turns text into a list of numbers. The models are used in this order:
+To compare meanings, a model turns text into a list of numbers:
 
-| Order | Model | Needs |
+| Model | Used | Needs |
 |---|---|---|
-| 1 | Nemotron 3.5 Embed 8B and Rerank 8B by NVIDIA, through OpenRouter | Your own OpenRouter key |
-| 2 | multilingual-e5-small on your computer | One download of 135 MB |
-| 3 | Keyword search only | Nothing |
+| multilingual-e5-small on your computer | Always, this is the default | One download of 135 MB |
+| Nemotron 3.5 Embed 8B and Rerank 8B by NVIDIA, through OpenRouter | When you choose it | An OpenRouter key and `ACUANDATA_LIBRARY_MODELS=nemotron` |
 
-When one way fails, the next one is used at once. Every result names the way it was made in `method`, and what was not
+When Nemotron fails, the model on your computer steps in. When that is missing too, keyword search still works. Every result names the way it was made in `method`, and what was not
 available in `warnings`. The index is built without a language model, so it costs no tokens.
 
 ## Installation
@@ -40,9 +39,6 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a cop
 `~/acuandata`.
 
 ```bash
-# Optional: store your OpenRouter key. What you type is not shown.
-uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library key
-
 # Download the model and prepare the index.
 uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library setup
 ```
@@ -70,7 +66,18 @@ computer can be added only from there, by you. The `add` command says where the 
 refuses to run without a terminal. The file must show the name of BPS and a catalogue or publication number on its first pages.
 A page number is the position in the PDF and can differ from the printed one.
 
-## OpenRouter: key, limits and privacy
+## Nemotron through OpenRouter (optional)
+
+Without this part no text leaves your computer, also when you already have an OpenRouter key for something else.
+
+Nemotron is not the default for two reasons. Its free service answered none of our requests on 23 December 2026 between 12:38
+and 15:35 UTC, and NVIDIA may keep the text it is sent. Its quality is not measured yet.
+
+To use it, store your key (what you type is not shown), and set `ACUANDATA_LIBRARY_MODELS=nemotron` for the server:
+
+```bash
+uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library key
+```
 
 - Every user brings their own key from <https://openrouter.ai/settings/keys>. It is read from `OPENROUTER_API_KEY` or
   `~/.config/acuandata/openrouter_api_key`, and sent to `openrouter.ai` only.
@@ -82,7 +89,6 @@ A page number is the position in the PDF and can differ from the printed one.
 - When the quota is used up, the model on your computer steps in until it is back.
 - **Your questions, the notes, and the text of the publications you add are sent to OpenRouter and NVIDIA.** For these free
   models NVIDIA logs the use and may use it to improve its products. Do not enter personal or confidential text.
-- To keep all text on your computer, set no key, or set `ACUANDATA_LIBRARY_MODELS=local`.
 
 ## Test results
 
@@ -128,7 +134,7 @@ text of publications belongs to BPS. Do not share that folder.
 | Variable | Purpose |
 |---|---|
 | `OPENROUTER_API_KEY` | OpenRouter key. Goes before the private file. |
-| `ACUANDATA_LIBRARY_MODELS` | `auto` (default), or `local` to use only the model on your computer |
+| `ACUANDATA_LIBRARY_MODELS` | `local` (default) for the model on your computer, or `nemotron` to try Nemotron first |
 | `ACUANDATA_KNOWLEDGE` | Other folders with Markdown notes, separated by `:` (Windows `;`) |
 
 ## License

@@ -23,15 +23,14 @@ sumbernya. AcuanData bekerja penuh tanpa ekstensi ini.
    disebut RAG (*retrieval-augmented generation*): AI membaca potongan teks yang relevan dulu, baru menjawab.
 3. Kedua hasil digabungkan. Catatan dan halaman publikasi ditampilkan berdampingan.
 
-Untuk membandingkan makna, teks diubah menjadi deretan angka oleh sebuah model. Model dipilih dengan urutan ini:
+Untuk membandingkan makna, teks diubah menjadi deretan angka oleh sebuah model:
 
-| Urutan | Model | Syarat |
+| Model | Dipakai bila | Syarat |
 |---|---|---|
-| 1 | Nemotron 3.5 Embed 8B dan Rerank 8B milik NVIDIA, lewat OpenRouter | API key OpenRouter milik Anda |
-| 2 | multilingual-e5-small di komputer Anda | Unduhan 135 MB, sekali saja |
-| 3 | Pencarian kata saja | Tidak ada |
+| multilingual-e5-small di komputer Anda | Selalu, ini bawaannya | Unduhan 135 MB, sekali saja |
+| Nemotron 3.5 Embed 8B dan Rerank 8B milik NVIDIA, lewat OpenRouter | Anda memilihnya | API key OpenRouter dan `ACUANDATA_LIBRARY_MODELS=nemotron` |
 
-Bila satu cara gagal, cara berikutnya langsung dipakai. Setiap hasil menyebut cara yang dipakai di `method` dan yang tidak
+Bila Nemotron gagal, model di komputer menggantikannya. Bila itu pun tidak ada, pencarian kata tetap berjalan. Setiap hasil menyebut cara yang dipakai di `method` dan yang tidak
 tersedia di `warnings`. Indeks dibuat tanpa model bahasa, jadi tidak ada biaya token.
 
 ## Pemasangan
@@ -39,9 +38,6 @@ tersedia di `warnings`. Indeks dibuat tanpa model bahasa, jadi tidak ada biaya t
 Siapkan [uv](https://docs.astral.sh/uv/getting-started/installation/) dan salinan repo ini, misalnya di `~/acuandata`.
 
 ```bash
-# Pilihan: simpan key OpenRouter. Ketikan tidak tampil di layar.
-uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library key
-
 # Unduh model dan siapkan indeks.
 uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library setup
 ```
@@ -72,7 +68,18 @@ terkirim, lalu menunggu jawaban Anda, dan menolak bila dijalankan tanpa terminal
 atau publikasi di halaman awalnya. Nomor halaman adalah urutan halaman di
 PDF, yang bisa berbeda dari nomor tercetak.
 
-## OpenRouter: key, batas, dan privasi
+## Nemotron lewat OpenRouter (pilihan)
+
+Tanpa bagian ini, tidak ada teks yang keluar dari komputer Anda, juga bila Anda sudah memiliki key OpenRouter untuk keperluan lain.
+
+Nemotron tidak menjadi bawaan karena dua alasan. Layanan gratisnya tidak menjawab satu pun permintaan kami pada 23 Desember 2026,
+antara pukul 12.38 dan 15.35 UTC. NVIDIA juga dapat menyimpan teks yang dikirim. Mutunya belum terukur.
+
+Untuk memakainya, simpan key Anda (ketikan tidak tampil di layar), lalu atur `ACUANDATA_LIBRARY_MODELS=nemotron` pada server:
+
+```bash
+uv run --project ~/acuandata/extensions/library --frozen --no-dev acuandata-library key
+```
 
 - Setiap pengguna memakai key sendiri dari <https://openrouter.ai/settings/keys>. Key dibaca dari `OPENROUTER_API_KEY` atau
   `~/.config/acuandata/openrouter_api_key`, dan hanya dikirim ke `openrouter.ai`.
@@ -84,7 +91,6 @@ PDF, yang bisa berbeda dari nomor tercetak.
 - Bila kuota habis, model di komputer Anda menggantikan sampai kuota pulih.
 - **Pertanyaan, catatan, dan teks publikasi yang Anda tambahkan dikirim ke OpenRouter dan NVIDIA.** Untuk model gratis ini,
   NVIDIA mencatat pemakaian dan dapat memakainya untuk memperbaiki produknya. Jangan memasukkan data pribadi atau rahasia.
-- Agar tidak ada teks yang keluar dari komputer, jangan pasang key atau atur `ACUANDATA_LIBRARY_MODELS=local`.
 
 ## Hasil uji
 
@@ -128,7 +134,7 @@ Teks publikasi adalah milik BPS. Jangan membagikan folder itu.
 | Variabel | Kegunaan |
 |---|---|
 | `OPENROUTER_API_KEY` | Key OpenRouter. Mengalahkan berkas pribadi. |
-| `ACUANDATA_LIBRARY_MODELS` | `auto` (bawaan) atau `local` untuk hanya memakai model di komputer |
+| `ACUANDATA_LIBRARY_MODELS` | `local` (bawaan) untuk model di komputer, atau `nemotron` untuk mendahulukan Nemotron |
 | `ACUANDATA_KNOWLEDGE` | Folder lain berisi catatan Markdown, dipisah `:` (Windows `;`) |
 
 ## Lisensi

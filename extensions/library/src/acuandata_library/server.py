@@ -109,7 +109,7 @@ def bps_add_publication(
 ) -> Annotated[CallToolResult, AddResult]:
     """Make the text of a BPS publication searchable, page by page. Tables in it are left out.
 
-    Only what bps.go.id itself offers can be added here. With an OpenRouter key the text is also sent to
+    Only what bps.go.id itself offers can be added here. If the user chose Nemotron, the text is also sent to
     OpenRouter to be indexed. For that reason a file on this computer is added by the user, in a terminal.
     """
     return _call(lambda: _add(download_url, title, citation, ref))

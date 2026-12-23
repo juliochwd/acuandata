@@ -11,8 +11,8 @@ asks for. "expect": "one" means that one of the concepts is enough, "all" that e
 - traps.json: questions with a wrong assumption in them, written with their answers by the authors of the
   knowledge files, who did not know this search. Only the keywords were added here.
 
-It uses the same models as the server: with an OpenRouter key about 500 requests for a first full run, so set
-ACUANDATA_LIBRARY_MODELS=local to stay on this computer. Exits with 1 when a result is below its floor.
+It uses the same models as the server. With ACUANDATA_LIBRARY_MODELS=nemotron a first full run takes about 500
+requests. Exits with 1 when a result is below its floor.
 """
 
 from __future__ import annotations
