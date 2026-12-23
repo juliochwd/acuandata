@@ -83,7 +83,7 @@ The [privacy policy](https://github.com/juliochwd/acuandata/blob/main/PRIVACY.md
 | Message or symptom | What to do |
 |---|---|
 | "No BPS API key is configured" | Enter the key in the plugin settings, or store it in the private file named above. |
-| The server does not start | Check that `python3 --version` in a terminal shows 3.9 or newer, then restart the app. |
+| The server does not start, or the assistant has no `bps_*` tools | Check that `python3 --version` in a terminal shows 3.9 or newer. If not, install Python as described above, then restart the app. Without Python the server cannot send a message of its own, so the skill makes the assistant explain this step. |
 | BPS rejects the key | Copy it again from the developer page. It has letters and digits only. |
 | "The BPS request limit for this key is used up" | Wait a minute. AcuanData sends at most 50 requests a minute. BPS sets its own limit and can change it; in December 2026 its answers named 60 a minute, 1,000 an hour and 10,000 a day. |
 | A year or region is empty | BPS has not published it. The answer names what is missing. |

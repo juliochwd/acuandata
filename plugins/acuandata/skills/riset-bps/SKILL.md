@@ -48,6 +48,16 @@ Both need the user's own BPS API key. The script takes it from `BPS_API_KEY` or 
 key that was entered in the settings of a plugin. If none is set, the error says where it belongs. Never ask for the key in the
 chat and never print it.
 
+If there are no `bps_*` tools and the script fails because Python is missing (`command not found`, `not recognized`,
+`xcrun: error`, `xcode-select`, or a hint to the Microsoft Store), stop. Tell the user that AcuanData needs Python 3.9 or
+newer, give the step for their system, and ask them to restart the application afterwards:
+
+- macOS: run `python3 --version` in Terminal and choose **Install** in the window that opens.
+- Windows: install the Python install manager from https://www.python.org/downloads/windows/.
+- Linux: install the package `python3`.
+
+Without access, name the table or page of BPS where the figure can be found, but give no figure from memory.
+
 ## Working order
 
 1. **Pin down the question.** Indicator, region and its level, period, frequency, and what one row of the analysis

@@ -11,6 +11,8 @@ This project follows [Semantic Versioning](https://semver.org/) and the format o
   and name the rows that are sums of others, such as a sector above its subsectors.
 - Looking up the code of "Kongo" warns that two countries have this name.
 - Text in a CSV file that Excel would run as a formula is saved as text. No label of BPS seen so far is of that kind.
+- When Python is missing, the skill makes the assistant say so, with the step for macOS, Windows or Linux.
+- The evaluation cases answer from recordings, so they need neither an API key nor a connection to BPS.
 
 ## [0.1.0] - not released yet
 

@@ -302,7 +302,9 @@ Yang sengaja tidak dikerjakan:
 - Pemasangan `.mcpb` dan zip skill di aplikasi Claude Desktop.
 - API key yang diisi di pengaturan plugin Claude Code. Pada uji di atas kolom itu kosong, dan server membaca key dari berkas pribadi.
   Yang sudah diperiksa: pengaturan itu tersimpan di penyimpanan rahasia, dan server mendahulukannya daripada berkas pribadi.
-- Kasus evaluasi di `plugins/acuandata/evals`. Formatnya sudah diperiksa, tetapi belum dijalankan dengan `claude plugin eval`.
+- Kasus evaluasi di `plugins/acuandata/evals` dengan `claude plugin eval`, karena perintah ini memerlukan akun Claude yang sudah masuk
+  di terminal. Yang sudah diperiksa: formatnya, dan rekaman jawabannya sama persis dengan jawaban server.
+- Percakapan nyata di komputer tanpa Python. Yang sudah diperiksa: bunyi pesan galatnya di macOS, dan panduan skill untuk keadaan itu.
 - Percakapan di Pi.
 - Tampilan ChatGPT desktop.
 - Windows selain sambungan servernya: pertanyaan nyata belum dicoba di sana. Python yang dipakai sudah terpasang di mesin uji.
