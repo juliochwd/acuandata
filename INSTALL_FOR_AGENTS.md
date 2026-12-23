@@ -137,9 +137,12 @@ Ask for one real figure:
 python3 "PLUGIN/skills/riset-bps/scripts/bps.py" get var:3500:497 --row "Jawa Timur"
 ```
 
-It works when the answer holds a value, the unit `Persen` and a `source` with an address at bps.go.id. A figure proves the key only
-together with the `"yes"` of step 3, because answers are stored for some days. Then check the connection: `opencode mcp list` or `pi mcp list` must show `acuandata` as connected. In Claude Code, `claude mcp list` shows it
-too, or says *Not checked* in a folder the person has not trusted, which is no failure. Codex shows it only in a new session.
+It works when the answer holds a value, the unit `Persen` and a `source` with an address at bps.go.id. A figure with
+`"from_cache": true` was stored earlier and does not prove the key; the `"yes"` of step 3 does.
+
+Then check the connection. `opencode mcp list` (repeat it after a few seconds if it is empty) or `pi mcp list` must show
+`acuandata` as connected. In Claude Code, `claude mcp list` shows it too, or says *Not checked* in a folder the person has not
+trusted, which is no failure. Codex shows it only in a new session.
 
 The new tools appear in a **new** conversation. Ask the person to open one and to send this question. Its answer should name the
 table, the unit, the BPS link and the access date:

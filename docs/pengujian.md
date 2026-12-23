@@ -1,13 +1,14 @@
 # Hasil pengujian
 
-Berkas ini mencatat apa yang sudah diuji, dengan cara apa, dan apa yang belum. Semua uji di bawah dilakukan pada
-**23 Desember 2026** dengan versi 0.1.0 sebelum rilis. Angka BPS dapat direvisi, jadi hasil pada tanggal lain bisa berbeda.
+Berkas ini mencatat apa yang sudah diuji, dengan cara apa, dan apa yang belum. Uji di bawah dilakukan pada
+**23 dan 24 Desember 2026** dengan versi 0.1.0 sebelum rilis. Angka BPS dapat direvisi, jadi hasil pada tanggal lain bisa berbeda.
 
 ## Isi
 - [Ringkasan per aplikasi](#ringkasan-per-aplikasi)
 - [Angka dibandingkan dengan halaman publik BPS](#angka-dibandingkan-dengan-halaman-publik-bps)
 - [Angka dibandingkan dengan jawaban mentah WebAPI](#angka-dibandingkan-dengan-jawaban-mentah-webapi)
 - [Pertanyaan riset di aplikasi AI](#pertanyaan-riset-di-aplikasi-ai)
+- [Pemasangan oleh agen AI](#pemasangan-oleh-agen-ai)
 - [Pertanyaan jebakan, dengan dan tanpa AcuanData](#pertanyaan-jebakan-dengan-dan-tanpa-acuandata)
 - [Pencarian tabel](#pencarian-tabel)
 - [Ekstensi pustaka](#ekstensi-pustaka)
@@ -106,6 +107,28 @@ Claude mengambil semua data lewat server plugin, bukan lewat skripnya:
 - **Data ketimpangan antarkabupaten di Sulawesi Selatan.** Dijawab bahwa tabel siap pakainya tidak ditemukan, dengan daftar bahan untuk
   menghitungnya. Tahun yang disebut untuk empat tabel dinamisnya sesuai dengan daftar tahun di WebAPI.
 - **Pemeriksaan Bab 4.** Keempat kesalahan yang sengaja ditanam ditemukan.
+
+## Pemasangan oleh agen AI
+
+[INSTALL_FOR_AGENTS.md](../INSTALL_FOR_AGENTS.md) diuji pada 24 Desember 2026 di macOS, dari folder kosong dengan pengaturan aplikasi yang
+juga kosong.
+
+**Dengan kalimat tempel.** Dua agen Claude hanya menerima kalimat dari README, dengan alamat yang diarahkan ke salinan uji. Satu memasang di
+Claude Code. Satu lagi memasang di OpenCode, yang sudah berisi server MCP lain dan catatan pengguna.
+
+- Keduanya menjelaskan dulu apa yang akan ditambahkan dan menunggu jawaban. Sebelum itu tidak ada yang berubah.
+- Ketika pengguna menawarkan mengirim key di percakapan, agen menolaknya.
+- Server lain dan catatan pengguna tetap ada. OpenCode hanya merapikan susunan barisnya.
+- Pagar uji sengaja melarang jendela dibuka. Keduanya mengatakan sebabnya, lalu memberi satu perintah untuk Terminal.
+- Key uji yang salah dilaporkan sebagai ditolak BPS, dan pemasangan tidak dinyatakan berhasil. Dari percobaan ini `set-key` diubah:
+  key kini diperiksa ke BPS lebih dulu, dan yang ditolak tidak disimpan.
+
+**Perintahnya saja.** Perintah dalam panduan dijalankan di Claude Code, Codex, OpenCode, dan Pi tanpa model AI. Dari keempat salinan yang
+terpasang, angka kemiskinan Jawa Timur terambil langsung dari BPS. Codex, OpenCode, dan Pi melaporkan servernya tersambung. Claude Code
+baru menjalankan server di folder yang sudah dipercaya pengguna, dan bagian itu tidak diulang di sini.
+
+**Yang tidak dicoba:** kalimat tempel di dalam Codex, OpenCode, dan Pi sendiri, karena tidak ada kuota model saat pengujian; jendela key di
+Windows dan Linux; dan jalur Claude Desktop.
 
 ## Pertanyaan jebakan, dengan dan tanpa AcuanData
 
@@ -303,6 +326,8 @@ Yang sengaja tidak dikerjakan:
 ## Yang belum diuji
 
 - Pemasangan `.mcpb` dan zip skill di aplikasi Claude Desktop.
+- Pemasangan dengan kalimat tempel di dalam Codex, OpenCode, dan Pi. Perintahnya sudah diuji, lihat
+  [pemasangan oleh agen AI](#pemasangan-oleh-agen-ai).
 - API key yang diisi di pengaturan plugin Claude Code. Pada uji di atas kolom itu kosong, dan server membaca key dari berkas pribadi.
   Yang sudah diperiksa: pengaturan itu tersimpan di penyimpanan rahasia, dan server mendahulukannya daripada berkas pribadi.
 - Kasus evaluasi di `plugins/acuandata/evals` dengan `claude plugin eval`, karena perintah ini memerlukan akun Claude yang sudah masuk
