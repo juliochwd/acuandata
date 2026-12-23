@@ -185,3 +185,46 @@ def test_rows_with_names_only_get_a_level(service: Service) -> None:
     assert left_out == [
         "Left out, because their level is not known: MEULABOH. Check whether they belong to it."
     ]
+
+
+def test_rows_that_are_no_regions_are_ranked_without_their_total(service: Service) -> None:
+    result = ranked(service, "var:0000:1070", sort="highest", start_year=2024, end_year=2024, limit=30)
+    names = [row[1] for row in result["rows"]]
+    assert names[:2] == ["I. Penerimaan Dalam Negeri", "1. Penerimaan Perpajakan"] and "Jumlah" not in names
+    text = result["warnings"][0]
+    assert "Left out as totals: Jumlah." in text and "none of them is a part of another" in text
+    sums = text.partition("Equal to the sum of rows beside them: ")[2]
+    assert sums.startswith("I. Penerimaan Dalam Negeri, 1. Penerimaan Perpajakan, a. Pajak Dalam Negeri,")
+    assert "Pajak Pertambahan Nilai" not in sums
+
+
+def test_a_category_for_all_others_is_no_rival_of_them(service: Service) -> None:
+    result = ranked(service, "var:0000:192", sort="highest", rows=("INDONESIA",), start_year=2026)
+    assert [row[2] for row in result["rows"]] == ["Perdesaan", "Perkotaan"]
+    assert "Left out as totals: Jumlah." in result["warnings"][0]
+
+
+@pytest.mark.parametrize(
+    ("label", "whole"),
+    [
+        *(
+            ("GRAND TOTAL", True),
+            ("TOTAL ASIA (Excl.ASEAN)", True),
+            ("Umum", True),
+            ("Semua Pelanggan", True),
+        ),
+        *(("C. PRODUK DOMESTIK BRUTO", True), ("PDRB Tanpa Migas", True), ("Kota+Desa", True)),
+        *(("Perkotaan + Perdesaan", True), ("INDEKS UMUM (1+2+3)", True), ("Rata-Rata", True)),
+        *(("SMA umum", False), ("5.Total Ekspor", False), ("Umur 15+ tahun", False), ("25+", False)),
+        *(("Rata-Rata Lama Sekolah", False), ("Bank Umum", False), ("C. Industri Pengolahan", False)),
+    ],
+)
+def test_names_of_totals(label: str, whole: bool) -> None:
+    assert bool(ranking._WHOLE.match(label)) is whole
+
+
+def test_indonesia_is_a_country_among_countries(service: Service) -> None:
+    nation = regions.resolve(service.client, "Indonesia")
+    countries = {"1": "Malaysia", "4": "Indonesia", "9": "GRAND TOTAL"}
+    assert "4" not in ranking.totals(nation, countries, {})
+    assert "9" in ranking.totals(nation, {"1": "Jawa", "9": "Indonesia"}, {})

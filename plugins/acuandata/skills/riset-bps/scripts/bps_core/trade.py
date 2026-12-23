@@ -83,6 +83,11 @@ def official_name(text: str) -> str:
     return _COUNTRY_NAMES.get(text.strip().casefold(), text)
 
 
+def unclear_country(name: str) -> list[str]:
+    """A warning about a name that stands for two countries, although BPS writes it for only one."""
+    return [_TWO_CONGOS] if re.fullmatch(r"[ck]ongo", name.strip(), re.IGNORECASE) else []
+
+
 def _chosen(
     client: BpsClient, rows: list[Any], name: str, wanted: Sequence[str], what: str
 ) -> tuple[list[Any], list[str], list[str]]:
@@ -96,8 +101,8 @@ def _chosen(
         asked = official_name(text) if name == "country" else text
         if not full_label(labels, asked):
             _refuse_absent(client, labels, name, asked, what)
-        if name == "country" and re.fullmatch(r"[ck]ongo", asked.strip(), re.IGNORECASE):
-            warnings.append(_TWO_CONGOS)
+        if name == "country":
+            warnings += unclear_country(asked)
         matches = choose(labels, [asked], name, warnings) or set()
         names += [value for value, _ in labels if value in matches]
     names = list(dict.fromkeys(names))

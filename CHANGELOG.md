@@ -3,6 +3,15 @@
 This project follows [Semantic Versioning](https://semver.org/) and the format of
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Rankings also leave out totals where the rows are no regions, such as GRAND TOTAL, PDRB, Umum, or Tahunan among months,
+  and name the rows that are sums of others, such as a sector above its subsectors.
+- Looking up the code of "Kongo" warns that two countries have this name.
+- Text in a CSV file that Excel would run as a formula is saved as text. No label of BPS seen so far is of that kind.
+
 ## [0.1.0] - not released yet
 
 ### Added

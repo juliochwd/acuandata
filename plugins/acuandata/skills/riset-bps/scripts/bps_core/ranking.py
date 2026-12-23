@@ -26,6 +26,13 @@ _TIER_NAMES = ("Indonesia", "provinces", "regencies or cities", "districts")
 _INDONESIA = "9999"
 _JAKARTA = "3100"
 _NATION = ("indonesia", "nasional")
+# Names that BPS gives to a row, category or period that holds all the others.
+_WHOLE = re.compile(
+    r"(sub ?|grand )?(jumlah|total)\b|(seluruh|semua|umum|indeks umum)\b|(rata-?\s?rata|tahunan|setahun)$"
+    r"|([a-z]\.\s*)?(pdb|pdrb|produk domestik (regional )?bruto|nilai tambah bruto atas)\b"
+    r"|.*[a-z)]\s*\+\s*[a-z]",  # Perkotaan + Perdesaan
+    re.IGNORECASE,
+)
 
 
 def level_of(code: str) -> str | None:
@@ -102,7 +109,9 @@ def totals(region: Region, rows: Mapping[str, str], levels: Mapping[str, str]) -
     bare name is the total only in the last row, where BPS puts it.
     """
     tiers = Counter(_TIERS[level] for level in levels.values())
-    whole = {code for code, label in rows.items() if name_key(label) in {*_NATION, "provinsi"}} | {_INDONESIA}
+    # Where the rows are countries, Indonesia is one of them, and not the sum in the first or the last row.
+    named = rows if levels else [*list(rows)[:1], *list(rows)[-1:]]
+    whole = {code for code in named if name_key(rows[code]) in {*_NATION, "provinsi"}} | {_INDONESIA}
     if region.code != NATIONAL and tiers[1] == 1 and tiers[2]:
         whole |= {code for code, level in levels.items() if level == "province"}
     if tiers[_TIERS[region.level]] < 2:
@@ -242,10 +251,16 @@ def _once(dataset: Dataset, rows: list[list[Cell]], measure: int) -> tuple[list[
 def ranked(dataset: Dataset, order: str) -> Dataset:
     """All rows by their figure. Only rows that differ in one thing can be ranked, such as in the region."""
     measure = _measure(dataset)
-    whole = [row for row in dataset.rows if _is_whole(dataset, row)]
-    parts = [row for row in dataset.rows if not _is_whole(dataset, row)]
-    if not parts:
-        whole, parts = [], whole
+    parts = [row for row in dataset.rows if not _is_whole(dataset, row)] or dataset.rows
+    varying = [
+        place
+        for place, name in enumerate(dataset.columns)
+        if place not in (0, measure) and name != "rse" and len({row[place] for row in parts}) > 1
+    ]
+    named = {id(row): name for row in parts for place in varying if _WHOLE.match(name := str(row[place]))}
+    parts = [row for row in parts if id(row) not in named] or parts
+    kept = {id(row) for row in parts}
+    whole = dict.fromkeys(named.get(id(row), str(row[1])) for row in dataset.rows if id(row) not in kept)
     tiers = _tiers(dataset, parts)
     if len(tiers) > 1:
         raise BpsError(
@@ -267,12 +282,43 @@ def ranked(dataset: Dataset, order: str) -> Dataset:
     if repeated:
         text += f" Listed by BPS under an old and a new code, but counted once here: {repeated}."
     if whole:
-        text += f" Left out as totals: {_some(dict.fromkeys(str(row[1]) for row in whole))}."
+        text += f" Left out as totals: {_some(whole)}."
+    if 1 in varying and not dataset.levels:
+        text += " The level of these rows is not known, so check that none of them is a part of another."
+        sums = _sums([row for row in dataset.rows if id(row) in kept], measure)
+        if sums:
+            text += (
+                f" Equal to the sum of rows beside them: {_some(sums)}. Rank either the parts or the sums."
+            )
     return replace(
         dataset,
         rows=[*(row for _, row in figures), *empty],
         warnings=[text, *_namesakes(dataset, (row for _, row in figures)), *dataset.warnings],
     )
+
+
+def _sums(rows: list[list[Cell]], measure: int) -> list[str]:
+    """Rows that hold the sum of the rows just above or below them, as a sector does with its subsectors."""
+    found = set()
+    for order in (rows, rows[::-1]):
+        figures: list[float] = []  # Without the parts of the sums found so far.
+        for row in order:
+            value = row[measure]
+            if not isinstance(value, (int, float)) or value <= 0:
+                continue
+            unit = 10.0 ** -len(str(value).partition(".")[2])
+            total = 0.0
+            for count, figure in enumerate(reversed(figures), start=1):
+                total += figure
+                # Rounded parts miss their sum by half a unit each. Small numbers would match by chance.
+                if count > 1 and value > 100 * count * unit and abs(total - value) <= count * unit / 2:
+                    found.add(str(row[1]))
+                    del figures[-count:]
+                    break
+                if total > 2 * value:
+                    break
+            figures.append(value)
+    return [str(row[1]) for row in rows if str(row[1]) in found]
 
 
 def _measure(dataset: Dataset) -> int:

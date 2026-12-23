@@ -51,8 +51,15 @@ def _csv(dataset: Dataset) -> str:
     text = io.StringIO()
     writer = csv.writer(text, lineterminator="\n")
     writer.writerow(dataset.columns)
-    writer.writerows(["" if cell is None else cell for cell in row] for row in dataset.rows)
+    writer.writerows([_csv_cell(cell) for cell in row] for row in dataset.rows)
     return text.getvalue()
+
+
+def _csv_cell(cell: Cell) -> Cell:
+    """Excel runs text that starts with one of these signs as a formula. No label of BPS does."""
+    if isinstance(cell, str) and cell.startswith(("=", "+", "@", "\t", "\r")):
+        return "'" + cell
+    return "" if cell is None else cell
 
 
 def _file_stem(name: str) -> str:

@@ -479,7 +479,8 @@ def lookup(client: BpsClient, kind: str, text: str) -> ListResult:
         for code, row in {str(row["id"]): row for row in rows}.items()
         if needle in f"{row[kind]} | {row.get('prov') or ''}".casefold()
     ]
-    return _listing(items[:50], 1, 1, len(items), hint=None if items else _NOT_FOUND)
+    warnings = trade.unclear_country(text) if kind == "country" else []
+    return _listing(items[:50], 1, 1, len(items), warnings, hint=None if items else _NOT_FOUND)
 
 
 def _subject(client: BpsClient, text: str) -> str:

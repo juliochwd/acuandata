@@ -106,6 +106,8 @@ def test_a_place_or_a_year_does_not_hide_a_concept(service: Service) -> None:
 
 def test_countries_are_found_by_their_everyday_names(service: Service) -> None:
     assert [item["title"] for item in service.lookup("country", "Cina")["items"]] == ["TIONGKOK"]
+    congo = service.lookup("country", "Kongo")
+    assert len(congo["items"]) == 1 and "two countries of this name" in congo["warnings"][0]
 
 
 def test_table_addresses_work_as_refs(service: Service) -> None:
