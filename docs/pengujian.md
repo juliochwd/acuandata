@@ -250,6 +250,9 @@ Cara memeriksanya:
 - Tingkat wilayah dan baris jumlah diperiksa pada 357 tabel dinamis yang tersimpan.
 - 523 tabel yang tersimpan dibaca dan ditulis sebagai berkas Excel tanpa galat. Dari tabel itu terbentuk 211 peringkat, dan
   semuanya terurut benar serta hanya memuat tingkat wilayah yang diminta.
+- Sesudah versi 0.1.0 dibuka, 1.360 peringkat dari 414 tabel dibandingkan antara versi publik dan versi baru. Urutan baris yang ada
+  di keduanya tidak berubah. Setiap baris jumlah yang dikeluarkan disebutkan namanya, dan contoh auditor (`var:0000:1666`,
+  `var:0000:331`, `var:3200:777`) menjadi tes.
 - Isi berkas Excel dari enam jenis tabel dibaca dengan openpyxl dan pandas, dan semuanya sama dengan CSV-nya. Pratinjau macOS
   berbahasa Indonesia menampilkan 43,74. Berkas itu belum dibuka di Excel sendiri.
 - Berkas RIS dibaca dengan kode pengimpor milik Zotero. Judul, penerbit sebagai satu nama, tahun, tautan, dan tanggal aksesnya

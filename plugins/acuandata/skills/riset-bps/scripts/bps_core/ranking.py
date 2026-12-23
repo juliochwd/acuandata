@@ -26,12 +26,18 @@ _TIER_NAMES = ("Indonesia", "provinces", "regencies or cities", "districts")
 _INDONESIA = "9999"
 _JAKARTA = "3100"
 _NATION = ("indonesia", "nasional")
-# Names that BPS gives to a row, category or period that holds all the others.
-_WHOLE = re.compile(
-    r"(sub ?|grand )?(jumlah|total)\b|(seluruh|semua|umum|indeks umum)\b|(rata-?\s?rata|tahunan|setahun)$"
-    r"|([a-z]\.\s*)?(pdb|pdrb|produk domestik (regional )?bruto|nilai tambah bruto atas)\b"
-    r"|.*[a-z)]\s*\+\s*[a-z]",  # Perkotaan + Perdesaan
-    re.IGNORECASE,
+# Names that say by themselves that they hold all the others.
+_TOTAL = re.compile(r"(grand |sub ?)?(jumlah|total)( keseluruhan)?|jumlah ?/ ?total|total ?/ ?jumlah")
+_YEAR = re.compile(r"tahunan|setahun")
+_AVERAGE = ("rata-rata", "rata rata", "rata - rata")
+_PART_OF_YEAR = re.compile(r"(januari|triwulan|semester)\b")
+# Names beside "Jumlah" that show that it is a number there and not the sum.
+_RATE = re.compile(r"%|\b(persen|persentase|rasio|laju|rata-? ?rata)\b")
+# Names that often stand for a group or for all rows, but can also be a row like the others.
+_GROUP = re.compile(
+    r"(\w{1,3}[.)] ?)?((sub ?)?(jumlah|total)|grand total|semua|seluruh|indeks umum|umum( nasional)?$"
+    r"|rata-? ?rata$|nasional$|indonesia$"
+    r"|pdb|pdrb|produk domestik (regional )?bruto|nilai tambah bruto atas)\b"
 )
 
 
@@ -249,18 +255,20 @@ def _once(dataset: Dataset, rows: list[list[Cell]], measure: int) -> tuple[list[
 
 
 def ranked(dataset: Dataset, order: str) -> Dataset:
-    """All rows by their figure. Only rows that differ in one thing can be ranked, such as in the region."""
+    """All rows by their figure. Only rows that differ in one thing can be ranked, such as in the region.
+
+    A row is left out only if its name says that it holds the others. Everything left out is named, and rows
+    that are not clearly of the same kind as the others stay in and are named too.
+    """
     measure = _measure(dataset)
-    parts = [row for row in dataset.rows if not _is_whole(dataset, row)] or dataset.rows
-    varying = [
-        place
-        for place, name in enumerate(dataset.columns)
-        if place not in (0, measure) and name != "rse" and len({row[place] for row in parts}) > 1
-    ]
-    named = {id(row): name for row in parts for place in varying if _WHOLE.match(name := str(row[place]))}
-    parts = [row for row in parts if id(row) not in named] or parts
-    kept = {id(row) for row in parts}
-    whole = dict.fromkeys(named.get(id(row), str(row[1])) for row in dataset.rows if id(row) not in kept)
+    if dataset.levels:
+        whole = [row for row in dataset.rows if _is_whole(dataset, row) or _key(row[1]) in _AVERAGE]
+    else:  # Indonesia can be one of the countries.
+        whole = [row for row in dataset.rows if str(row[0]) in dataset.totals and _key(row[1]) not in _NATION]
+    left = {id(row) for row in whole}
+    parts = [row for row in dataset.rows if id(row) not in left]
+    if not parts:
+        whole, parts = [], dataset.rows
     tiers = _tiers(dataset, parts)
     if len(tiers) > 1:
         raise BpsError(
@@ -268,7 +276,15 @@ def ranked(dataset: Dataset, order: str) -> Dataset:
             f"The rows mix {_named(tiers)}, so a ranking would be wrong.",
             f"Set level to one of {', '.join(LEVELS)}.",
         )
-    _refuse_several_dimensions(dataset, parts, measure)
+    place = _only_difference(dataset, parts, measure)
+    out = [str(row[1]) for row in whole]
+    if place > 1 or not dataset.levels:
+        clear = _clear_totals({str(row[place]) for row in parts})
+        out += [str(row[place]) for row in parts if str(row[place]) in clear]
+        parts = [row for row in parts if str(row[place]) not in clear]
+    names = dict.fromkeys(str(row[place]) for row in parts)
+    unclear = [name for name in names if len(names) > 1 and _GROUP.match(_key(name))]
+    unknown = dict.fromkeys(str(row[1]) for row in parts if str(row[0]) not in dataset.levels)
     parts, repeated = _once(dataset, parts, measure)
     figures = [(float(value), row) for row in parts if isinstance(value := row[measure], (int, float))]
     figures.sort(key=lambda entry: entry[0], reverse=order == "highest")
@@ -281,15 +297,17 @@ def ranked(dataset: Dataset, order: str) -> Dataset:
         )
     if repeated:
         text += f" Listed by BPS under an old and a new code, but counted once here: {repeated}."
-    if whole:
-        text += f" Left out as totals: {_some(whole)}."
-    if 1 in varying and not dataset.levels:
-        text += " The level of these rows is not known, so check that none of them is a part of another."
-        sums = _sums([row for row in dataset.rows if id(row) in kept], measure)
-        if sums:
-            text += (
-                f" Equal to the sum of rows beside them: {_some(sums)}. Rank either the parts or the sums."
-            )
+    if out:
+        text += f" Left out as totals: {', '.join(dict.fromkeys(out))}."
+    if unclear:
+        text += f" Still in the list, but they may stand for several others: {_some(unclear)}."
+    if place == 1 and dataset.levels and unknown:
+        text += f" Their level is not known: {_some(unknown)}."
+    elif place == 1 and not dataset.levels:
+        text += (
+            " BPS can list a group beside its members here, such as ASEAN beside Malaysia or a sector above "
+            f"its subsectors. Check that the rows are of one kind before you name the {order}."
+        )
     return replace(
         dataset,
         rows=[*(row for _, row in figures), *empty],
@@ -297,28 +315,24 @@ def ranked(dataset: Dataset, order: str) -> Dataset:
     )
 
 
-def _sums(rows: list[list[Cell]], measure: int) -> list[str]:
-    """Rows that hold the sum of the rows just above or below them, as a sector does with its subsectors."""
-    found = set()
-    for order in (rows, rows[::-1]):
-        figures: list[float] = []  # Without the parts of the sums found so far.
-        for row in order:
-            value = row[measure]
-            if not isinstance(value, (int, float)) or value <= 0:
-                continue
-            unit = 10.0 ** -len(str(value).partition(".")[2])
-            total = 0.0
-            for count, figure in enumerate(reversed(figures), start=1):
-                total += figure
-                # Rounded parts miss their sum by half a unit each. Small numbers would match by chance.
-                if count > 1 and value > 100 * count * unit and abs(total - value) <= count * unit / 2:
-                    found.add(str(row[1]))
-                    del figures[-count:]
-                    break
-                if total > 2 * value:
-                    break
-            figures.append(value)
-    return [str(row[1]) for row in rows if str(row[1]) in found]
+def _key(name: Cell) -> str:
+    return " ".join(str(name).lower().split())
+
+
+def _clear_totals(names: Iterable[str]) -> set[str]:
+    """The names that say by themselves that they hold all the others. In doubt, none."""
+    keys = {name: _key(name) for name in names}
+    beside = set(keys.values())
+    months = any(_PART_OF_YEAR.match(key) for key in beside)
+    found = {
+        name
+        for name, key in keys.items()
+        if _TOTAL.fullmatch(key)
+        or (months and _YEAR.fullmatch(key))
+        or ("+" in key and {part.strip() for part in key.split("+")} <= beside)  # Perkotaan + Perdesaan
+    }
+    rest = [key for name, key in keys.items() if name not in found]
+    return found if len(rest) > 1 and not any(_RATE.search(key) for key in rest) else set()
 
 
 def _measure(dataset: Dataset) -> int:
@@ -338,7 +352,8 @@ def _measure(dataset: Dataset) -> int:
     return dataset.columns.index(dataset.measures[0])
 
 
-def _refuse_several_dimensions(dataset: Dataset, rows: list[list[Cell]], measure: int) -> None:
+def _only_difference(dataset: Dataset, rows: list[list[Cell]], measure: int) -> int:
+    """The one column in which the rows differ."""
     varying = {}
     for place, name in enumerate(dataset.columns):
         if place in (0, measure) or name == "rse":
@@ -348,14 +363,17 @@ def _refuse_several_dimensions(dataset: Dataset, rows: list[list[Cell]], measure
         else:
             labels = {row[place]: row[place] for row in rows}
         if len(labels) > 1:
-            varying[name] = labels.values()
+            varying[place] = labels.values()
     if len(varying) > 1:
-        shown = "; ".join(f"{name} ({_some(map(str, values))})" for name, values in varying.items())
+        shown = "; ".join(
+            f"{dataset.columns[place]} ({_some(map(str, values))})" for place, values in varying.items()
+        )
         raise BpsError(
             "invalid_request",
             f"The rows differ in more than one thing, so a ranking would mix them: {shown}.",
             "Choose one year with start_year and end_year, and one category and one period, or one row.",
         )
+    return next(iter(varying), 1)
 
 
 def _some(names: Iterable[str]) -> str:

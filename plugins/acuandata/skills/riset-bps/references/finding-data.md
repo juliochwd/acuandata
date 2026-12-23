@@ -76,8 +76,9 @@ is in them, check that against the question. If both readings are possible, ask,
   or `district`. Fix one year, and one category and period, so that rows differ in the region only. Mention the regions
   that a warning lists as left out or without a figure. Trade and static tables cannot be sorted this way.
 - Rows that are no regions, such as sectors, goods or countries, often hold groups and their parts in one list (ASEAN and
-  Malaysia, Industri Pengolahan and Industri Makanan). A warning names the rows that are sums of others. Decide which
-  rows are of one kind, and compare only those.
+  Malaysia, Industri Pengolahan and Industri Makanan). A ranking leaves out only a row whose name says that it is the total,
+  and names it. Rows that may stand for several others, such as PDRB or TOTAL AFRICA, stay in the list, and the warning
+  names them. Decide which rows are of one kind, and compare only those.
 - In national tables many regencies and cities of Papua stand under their old and their new code (9435 and 9606 are both
   Intan Jaya). A warning says so. Rankings count each region once; do the same in your own counts and averages.
 - `accessed_at` is when BPS gave the answer, also when it came from the local cache. Figures

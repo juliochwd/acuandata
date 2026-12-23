@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import replace
+
 import pytest
 
 from bps_core import ranking, regions
@@ -192,10 +194,51 @@ def test_rows_that_are_no_regions_are_ranked_without_their_total(service: Servic
     names = [row[1] for row in result["rows"]]
     assert names[:2] == ["I. Penerimaan Dalam Negeri", "1. Penerimaan Perpajakan"] and "Jumlah" not in names
     text = result["warnings"][0]
-    assert "Left out as totals: Jumlah." in text and "none of them is a part of another" in text
-    sums = text.partition("Equal to the sum of rows beside them: ")[2]
-    assert sums.startswith("I. Penerimaan Dalam Negeri, 1. Penerimaan Perpajakan, a. Pajak Dalam Negeri,")
-    assert "Pajak Pertambahan Nilai" not in sums
+    assert "Left out as totals: Jumlah. BPS can list a group beside its members" in text
+    assert "Check that the rows are of one kind before you name the highest." in text
+
+
+def test_the_area_of_a_table_without_levels_is_its_total(service: Service) -> None:
+    result = ranked(service, "var:3302:33", sort="highest", start_year=2025, categories=("Jumlah",))
+    assert "Kabupaten Banyumas" not in [row[1] for row in result["rows"]]
+    assert "Left out as totals: Kabupaten Banyumas." in result["warnings"][0]
+
+
+def test_rows_of_an_unknown_level_stay_and_are_named(service: Service) -> None:
+    chosen = Selection(2026, 2026, categories=("Jumlah",))
+    provinces = service.dataset("var:0000:192", chosen)
+    levels = {code: level for code, level in provinces.levels.items() if code != "5100"}
+    rows = [*provinces.rows, ["1", "RATA-RATA", *provinces.rows[0][2:]]]
+    result = ranking.ranked(replace(provinces, rows=rows, levels=levels), "lowest")
+    assert result.rows[0][1] == "BALI"
+    assert "Left out as totals: INDONESIA, RATA-RATA. Their level is not known: BALI." in result.warnings[0]
+
+
+def test_a_plus_sign_does_not_make_a_total(service: Service) -> None:
+    result = ranked(
+        service,
+        "var:0000:1666",
+        sort="highest",
+        start_year=2014,
+        end_year=2014,
+        periods=("Triwulan II",),
+        limit=30,
+    )
+    assert result["rows"][1][1] == "b. Belanja Pegawai + Penyusutan" and result["rows"][1][-1] == 6.3
+    assert "Left out" not in result["warnings"][0] and "may stand for" in result["warnings"][0]
+
+
+def test_equal_figures_do_not_make_a_total(service: Service) -> None:
+    result = ranked(service, "var:0000:331", sort="highest", start_year=2014, end_year=2014, limit=50)
+    assert result["rows"][0][1] == "Australia" and "Australia" not in result["warnings"][0]
+
+
+def test_a_number_beside_a_percentage_is_no_total(service: Service) -> None:
+    ages = "var:3200:777"
+    with pytest.raises(BpsError, match=r"category \(Jumlah PNS, Persentase PNS\)"):
+        ranked(service, ages, sort="highest", start_year=2022, end_year=2022)
+    result = ranked(service, ages, sort="highest", start_year=2022, end_year=2022, categories=("Jumlah PNS",))
+    assert result["total_rows"] == 12 and "Left out as totals: Jumlah." in result["warnings"][0]
 
 
 def test_a_category_for_all_others_is_no_rival_of_them(service: Service) -> None:
@@ -205,22 +248,41 @@ def test_a_category_for_all_others_is_no_rival_of_them(service: Service) -> None
 
 
 @pytest.mark.parametrize(
-    ("label", "whole"),
+    ("names", "clear"),
     [
-        *(
-            ("GRAND TOTAL", True),
-            ("TOTAL ASIA (Excl.ASEAN)", True),
-            ("Umum", True),
-            ("Semua Pelanggan", True),
-        ),
-        *(("C. PRODUK DOMESTIK BRUTO", True), ("PDRB Tanpa Migas", True), ("Kota+Desa", True)),
-        *(("Perkotaan + Perdesaan", True), ("INDEKS UMUM (1+2+3)", True), ("Rata-Rata", True)),
-        *(("SMA umum", False), ("5.Total Ekspor", False), ("Umur 15+ tahun", False), ("25+", False)),
-        *(("Rata-Rata Lama Sekolah", False), ("Bank Umum", False), ("C. Industri Pengolahan", False)),
+        (("GRAND TOTAL", "Malaysia", "A S E A N", "TOTAL ASIA (Excl.ASEAN)"), {"GRAND TOTAL"}),
+        (("Laki-laki", "Perempuan", "Laki-laki + Perempuan"), {"Laki-laki + Perempuan"}),
+        (("Kota", "Desa", "Kota+Desa"), {"Kota+Desa"}),
+        (("Laki-laki", "Perempuan", "Jumlah/Total"), {"Jumlah/Total"}),
+        (("Januari", "Februari", "Tahunan"), {"Tahunan"}),
+        # In doubt a name stays in the ranking.
+        (("Semusim", "Tahunan", "Lainnya"), set()),
+        (("Jumlah", "Persentase"), set()),
+        (("Laki-laki", "Jumlah"), set()),
+        (("Laki-laki", "Perempuan", "Jumlah", "Rasio Jenis Kelamin"), set()),
+        (("SMA", "Diploma + Universitas", "SMP"), set()),
+        (("Umum dan Agama", "Kejuruan", "Umum"), set()),
+        (("Jumlah Penduduk", "Luas Wilayah", "Total Fertility Rate"), set()),
+        (("PDB", "Produk Nasional Bruto", "Pendapatan Nasional"), set()),
+        (("Tertinggi", "Terendah", "Rata-rata"), set()),
     ],
 )
-def test_names_of_totals(label: str, whole: bool) -> None:
-    assert bool(ranking._WHOLE.match(label)) is whole
+def test_only_names_that_say_so_are_totals(names: tuple[str, ...], clear: set[str]) -> None:
+    assert ranking._clear_totals(names) == clear
+
+
+@pytest.mark.parametrize(
+    ("name", "unclear"),
+    [
+        *(("TOTAL ASIA (Excl.ASEAN)", True), ("5.Total Ekspor", True), ("Semua Pelanggan", True)),
+        *(("C. PRODUK DOMESTIK BRUTO", True), ("INDEKS UMUM (1+2+3)", True), ("Umum", True)),
+        *(("PDRB Tanpa Migas", True), ("Rata-Rata", True), ("INFLASI NASIONAL", False)),
+        *(("Umum dan Agama", False), ("Bank Umum", False), ("25+", False), ("Rata-Rata Lama Sekolah", False)),
+        *(("C. Industri Pengolahan", False), ("Pendapatan Nasional", False)),
+    ],
+)
+def test_names_that_may_stand_for_several_rows(name: str, unclear: bool) -> None:
+    assert bool(ranking._GROUP.match(ranking._key(name))) is unclear
 
 
 def test_indonesia_is_a_country_among_countries(service: Service) -> None:

@@ -7,8 +7,9 @@ This project follows [Semantic Versioning](https://semver.org/) and the format o
 
 ### Changed
 
-- Rankings also leave out totals where the rows are no regions, such as GRAND TOTAL, PDRB, Umum, or Tahunan among months,
-  and name the rows that are sums of others, such as a sector above its subsectors.
+- Rankings of rows that are no regions leave out only what is called a total, such as Jumlah, GRAND TOTAL, or Tahunan among
+  months, and always name it. A number such as "Jumlah Penduduk" stays in. Rows that may stand for several others, such as
+  PDRB or TOTAL AFRICA, are named in the warning, which also says that a group can stand beside its members.
 - Looking up the code of "Kongo" warns that two countries have this name.
 - Text in a CSV file that Excel would run as a formula is saved as text. No label of BPS seen so far is of that kind.
 - When Python is missing, the skill makes the assistant say so, with the step for macOS, Windows or Linux.
