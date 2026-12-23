@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "acuandata",
+  "displayName": "AcuanData",
+  "version": "0.1.0",
+  "description": "Find, read and cite official Indonesian statistics from the BPS WebAPI for journal articles, theses and dissertations. Unofficial. Each user needs a free BPS API key.",
+  "author": { "name": "juliochwd", "url": "https://github.com/juliochwd" },
+  "homepage": "https://github.com/juliochwd/acuandata",
+  "repository": "https://github.com/juliochwd/acuandata",
+  "documentationUrl": "https://github.com/juliochwd/acuandata#readme",
+  "supportUrl": "https://github.com/juliochwd/acuandata/issues",
+  "privacyPolicyUrl": "https://github.com/juliochwd/acuandata/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/juliochwd/acuandata/blob/main/TERMS.md",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": ["indonesia", "statistics", "open-data", "research", "citations", "academic-writing"],
+  "network": { "hosts": ["webapi.bps.go.id"] },
+  "userConfig": {
+    "bps_api_key": {
+      "type": "string",
+      "title": "BPS API key",
+      "description": "Your own free key. Register an application at https://webapi.bps.go.id/developer/ and copy its key.",
+      "sensitive": true,
+      "default": ""
+    }
+  }
+}

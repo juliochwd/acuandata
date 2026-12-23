@@ -1,0 +1,850 @@
+nama,satuan,tingkat,kegiatan,akses,id
+Anak yang Bekerja (10-12 tahun),orang,Nasional,,terbatas,ae22d71c-3da2-e0ce-6598-bedf1e99f0aa
+Andil Inflasi,Persen,"Kabupaten/Kota, Provinsi, dan Nasional/Indonesia",Survei Harga Konsumen di Indonesia,terbuka,f28922c4-0ff6-2ccf-3e09-701d0ca7fa3a
+Andil Inflasi Harga Perdagangan Besar,Persen,Nasional,Survei Harga Perdagangan Besar di Indonesia,terbuka,0eaf6211-fd49-2071-d9f0-f7b05f3273c4
+Andil Komoditas Ekspor,Persen,Nasional,Kompilasi Produk Administrasi Ekspor dan Impor,terbuka,dff65be6-ef84-1aa7-7809-dfa63d886b3b
+Andil Komoditas Impor,Persen,Nasional,Kompilasi Produk Administrasi Ekspor dan Impor,terbuka,6f4624e5-59e2-ce81-e052-ffcec8c1c47c
+Angka Anak Tidak Sekolah,persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,611bde2b-01ae-d6ab-aed5-b5f691834a04
+Angka Harapan Lama Sekolah (HLS),tahun,"nasional, provinsi, kabupaten/kota",Kompilasi Data Statistik Indeks Pembangunan Manusia,terbuka,f4602116-8194-bb0d-2956-06de9f77d3c8
+Angka Kelahiran Kasar (Crude Birth Rate/CBR),-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,94907c9c-0340-2223-9a34-000c37c7aec1
+Angka Kelahiran Kasar/Crude Birth Rate (CBR),kelahiran hidup perseribu penduduk,"nasional, provinsi",Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,af3ef26c-6d59-9110-4855-b3c52ff4d359
+Angka Kelahiran Spesifik/Age Specific Fertility Rate (ASFR),kelahiran perseribu perempuan,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,aac358d7-b8b9-77e8-a5d8-775462f8e5b4
+Angka Kelahiran Total (Total Fertility Rate/TFR),-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,ea492b18-30f9-c63a-2976-44eb04795318
+Angka Kelahiran Total - Total Fertility Rate (TFR),-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,cdab939a-4880-0276-7975-3562c1e0ab04
+Angka Kelahiran Total/Total Fertility Rate (TFR),kelahiran,kabupaten/kota,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,44490a9b-eb67-e8d3-c98a-16849981c978
+Angka Kematian Anak (AKA) - Child Mortality Rate (CMR),-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,c50d58a6-ce2c-bdd1-be88-4cf1a5e8a471
+Angka Kematian Anak/Child Mortality Rate (CMR),kematian perseribu kelahiran hidup,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,20e501e3-8480-e069-89fa-16e55175d81b
+Angka Kematian Balita (AKBa) - Under Five Mortality Rate,-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,5ef6bbef-4a5b-c83f-f884-b7d9f880bdb4
+Angka Kematian Balita (AKBa)/Under-Five Mortality Rate (U5MR),kematian perseribu anak,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,956d3e41-f8ff-1ef1-7d09-7f78643ef400
+Angka Kematian Bayi (AKB) - Infant Mortality Rate (IMR),Kematian Perseribu Kelahiran Hidup,"Nasional, Provinsi",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,ef3d75f5-c001-36bf-5135-4e79587faa1a
+Angka Kematian Bayi (AKB)/Infant Mortality Rate (IMR),kematian perseribu kelahiran hidup,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,af6acc6c-bcf4-23f8-ff2e-ca8884e7f35c
+Angka Kematian Bayi/AKB (Infant Mortality Rate/IMR),-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,dcf271eb-10bd-af33-c125-243c427470d5
+Angka Kematian Ibu (AKI)/Maternal Mortality Ratio (MMR),kematian perseratus ribu kelahiran hidup,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,8979d20e-05ea-247b-6d2f-64590b79dd55
+Angka Kematian Kasar (Crude Death Rate/CDR),-,Nasional,Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,2e4084d4-f7d2-d668-a4e4-3e09cdf60cfc
+Angka Kematian Kasar (Crude Death Rate/CDR),-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,3c8108ae-2b8b-6932-7234-228f344418e0
+Angka Kematian Kasar/Crude Death Rate (CDR),kematian perseribu penduduk,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,aeb06342-ae5a-6f60-56e0-481d1d90388d
+Angka Kematian menurut Kelompok Umur (Age Spesific Death Rate/ASDR),-,Nasional,Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,922642ad-29ce-4d91-7d84-1e938eac7abf
+Angka Kematian Neonatal,kematian perseribu kelahiran hidup,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,3a7fadaf-afe8-5e3b-f9bb-ada80e50a6d1
+Angka Kematian Neonatal (Neonatal Mortality Rate/NMR),-,Nasional,Long Form Sensus Penduduk 2020,terbuka,43e0412c-ca78-430c-4dc5-a1a640d33716
+Angka Kematian Spesifik - Age Spesific Death Rate/ASDR,-,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,0e43a290-0d87-e7ea-a27b-ab1384439aaa
+Angka Melek Huruf (AMH) Penduduk Berumur 15 Tahun Ke Atas,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,b18dee7d-2911-0269-5cd6-57923cfdb3a8
+Angka Migrasi Neto menurut Kelompok Umur (Age-spesific Net Migration Rate/ASNMR),-,"Nasional, Provinsi",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,ff462358-fadb-7400-5d6e-efc98076508c
+Angka Partisipasi Kasar (APK) Tingkat Perguruan Tinggi (PT),persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,dda57ba4-c690-a3ce-2182-edc2e8e31b65
+Angka Prevalensi Kontraseptif/Contraceptive Prevalence Rate (CPR),persen,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,df11b6b6-3326-8ce2-bfd2-c2334556789f
+Angka Produktivitas Tanaman Perkebunan,Kg/ hektar,Provinsi,,terbatas,0bb76afe-833c-8cfb-848f-5d57eb3f73b7
+Arus Migrasi Risen Antar Provinsi,Orang,Nasional,Long Form Sensus Penduduk 2020,terbuka,c5dee4f0-f492-8189-bca3-db3dea22c994
+Arus Migrasi Seumur Hidup Antar Provinsi,Orang,Nasional,Long Form Sensus Penduduk 2020,terbuka,424da3f3-212b-3233-1957-e53c4114cf93
+Banyaknya Pekerja Perusahaan Gas,orang,Nasional,Pencacahan Lengkap Perusahaan Gas Tahunan di Indonesia,terbuka,9c595d44-ea8e-9271-edc5-8d105ee0acf4
+Bobot kualitas komoditas beras,-,kabupaten/kota,,terbatas,5cdbc5e0-0d80-d2f5-20ac-485011a6e7cd
+Bobot kualitas komoditas spesifik,-,kabupaten/kota,,terbatas,59fbd60f-122b-dea1-3901-3c315d1a3a63
+Bobot pasar per kualitas dalam komoditas beras,-,kabupaten/kota,,terbatas,29e6c0cf-3b6b-c560-1024-0e20c8c98c53
+Borrowing,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,e02ee81c-c080-3b06-3c29-a232e6ef6bc6
+Current of Ratio Perusahaan,Persen,Nasional,Survei Statistik Keuangan Badan Usaha Milik Daerah (BUMD),terbuka,7f665867-ef32-9868-8173-655582401bf3
+Debt to Asset Ratio Perusahaan,Persen,Nasional,Survei Statistik Keuangan Badan Usaha Milik Daerah (BUMD),terbuka,2e72f4de-de2f-7eb2-df68-e6179d5dcb33
+Debt to Asset Ratio Perusahaan,Persen,Nasional,Kompilasi Data Statistik Keuangan Badan Usaha Milik Negara (BUMN),terbuka,5244a119-a2ec-cb4b-ab9d-a221273b3e04
+Debt to Equity Ratio Perusahaan,Persen,Nasional,Survei Statistik Keuangan Badan Usaha Milik Daerah (BUMD),terbuka,0f490c13-1c3b-8014-986e-aa0fb0dfba8a
+Derajat Desentralisasi,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,f8489130-7176-e878-d3c5-1aa0c6c15e2d
+Diagram Timbang,Persen,"Kabupaten/Kota, Provinsi, Nasional",Survei Biaya Hidup,terbuka,63cd4440-8702-e877-9a4f-9007ab3da2fc
+Diagram Timbang Indeks Harga Perdaganga Besar,Persen,Provinsi,,terbatas,b52e4feb-4078-b403-2353-885c8d4ece80
+Distribusi PDB Atas Dasar Harga Berlaku (Ekspor Impor),Persen,Nasional,Kompilasi Data Penyusunan Komponen Ekspor Impor Luar Negeri pada PDB Indonesia menurut Pengeluaran,terbuka,01ebfb85-7b5b-3448-25ae-2dd9f8a1cf96
+Distribusi PDB Triwulanan Atas Dasar Harga Berlaku,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,1e64d56f-c331-5b08-0d2a-0da41039f1ea
+Distribusi PDB Triwulanan Atas Dasar Harga Konstan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,bf20a915-8c64-c95f-fbc6-e5905691815f
+Distribusi Persentase Kunjungan Wisatawan,persen,Nasional,Kompilasi Data Statistik Wisatawan Mancanegara,terbuka,a8691a9d-78d6-8f95-9dbd-ebddd8533357
+Distribusi Persentase PDB,%,Nasional,,terbatas,7bac66a9-010b-608a-de02-b4c8d2de8fff
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB),Persen,Kabupaten/kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,5855a303-6ba0-0e34-e8e2-a9fc6541a043
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB),Persen,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,822d41ae-f5e1-148f-cb72-b981430eea02
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB),Persen,Provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,fe358d5f-f4f6-f267-b963-54a897113205
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Berlaku Jenis Pengeluaran,Persen,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB) Indonesia sisi Pengeluaran,terbuka,63a5b4ce-643b-d2c7-f578-d28e68fe0ba4
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB) menurut Kabupaten/Kota,Persen,kabupaten/kota,Kompilasi PDRB Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,42d98333-552e-73f1-f63c-0331aab2e57a
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB) menurut provinsi,Persen,Provinsi,,terbatas,67ced33f-ab15-1b9b-22fb-ecc18cc66ba0
+Distribusi Persentase Produk Domestik Regional Bruto (PDRB) menurut provinsi,Persen,provinsi,Kompilasi PDRB Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,dbb1e6d6-ed1f-5484-37da-f7f8c69dbcd8
+Distribusi Produk Domestik Bruto Triwulanan Atas Dasar Harga Berlaku,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,373f591c-8c6f-0283-08b8-00655c81c136
+Distribusi Produk Domestik Bruto Triwulanan Atas Dasar Harga Konstan,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,40bd3ddf-2116-9a2b-1cf0-742676628fab
+Efisiensi Usaha,Persen,Nasional,,terbatas,cfb45ecb-89f2-626c-a2f0-5e3c2deed136
+Ekspor,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,fb1b8efd-ae8f-8b52-17e3-00a692e212d9
+Ekspor dan Impor Atas Dasar Harga Berlaku,Miliar Rupiah,Nasional,Kompilasi Data Penyusunan Komponen Ekspor Impor Luar Negeri pada PDB Indonesia menurut Pengeluaran,terbuka,3d39af9d-adc6-a32d-732c-c162db6935e1
+Ekspor dan Impor Atas Dasar Harga Konstan,Miliar Rupiah,Nasional,Kompilasi Data Penyusunan Komponen Ekspor Impor Luar Negeri pada PDB Indonesia menurut Pengeluaran,terbuka,4f486bb7-5124-e822-ebe4-f42742acccff
+Gross profit margin (GPM),persen,Nasional,,terbatas,db504441-941f-9bc7-aedc-fe3edba1af9c
+Gross Value Added Tourism Industries / Nilai Tambah Bruto Industri Pariwisata (GVATI),Miliar Rupiah,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,6032b2e7-3f40-9b81-23e1-efd663884980
+Impor,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,c988c341-d1b4-f056-f25c-5a7cdd6b9437
+Indeks Aspek Kapasitas Lembaga Demokrasi,-,"Nasional, Pusat, Provinsi",Kompilasi Data Statistik Indeks Demokrasi Indonesia,terbuka,aa5b0de7-8753-c1c3-a6e8-a8d8d57edf1a
+Indeks Aspek Kebebasan,-,"Nasional, Pusat, Provinsi",Kompilasi Data Statistik Indeks Demokrasi Indonesia,terbuka,a49d7182-b3d3-03c7-5aec-20577a06f2d3
+Indeks Aspek Kesetaraan,-,"Nasional, Pusat, Provinsi",Kompilasi Data Statistik Indeks Demokrasi Indonesia,terbuka,eec32269-54b7-b8da-3db2-b1bfe9b65442
+Indeks Demokrasi Indonesia (IDI),-,"Nasional, Pusat, Provinsi",Kompilasi Data Statistik Indeks Demokrasi Indonesia,terbuka,c907597f-81e4-b004-dcc3-053b9a38e7b6
+Indeks Harga Ekspor,-,Nasional,,terbatas,6514429e-faa4-a36c-b05f-88513aa6f024
+Indeks Harga Ekspor,-,Nasional,,terbatas,8c41a4d6-8528-1cb9-416f-23b1daa402f3
+Indeks Harga Implisit Produk Domestik Bruto (PDB),-,Nasional,Kompilasi Data Produk Domestik Bruto (PDB) Indonesia sisi Pengeluaran,terbuka,b892f002-76dd-6906-c86e-2d74829e685a
+Indeks Harga Implisit Produk Domestik Regional Bruto (PDRB),-,provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,a3eb71e2-7195-76b2-9232-74f4b5634f65
+Indeks Harga Implisit Produk Domestik Regional Bruto (PDRB),-,kabupaten/kota,Kompilasi PDRB Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,38267ef8-100e-6915-20cb-9cbb0f5ff828
+Indeks Harga Implisit Produk Domestik Regional Bruto (PDRB) Menurut Lapangan Usaha,persen,provinsi,Kompilasi PDRB Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,f3639621-86e9-9c55-d6c5-8e686bc3180d
+Indeks Harga Impor,-,Nasional,,terbatas,7aed2d0d-3845-8617-2d40-9f9c7e505176
+Indeks Harga Impor,-,Nasional,Kompilasi Produk Administrasi Ekspor dan Impor,terbuka,f742a761-2b8b-968e-9d6e-bd969b910066
+Indeks Harga Konsumen,-,"Kabupaten/Kota, Provinsi, dan Nasional/Indonesia",Survei Harga Konsumen di Indonesia,terbuka,d568de59-cd83-b851-e5f8-e6f5c047f31f
+Indeks Harga Mesin Peralatan (IHMP),-,Nasional,,terbatas,4f721a07-6a06-02c5-5d51-b5a3945c6d16
+Indeks Harga Perdagangan Besar (IHPB),-,Nasional,Survei Harga Perdagangan Besar di Indonesia,terbuka,2af30e22-4d57-2351-5047-b129fbf9d538
+Indeks Harga Produsen,-,Nasional,Survei Harga Produsen di Indonesia,terbuka,d24e09af-67dd-0ede-9c97-751b773a5f00
+Indeks Harga Produsen Jasa Angkutan Penumpang,-,Nasional,Survei Harga Produsen Jasa,terbuka,f728f4b8-3113-0ade-aab8-0029c2b86247
+Indeks Harga Produsen Jasa Kesehatan,-,Nasional,Survei Harga Produsen Jasa,terbuka,f8ddab79-7d43-d998-f9b4-89255a7554a2
+Indeks Harga Produsen Jasa Pendidikan,-,Nasional,Survei Harga Produsen Jasa,terbuka,6efba398-e4a1-3667-74a1-4030264ab177
+Indeks Harga Produsen Jasa Pengadaan Listrik dan Gas,-,Nasional,Survei Harga Produsen Jasa,terbuka,49436c0e-1554-06c0-e69e-95f322780300
+Indeks Harga Produsen Jasa Pengelolaan Air,-,Nasional,Survei Harga Produsen Jasa,terbuka,0d3daabd-4a80-29c8-996b-7074ccc4853d
+Indeks Harga Produsen Jasa Penyediaan Akomodasi dan Makan Minum,-,Nasional,Survei Harga Produsen Jasa,terbuka,2df0d186-5fd6-ddd0-d0fa-2247a7ad15e5
+Indeks Harga Properti Perumahan (IHPP),-,Nasional,Survei Harga Properti Perumahan di Indonesia,terbuka,adee4510-6aa3-3d7e-431f-c555b749c88e
+Indeks Harga yang Dibayar Petani (Ib),-,"Provinsi, Nasional",Survei Harga Produsen Perdesaan,terbuka,1fee0961-45a6-2e86-dbb5-908e4d21c889
+Indeks Harga yang Diterima Petani,-,"Provinsi, Nasional",Survei Harga Produsen Perdesaan,terbuka,0d7dd3de-577d-35eb-fb16-7a7b17f23a8e
+Indeks Implisit Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,2abb8f3a-44ab-3674-0854-c10c806a3c8b
+Indeks Implisit Produk Domestik Bruto Triwulanan,-,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,c7e8f9fc-c224-32e7-7eed-f424bff8abfc
+Indeks Implisit Produk Domestik Regional Bruto (PDRB),-,Kabupaten/kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,17193498-07f4-08fd-a092-b6fe97964068
+Indeks implisit Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK) Tahun Dasar 2010 Menurut Jenis Pengeluaran,-,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB) Indonesia sisi Pengeluaran,terbuka,eeb82e74-5c72-7480-fa23-8f24141c5d8c
+Indeks Inklusi Keuangan,-,Nasional,,terbatas,4e14a3ca-0158-5046-6076-37c7469562a2
+Indeks Kedalaman Kemiskinan/Poverty Gap Index (P1),-,"nasional, provinsi, kabupaten/kota",Kompilasi Data Penghitungan dan Analisis Kemiskinan Makro di Indonesia,terbuka,45528b44-6be4-ab84-5de4-103e3d895007
+Indeks Kedalaman Kemiskinan/Poverty Gap Index (P1),-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Kemiskinan dan Ketimpangan Indonesia,terbuka,a7c44b49-407c-5ee9-e787-a5a0eb93ce33
+Indeks Kemahalan Konstruksi,-,Kabupaten/Kota,Survei Harga Kemahalan Konstruksi di Indonesia,terbuka,051555dc-ab7e-5d78-b14b-85c43130a342
+Indeks Keparahan Kemiskinan (Poverty Severty Index / P2),Nilai,"nasional, provinsi",Kompilasi Data Penghitungan dan Analisis Kemiskinan Makro di Indonesia,terbuka,e4209830-ae95-fd5e-2445-086ab2bc8546
+Indeks Keparahan Kemiskinan/Poverty Severity Index (P2),-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Kemiskinan dan Ketimpangan Indonesia,terbuka,ae4fc051-96da-df1a-e577-5e8a47ac802d
+Indeks Kepuasan Konsumen (IKK) Kualitas Data Menurut Wilayah PST,Skala 100,Kabupaten/Kota,,terbatas,bf0e6bb5-b6b9-69e8-f0c5-594218d3f938
+Indeks Kepuasan Konsumen (IKK) terhadap Pelayanan Menurut Wilayah PST,Skala 100,Kabupaten/Kota,,terbatas,aefae992-e7df-94a2-29b8-6ccf2e1e7880
+Indeks Kepuasan Konsumen terhadap Pelayanan Data dan Informasi Statistik BPS,- (skala 100),Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,2c000845-a7d3-aa55-ef88-70f394a09e2e
+Indeks Kesejahteraan Petani,persen,Nasional,Survei Kesejahteraan Petani Indonesia,terbuka,b9ebb10f-ef3d-b952-2df3-db970c9c3425
+Indeks Ketimpangan Gender (IKG),-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Penyusun Indeks Ketimpangan Gender di Indonesia,terbuka,b0ccd63b-8ac1-395a-9810-e4083c75037c
+Indeks Literasi Keuangan,-,Nasional,,terbatas,3df3c50e-2dc7-25c4-939f-1253e2a01a3b
+Indeks Nilai Penjualan,-,nasional,Survei Triwulanan Kegiatan Usaha Perdagangan dan Jasa Reparasi 2022,terbuka,4cd67249-d531-b62c-19a5-2ea83b5845c6
+Indeks Pembangunan Gender,-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Indeks Pembangunan Gender,terbuka,eb4c1558-50f9-bd3b-c92a-d063bb0eba17
+Indeks Pembangunan Manusia (IPM),-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Indeks Pembangunan Manusia,terbuka,5f03eaac-a8b7-dc6e-4b73-26999b26af8f
+Indeks Pembangunan Manusia (IPM) Laki-Laki,-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Indeks Pembangunan Gender,terbuka,4d9474b2-6c48-0dcf-6da7-a4161520a399
+Indeks Pembangunan Manusia (IPM) Perempuan,-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Indeks Pembangunan Gender,terbuka,6be43edb-4d49-b6fb-7918-6c8311a1af59
+Indeks Pembangunan Statistik,-,Nasional,Kompilasi Data Penyusun Indeks Pembangunan Statistik Indonesia,terbuka,34474dc1-6bd4-1861-66d3-df0a95600626
+Indeks Pembangunan Teknologi Informasi dan Komunikasi (IP-TIK),poin,Provinsi,Kompilasi Data Statistik Pembangunan Indeks Pembangunan Teknologi Informasi dan Komunikasi,terbuka,80a10579-914f-0a3e-312d-6cf84788f496
+Indeks Pembangunan Teknologi Informasi dan Komunikasi (IP-TIK),poin,Provinsi,Kompilasi Data Statistik Indeks Pembangunan Teknologi Informasi dan Komunikasi,terbuka,411249a9-6863-15b9-65b0-54a8d0da2d0b
+Indeks Persepsi Anti Korupsi,- (skala 100),Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,565ba5f8-e898-2d4a-238d-26656ca756b3
+Indeks Persepsi Anti Korupsi (IPAK) Menurut Wilayah PST,Skala 100,Kabupaten/Kota,,terbatas,75d81263-1928-2cec-4114-34649b2d71c0
+Indeks produksi industri pengolahan mikro dan kecil,-,"Nasional, Provinsi",Survei Industri Mikro dan Kecil Triwulanan,terbuka,264bcec4-d91c-b91b-0bd5-29ba86075fd1
+Indeks Revitalisasi Pasar,-,Sumatera dan Sulawesi,Survei Pasar 2023,terbuka,86671f3e-bf15-ca5b-60af-9ef5a5f408b6
+Indeks Unit Value Ekspor,Tidak ada satuan untuk indeks,Nasional,Pendataan Perdagangan Internasional Di Lintas Batas Laut Republik Indonesia,terbuka,fb80feb3-339f-5987-d660-27fdf3853e5b
+Index Unit Value Ekspor,Tidak ada satuan untuk indeks,Nasional,Kompilasi Data Statistik Ekspor di Indonesia,terbuka,bdb9b666-9778-0d1c-97d4-f9aaf00f542a
+Index Unit Value Impor,Tidak ada satuan untuk indeks,Nasional,Kompilasi Produk Administrasi Data Statistik Impor,terbuka,9fe57e1f-5675-facf-518f-a68cc9b467df
+Inflasi,Persen,"Kabupaten/Kota, Provinsi, dan Nasional/Indonesia",Survei Harga Konsumen di Indonesia,terbuka,95a299af-ce8a-421d-fc1e-891ddcf004be
+Inflasi Harga Ekspor,Persen,Nasional,,terbatas,91704d8f-29e8-49db-f52a-a894b07b48da
+Inflasi Harga Ekspor,Persen,Nasional,Kompilasi Produk Administrasi Ekspor dan Impor,terbuka,d2494f90-fc4c-35be-0c4b-e0a6cff56749
+Inflasi Harga Impor,Persen,Nasional,Kompilasi Produk Administrasi Ekspor dan Impor,terbuka,e197fdc2-7994-7e2a-9e0c-174528d8d79a
+Inflasi Harga Impor,Persen,Nasional,,terbatas,7899276c-e3c4-ec80-d068-02eb5390a389
+Inflasi Harga Perdagangan Besar,Persen,Nasional,Survei Harga Perdagangan Besar di Indonesia,terbuka,9e036516-c59d-4249-c1bb-44f8d330e4e9
+Inflasi Harga Produsen,Persen,Nasional,Survei Harga Produsen di Indonesia,terbuka,c3e4fb76-1f52-2a1c-02b8-8766c0b8e400
+Input Energi Bruto,Joule,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,c586e741-ea0e-e42c-d440-26a33e93f618
+Intensitas Emisi Karbon Dioksida,ton per Rupiah,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,26018cc1-8aec-08b7-a007-226584f7f9e2
+Intensitas Energi,Joule per Rupiah,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,293d7b8b-5602-a816-1c6d-27719d7b13d5
+Intensitas penggunaan energi per nilai tambah bruto,Joule per Rupiah,nasional,,terbatas,7d456d56-751d-7ad3-3edc-642e25c8e03c
+Intensitas penggunaan produk non-energi dari bahan bakar dan pelarut,kg per Rupiah,nasional,,terbatas,4c72baf4-5426-853e-dca7-13c461153c15
+International Net Migration Rate (Angka Migrasi Neto Internasional),-,Nasional,Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,92cc353a-24ac-9c39-cc70-be5baf3b5251
+Investasi Nonfinansial,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,ecf62f86-3728-341d-6b1d-3194a1095ba3
+Jumlah anak umur 5-11 tahun yang bekerja minimal 1 jam per minggu,Orang,provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,e3504c72-2a04-44b4-be7c-babb6a8ea6e4
+Jumlah anak usia 0-4 tahun pada pertengahan tahun,Orang,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,aa0249de-6db7-5c40-ff89-58be667d6ead
+Jumlah anak usia 15-17 tahun yang bekerja lebih dari 40 jam per minggu,Orang,Nasional,Survei Angkatan Kerja Nasional Februari 2024,terbuka,b8e5027c-51ac-f58e-f893-a49340433df6
+Jumlah anak usia 5-12 tahun yang bekerja minimal 1 jam per minggu,Orang,provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,d5a27ae2-2d19-72db-d178-c10d3a0a93a5
+Jumlah Angkatan Kerja,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,8a60d393-fc04-89fc-f58d-ea4913a67408
+Jumlah Angkatan Kerja,orang,kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,a49993b7-0d0e-aa93-474d-3e4eec39b080
+Jumlah Angkatan Kerja,orang,"nasional, provinsi",Survei Angkatan Kerja Nasional,terbuka,dfdedb9b-213f-55e8-8e55-f267b664b409
+Jumlah Angkatan Kerja Pemuda,orang,provinsi,Survei Angkatan Kerja Nasional,terbuka,ace38fe7-e00f-7736-da54-f7752d9bd7c9
+Jumlah Angkatan Kerja Perempuan,orang,Provinsi,Survei Angkatan Kerja Nasional,terbuka,144f1dcb-4d5b-d07a-ddcd-9cdaf90d4002
+Jumlah balas jasa industri pengolahan mikro dan kecil,ribu rupiah,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,3f4e4335-e811-6cb3-edf5-d5b0a39f8afd
+Jumlah Barang Dibongkar,ton,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,9813fd25-93c9-441e-ffa5-c26f60880736
+Jumlah Barang Dimuat,ton,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,10784226-30bb-5244-1921-4cc3ff2f84a4
+Jumlah Bidang Tanah Nonpertanian,Bidang Tanah,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,f0de7757-bd20-4cd5-3587-3022569d4686
+Jumlah Bidang Tanah Pertanian,Bidang Tanah,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,27aafcb3-ab6f-2642-d0aa-0b856aedd1e1
+Jumlah Energi Listrik Yang Didistribusikan,GWh,Provinsi,Pencacahan Lengkap Perusahaan Listrik Tahunan di Indonesia,terbuka,9d553339-9805-bfcb-f62f-5d7993e7806e
+Jumlah Hotel Bintang,perusahaan,"Nasional, provinsi",Pencacahan Lengkap Perusahaan/Usaha Jasa Akomodasi Indonesia (VHTL),terbuka,15198818-1ac4-6b9d-70b4-0e55ddbc6e83
+Jumlah Hotel Bintang,Perusahaan,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi (VHTL),terbuka,e250c1fd-1fb0-e918-fa9d-559a114f62b1
+Jumlah Hotel Non Bintang dan Akomodasi Lainnya,Perusahaan,"Nasional, Provinsi",Survei Perusahaan/Usaha Jasa Akomodasi (VHTL),terbuka,34043baf-f845-c486-fb26-1b9ec2c1877c
+Jumlah Hotel Non Bintang dan Akomodasi Lainnya,perusahaan,"Nasional, Provinsi",Pencacahan Lengkap Perusahaan/Usaha Jasa Akomodasi Indonesia (VHTL),terbuka,82429ae1-07cb-f70f-fee0-463bb99b99ca
+Jumlah Kamar Hotel,unit,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,8f9c2aa6-bd92-5bde-3c5d-ff1e6536aebd
+Jumlah Kapasitas Terpasang Pembangkit Listrik,Mega Watt,Provinsi,Pencacahan Lengkap Perusahaan Listrik Tahunan di Indonesia,terbuka,bafb811b-7add-8e76-fa05-b01f9436a6ca
+Jumlah Kecelakaan Lalu Lintas,orang/jiwa,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,20b54462-0212-cd7a-95c5-a6b0d24ff0da
+Jumlah kematian anak usia 0-4 tahun (0-59 bulan),Orang,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,c0241f1d-0136-d578-08a9-1681a40c0609
+Jumlah kematian bayi,Orang,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,b69d7e4f-46c3-482b-130e-0ccd5a4ddf55
+Jumlah Kematian di Bawah 5 Tahun sejak 1 Januari 2017,Kejadian Kematian,Kabupaten/Kota,,terbatas,be7f41cd-de2b-c967-4c3a-a7c54cbb7a1d
+Jumlah Kematian sejak 1 Januari 2017,Kejadian Kematian,Kabupaten/Kota,,terbatas,52865b2b-f955-3c89-12a2-2efcdaf21947
+Jumlah Kendaraan Bermotor,unit,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,c2806879-f84d-61da-0f72-eb9f2dc71d54
+Jumlah Kerugian Materi,rupiah,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,02084919-9f1b-2102-73cd-6271504ce615
+Jumlah Korban Mati/Meninggal,orang,Nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,9e632280-2476-be8f-f946-5b43aa0f39e2
+Jumlah Kunjungan Kapal,unit,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,1b47dae0-6e21-addd-e118-263e9a23b821
+Jumlah Kunjungan Wisatawan Mancanegara,kunjungan,Pintu Masuk,Kompilasi Data Statistik Wisatawan Mancanegara,terbuka,2d733cf0-447e-04ef-e093-afe1d857cbe2
+Jumlah lulusan pendidikan tinggi S1/S2/S3 yang mendapatkan pekerjaan dalam 1 tahun setelah kelulusan,Orang,Nasional,,terbatas,72b73c96-fa1a-324c-481a-7c3fa67015be
+Jumlah lulusan pendidikan vokasi bekerja 1 tahun terakhir dalam 1 tahun setelah kelulusan,Orang,Nasional,,terbatas,efa98b03-2006-21a2-b3d6-19044cf84bd2
+Jumlah lulusan yang bekerja dalam jangka waktu 1 tahun,Orang,Nasional,,terbatas,2dde0575-50a6-3223-6c27-c364d4850ad5
+Jumlah Malam Kamar Hotel Terpakai,malam kamar,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,fb60e467-ca3b-9236-a41b-97dded547254
+Jumlah Malam Tamu Menginap,malam,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,83ceaa44-50d1-00db-303b-0813ab8913c6
+Jumlah Mantan ART yang Melakukan Migrasi Keluar Internasional,Orang,Nasional,Long Form Sensus Penduduk 2020,terbuka,91f4aeb3-277a-19c8-0e51-a5c91c6b904b
+Jumlah nilai tambah industri pengolahan mikro dan kecil,ribu rupiah,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,8c661ad3-d462-e3fb-6d32-af031727f620
+Jumlah Panjang Jalan,km,"nasional, provinsi, kab/kota",Kompilasi Data Statistik Transportasi di Indonesia,terbuka,1bba1cd8-ce36-28fb-981d-e0bb776c545a
+jumlah pekerja anak usia 13-14 tahun,Orang,provinsi,,terbatas,3b260976-fb2d-d243-fef2-e037df962ae3
+Jumlah pekerja lulusan pendidikan menengah atau pendidikan tinggi yang bekerja di bidang keahlian menengah atau tinggi,Orang,Provinsi,Survei Angkatan Kerja Nasional,terbuka,66c008e3-40d9-5b0a-5b06-c7be98134f20
+Jumlah pekerja pada usaha/perusahaan industri pengolahan mikro dan kecil,Orang,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,a3068f4a-ae02-d4ee-fcce-1d960e6f1069
+Jumlah Pekerja Setengah Penganggur,orang,kabupaten/kota,Survei Angkatan Kerja Nasional,terbuka,57ccc2be-e521-c16d-3382-f612bbac7601
+Jumlah Pekerja Setengah Penganggur,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,98d00ae6-eb9a-7246-727f-2c35bd2e6618
+Jumlah pelanggan air bersih,Pelanggan,Provinsi,Pencacahan Lengkap Perusahaan Air Bersih Tahunan di Indonesia,terbuka,d4cc27bf-8208-c933-d454-80205ad6ad8b
+Jumlah Pendapatan Usaha,-,Provinsi,Pencacahan Lengkap Perusahaan/Usaha Jasa Akomodasi Indonesia (VHTL),terbuka,3498bfed-8411-c675-c755-26c2e028aeb4
+Jumlah Pendapatan Usaha,Rupiah,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi (VHTL),terbuka,af5cb388-7b78-459c-2bb2-348815086c07
+Jumlah Penduduk,Ribu Orang,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,b0549849-382c-2013-7ecb-8c1840e2bed0
+Jumlah Penduduk Berumur 10 Tahun ke Atas,Orang,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,dc305069-7de3-e008-816d-71df3d2b6a36
+Jumlah Penduduk Berumur 15 Tahun Ke Atas,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,11278223-81d5-6515-15a5-604d59828665
+Jumlah Penduduk Berumur 15 Tahun Ke Atas,orang,Kabupaten/Kota,Survei Angkatan Kerja Nasional,terbuka,2b1c7af4-ac60-4cd1-0fc6-36bf38596659
+Jumlah Penduduk Berumur 15 Tahun Ke Atas,orang,Kabupaten/Kota,Survei Angkatan Kerja Nasional Agustus,terbuka,42b3e5b3-6bae-f5ff-6ab9-93b794e7a561
+Jumlah Penduduk Berumur 15 Tahun ke Atas yang Bekerja Selama Seminggu Lalu,Orang,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,2d8fef95-302f-2f93-d366-0577207d7c9f
+Jumlah Penduduk Berumur 2 Tahun ke Atas,Orang,Kabupaten/Kota,,terbatas,c9c0909d-8676-cf82-6610-548250dbd643
+Jumlah Penduduk Berumur 2 Tahun ke Atas yang Mengalami Kesulitan Mengurus Diri Sendiri,Orang,Kabupaten/Kota,,terbatas,e221d9ba-d8e8-aa54-02de-5d3e2bd7ec7b
+Jumlah Penduduk Berumur 2 Tahun ke Atas yang Mengalami Kesulitan/Gangguan,Orang,Kabupaten/Kota,,terbatas,77f278dc-a948-bc72-a978-834e3a656bc0
+Jumlah Penduduk Berumur 2-4 Tahun,Orang,Kabupaten/Kota,,terbatas,e2352f73-c378-42c9-dda8-9ac083e0a080
+Jumlah Penduduk Berumur 5 Tahun ke Atas,Orang,Kabupaten/kota,Long Form Sensus Penduduk 2020,terbuka,bb043236-4fc9-f28f-7b1c-518ad0681872
+Jumlah Penduduk Berumur 5 Tahun ke Atas yang Mengalami Kesulitan Mengurus Diri Sendiri,Orang,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,d9817b3f-083c-bf30-1cb4-9d9d0a5eb1e3
+Jumlah Penduduk Berumur 5 Tahun ke Atas yang Mengalami Kesulitan/Gangguan,Orang,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,0b251696-69e2-014e-fa00-4c12eae56b42
+Jumlah Penduduk Lansia,Orang,"Nasional, Provinsi, Kabupaten/Kota",,terbatas,37eaddb1-f9a6-0303-6d71-89589ebc0fda
+Jumlah Penduduk Lansia,Orang,Kabupaten/Kota,,terbatas,ff7a0e85-b93f-76c8-66b4-436bfba99db8
+Jumlah Penduduk Miskin,orang,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Kemiskinan dan Ketimpangan Indonesia,terbuka,4571e71b-33ab-d4ba-94bc-602781528851
+Jumlah Penduduk Miskin,orang,"Nasional, Provinsi, Kabupaten/ Kota",Kompilasi Data Penghitungan dan Analisis Kemiskinan Makro di Indonesia,terbuka,75a417b5-d49b-f50f-c840-9ce9be37e3d1
+Jumlah penduduk usia 15 tahun ke atas yang bekerja berdasarkan lapangan pekerjaan utama,Orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,00cdfb8e-e804-d615-4b7f-a3160ad2e472
+Jumlah penduduk usia 15 tahun ke atas yang bekerja berdasarkan lapangan pekerjaan utama,Orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Februari 2024,terbuka,c3af6fb6-34b5-8219-9489-47abacdf3c6b
+Jumlah penduduk usia 15 tahun ke atas yang bekerja berdasarkan lapangan pekerjaan utama dan dan pendidikan tertinggi yang ditamatkan,Orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Februari 2024,terbuka,0e03015c-c8d3-a781-9679-60e64f76b1d5
+Jumlah Penduduk WNI,Orang,Kabupaten/Kota,,terbatas,f740c22c-dba2-1b1c-0d29-4aa001eec56e
+Jumlah Penduduk yang Bekerja,orang,Provinsi,Survei Angkatan Kerja Nasional,terbuka,1169205f-84eb-aa46-bb71-6b01771ff11c
+Jumlah Penduduk yang Bekerja,orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,aef65d2a-2b51-a31d-dce6-e1a96bbb1fde
+Jumlah Penduduk yang Bekerja,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,e8d09916-07e7-00f8-6897-3176d654eaa9
+Jumlah Penduduk yang Bekerja pada Kegiatan Informal,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,359f0425-485e-8c51-7290-ccc13bca5984
+Jumlah Penduduk yang Bekerja pada Kegiatan Informal,orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,434e383f-6f8a-1ccc-4be2-f7bdf9000346
+Jumlah Penduduk yang Bekerja pada Kegiatan Informal,orang,Provinsi,Survei Angkatan Kerja Nasional,terbuka,0315f80b-00d7-94f2-4d1a-d3b53b603829
+Jumlah Penduduk yang Tidak Memiliki NIK,Orang,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,8386d7c2-81a1-9228-2c8e-7da6f93ed592
+Jumlah Pengangguran,orang,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,1e2c7d35-3665-ef43-4b51-c12991f4dd81
+Jumlah Pengangguran,orang,kabupaten/kota,Survei Angkatan Kerja Nasional,terbuka,770d7a07-09ab-4273-2cd3-e00f748ef9de
+Jumlah Pengangguran,orang,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,4bf7626e-9fa6-522c-fa0e-faf5ca0f5a85
+Jumlah Pengelola Perusahaan Pertanian Berbadan Hukum Usaha Penangkapan Ikan,orang,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,ba6654d1-3641-5bcb-ebfe-eee02c95d5ff
+Jumlah Pengelola Usaha Pertanian Perorangan Perkebunan,orang,kecamatan,Sensus Pertanian 2023,terbuka,d8ae81a2-d498-fa13-2ba8-35bf1f91a8f2
+Jumlah Pengelola Usaha Pertanian Perorangan Peternakan,orang,Kecamatan,Sensus Pertanian 2023,terbuka,c21af5e1-3a23-ebe3-80fa-ec4f46199351
+Jumlah Pengeluaran Usaha,Rupiah,"Nasional, Provinsi",Survei Perusahaan/Usaha Jasa Akomodasi (VHTL),terbuka,17773d9b-df3a-9e9e-2c08-77d6bc8ccef4
+Jumlah Penumpang Berangkat,orang,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,df6e3390-6941-5280-6378-dcae85a82d1d
+Jumlah Penumpang Datang,orang,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,63ccd358-83c6-4724-7a3c-cb382f453fbd
+Jumlah perahu/kapal,Perahu/kapal,Nasional,Pencacahan Lengkap Perusahaan Penangkapan Ikan,terbuka,b9311434-a8d0-32c1-7e48-0245f2b30b8a
+Jumlah Perempuan Berumur 10-54 Tahun,Orang,Nasional,Long Form Sensus Penduduk 2020,terbuka,5983dcde-0312-6355-bc1c-759605d9e2ab
+"Jumlah Perempuan Berumur 10-54 Tahun yang Meninggal Selama Masa Kehamilan, Keguguran/Pengguguran, Persalinan, atau 2 Bulan Setelah Persalinan/Keguguran/Pengguguran",Orang,Nasional,,terbatas,d07c7c19-107e-ec59-cea6-fd38c0820f53
+Jumlah Perempuan Pernah Kawin Berumur 10-54 Tahun,Orang,Nasional,Long Form Sensus Penduduk 2020,terbuka,b6eaf6d6-06ed-4808-674f-5bef9f8eec58
+Jumlah Perjalanan Wisatawan,kegiatan,Kabupaten,Survei Wisatawan Nusantara,terbuka,86694861-f6b9-9cb8-65c7-c328798c54b6
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Data Metodologi dan Informasi Statistik,Orang-data,Kabupaten/Kota,,terbatas,6ec76ba2-e7ab-5502-3550-a0d4e792b8c7
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Data Neraca dan Analisis Statistik,Orang-data,Kabupaten/Kota,,terbatas,9132dc77-7f91-3489-22ad-862daf3d0252
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Data Statistik Distribusi dan Jasa,Orang-data,Kabupaten/Kota,,terbatas,ec1b7868-2b95-cd6c-a0a8-d6b0d72aafc1
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Data Statistik Produksi,Orang-data,Kabupaten/Kota,,terbatas,e96e9c0e-7e2f-a46e-a9d8-f19c59bb31b9
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Data Statistik Sosial,Orang-data,Kabupaten/Kota,,terbatas,62a5d8c2-0c4c-2dfd-4cf5-347ec6c2c49c
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Jenis Sumber Data,Orang-data,Kabupaten/Kota,,terbatas,11b137b0-cb5f-c055-60de-3c71350dd8db
+Jumlah Perolehan Data Menurut Wilayah Penyedia Data dan Sumber Data,Orang-data,Kabupaten/Kota,,terbatas,3e30c928-ff7f-5a2c-0b5c-eb30fed9defb
+Jumlah perusahaan hak pengusahaan hutan,Perusahaan,Pulau,Pencacahan Lengkap Perusahaan Pemegang Izin Usaha Pemanfaatan Hasil Hutan Kayu pada Hutan Alam (IUPHHK-HA),terbuka,067fbc4a-e6fd-6ccb-f6bc-be344aa177b8
+Jumlah Perusahaan Hortikultura berbadan hukum,Perusahaan,Provinsi,Survei Perusahaan Hortikultura dan Usaha Hortikultura Lainnya,terbuka,79f34fe7-41fa-9ac7-c370-92e95debd5e5
+Jumlah perusahaan penangkapan ikan,perusahaan,Nasional,Pencacahan Lengkap Perusahaan Penangkapan Ikan,terbuka,dc912794-5f75-9726-aaa4-5feb27759c5c
+Jumlah Perusahaan Pertania Berbadan Hukum yang Melakukan Kegiatan Agrowisata,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,2d402418-2fac-44ef-ebdb-7c6ea99618ed
+Jumlah Perusahaan Pertania Berbadan Hukum yang Melakukan Kegiatan Hotel dan Restoran,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,08a6b498-63b1-2082-a1dd-0c259a829f23
+Jumlah Perusahaan Pertania Berbadan Hukum yang Melakukan Kegiatan Lainnya,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,5ec0c7f1-6b09-4517-0fce-df92b91fc984
+Jumlah Perusahaan Pertania Berbadan Hukum yang Melakukan Kegiatan Manufaktur Pengolahan Produk Pertanian,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,f4b22a50-62c4-c470-db23-68cd68c6f5e7
+"Jumlah Perusahaan Pertania Berbadan Hukum yang Melakukan Kegiatan Perdagangan Grosir dan Eceran, Perbaikan Kendaraan Bermotor",Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,c2d3f53f-e115-c290-4f17-bdac20467926
+Jumlah Perusahaan Pertanian Berbadan Hukum (UPB),perusahaan,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,3b532513-84ff-ef43-f610-335a79c11521
+Jumlah Perusahaan Pertanian Berbadan Hukum Tanaman Cengkeh,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,aa7e082d-f5df-7b92-0107-695aff511a95
+Jumlah Perusahaan Pertanian Berbadan Hukum Tanaman Kelapa,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,d7cb25e1-0497-4391-302f-5d3973b94c9f
+Jumlah Perusahaan Pertanian Berbadan Hukum Tanaman Pinang/Jambe,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,26b17c42-83e8-472e-34c0-0cf522b85c98
+Jumlah Perusahaan Pertanian Berbadan Hukum Usaha Budi Daya Ikan,unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,0b0a7fb4-3096-96af-03a3-e8f1910ae9d3
+Jumlah Perusahaan Pertanian Berbadan Hukum Usaha Budidaya dan Pembibitan Tanaman Kelapa,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,d5b4215e-7daf-2622-f38b-d409b317e578
+Jumlah Perusahaan Pertanian Berbadan Hukum Usaha Pembibitan Tanaman Kakao,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,ed82aa09-8b3c-3c53-0d72-97614d2fd406
+Jumlah Perusahaan Pertanian Berbadan Hukum yang Melakukan Kegiatan Ekonomi Selain Pertanian,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,ea1dc320-6f33-bb53-0a36-299d7cf00e5d
+Jumlah Perusahaan Pertanian Berbadan Hukum Yang Melakukan Usaha Budi Daya Pembesaran Nila Air Payau,unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,05171573-fcef-642d-96f2-ef8b66d59928
+Jumlah Perusahaan Pertanian Berbadan Hukum Yang Melakukan Usaha Budi Daya Pembesaran Nila Air Tawar,unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,01505fc7-2843-d6b8-743e-c6d09dcdd0db
+Jumlah Perusahaan Pertanian Berbadan Hukum Yang Melakukan Usaha Budi Daya Pembesaran Rumput Laut Air Payau,unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,ad7bc897-cee2-fd87-c8d7-d18ca69331ca
+jumlah perusahaan pertanian berbadan hukum yang memelihara domba Perah,unit,kabupaten/kota,Sensus Pertanian 2023,terbuka,54d49fa1-9094-67bf-c2ad-dade7ec4d2be
+Jumlah Perusahaan Pertanian Berbadan Hukum yang Mendapatkan Bantuan dari Pemerintah,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,5532d9f0-ad82-2b56-cbf9-6a547002bd5d
+Jumlah Perusahaan Pertanian Berbadan Hukum yang Mendapatkan Bantuan dari Perusahaan Swasta,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,d74296d1-d010-3b17-7815-bcd73919835b
+Jumlah Perusahaan Pertanian Berbadan Hukum yang Mendapatkan Bantuan Kredit/Pinjaman,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,2aa2f44f-4f81-a9eb-a522-1497d167d394
+Jumlah Perusahaan Pertanian Berbadan Hukum yang Menggunakan Alat dan Mesin Pertanian (Alsintan) Modern,Unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,6448a6d2-6f15-7aa9-ae1c-22d771c36113
+jumlah perusahaan peternakan unggas,unit,provinsi,Pencacahan Lengkap Perusahaan Peternakan Ternak Unggas Tahunan Indonesia,terbuka,3c709edd-f0af-dd33-5460-71d15b25d4a8
+Jumlah Pohon Tanaman Kelapa Sawit,Pohon,Provinsi,,terbatas,c10a5645-4f71-3b52-23e7-c2e9aed886d5
+Jumlah Produksi Tanaman,kilogram,Provinsi,Survei Sedia Data Perusahaan Perkebunan melalui Aplikasi SKB-Online (SEDAPP ONLINE) Bulanan,terbuka,83b1d3e3-d8b7-7f76-3aae-e60c1fefbe59
+Jumlah Produksi Tanaman,kilogram,Provinsi,,terbatas,d320c515-19f2-92d5-4aae-158d5a20fc6b
+Jumlah Realisasi Responden,Orang,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,cf91ee2c-df69-99eb-1665-827a2e80e0b5
+Jumlah Rumah Tangga,Rumah Tangga,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,25723bf9-13b4-0de3-5c56-26d2a15583bf
+Jumlah Rumah Tangga dengan Status Kepemilikan Tanah dari Bangunan Tempat Tinggal Milik Sendiri,Rumah Tangga,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,1a22bdd1-44a3-626f-37c8-a7c538cb9377
+Jumlah Rumah Tangga Usaha Pertanian di Wilayah Perkotaan,rumah tangga,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,84cd8211-3849-1484-8143-f9284b0374dc
+Jumlah SIM (Surat Ijin Mengemudi),lembar,nasional,Kompilasi Data Statistik Transportasi di Indonesia,terbuka,7b9f38fa-7dbb-8f31-b7f7-69edc20052de
+Jumlah Tamu Hotel,orang,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,7c968a4e-4226-857c-ca49-3e3ebc3345c7
+Jumlah Tempat Pendaratan Ikan Tradisional,unit pendaratan ikan tradisional,Nasional,Pencacahan Lengkap Pendaratan Ikan Tradisional,terbuka,2a7ef076-dd9e-333a-88c9-697ddb009d7c
+Jumlah Tenaga Kerja,orang,Provinsi,Pencacahan Lengkap Perusahaan/Usaha Jasa Akomodasi Indonesia (VHTL),terbuka,6a86e7b3-83bf-c693-b05b-11f3bbd70210
+Jumlah Tenaga Kerja,Orang,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi (VHTL),terbuka,ac2aee2b-f124-86a1-5265-6444065bb430
+Jumlah Tenaga Kerja Industri Manufaktur Skala Menengah dan Besar,orang,"Nasional, Provinsi",Survei Tahunan Perusahaan Industri Manufaktur di Indonesia,terbuka,90a07b63-5e2b-4342-f841-fc62c3b41483
+Jumlah Ternak yang Dipotong,ekor,provinsi,Pencacahan Lengkap Pemotongan Ternak Bulanan Indonesia,terbuka,bfcb8dc2-7e01-b419-ad59-c369a414f7f2
+Jumlah Usaha Non Rumah Tangga Hortikultura,Usaha,Provinsi,Survei Perusahaan Hortikultura dan Usaha Hortikultura Lainnya,terbuka,7b8d2829-97e4-5bda-64b6-e470bd2b5488
+Jumlah Usaha Penyedia Makan Minum,unit usaha,"Nasional, Provinsi",Pencacahan Lengkap Usaha Penyedia Makan Minum Menengah Besar,terbuka,ee8be4d4-a4f7-6f4f-2e73-5e4e62a5b8a2
+Jumlah usaha/perusahaan industri pengolahan mikro dan kecil,Usaha/perusahaan,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,aaa77355-c33a-09af-6766-820f93f4962d
+Kapasitas produksi potensial perusahaan air bersih,m3,Provinsi,Pencacahan Lengkap Perusahaan Air Bersih Tahunan di Indonesia,terbuka,ccbe3a27-cc8f-a033-2ce4-8560fee32a58
+Keseimbangan eksternal barang dan jasa (B11),Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,79e708b0-283c-7609-7846-dd81ce543dd3
+Kesenjangan (gap) kepuasan konsumen terhadap pelayanan,-,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,52ba5075-e840-4fa2-f3a3-bd5a49d1cca7
+Kesenjangan (gap) kepuasan konsumen terhadap penerapan perilaku anti korupsi,-,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,c548c026-dfae-42c1-8b7b-7a11f7fac042
+Kompensasi Tenaga Kerja dari Luar Negeri,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,9a2eefbb-33db-7028-4ca1-b9af9009b582
+Konsumsi Antara,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,8fabab46-6ba3-c379-8ff5-873c68feaea3
+Konsumsi Internal pariwisata,Miliar Rupiah,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,641bcc58-4a32-986e-7e69-49784a6fbd4f
+Kontribusi Pariwisata dari sisi Tourism Direct Gross domestik Product (TDGDP),Persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,6e03dad8-478a-1d61-7fd6-6cb11d32b09c
+Kontribusi Pariwisata dari sisi Tourism Direct Gross Value Added (TDGVA),Persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,726d0032-dbfb-c3e1-939b-a41119b976fe
+Kontribusi Pariwisata Gross Value Added Tourism Industries (GVATI),Persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,0f2b7b50-0d3a-1d0e-b25d-bec2473048fa
+laju implisit Produk Domestik Regional Bruto (PDRB),Persen,"Provinsi, Kabupaten/Kota",Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,2f27135a-4c4c-8924-22c9-cc215bf9263b
+Laju Indeks Implisit (q-to-q) PDB Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,2f80675d-1588-9315-8553-64f1e1980746
+Laju Indeks Implisit (q-to-q) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,f5459b8f-0ffa-0c48-ef56-7111a301abfd
+Laju Indeks Implisit (y-on-y) PDB Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,6312793f-23c0-1506-8e35-5715b114eb37
+Laju Indeks Implisit (y-on-y) Produk Domestik Bruto,Persen,Nasional,Kompilasi Data Produk Domestik Bruto (PDB) Indonesia sisi Pengeluaran,terbuka,902031d9-d8b4-23d4-641b-12eaad114af7
+Laju Indeks Implisit (y-on-y) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,0fe826d4-056c-5e95-043f-07d7ed7721ef
+Laju Pertumbuhan (c-to-c) PDB Triwulanan menurut Lapangan Usaha,Persen,nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,22a387d2-8838-aa4f-a608-d9a70f0bef3e
+Laju Pertumbuhan (c-to-c) Produk Domestik Bruto Triwulanan menurut Lapangan Usaha,Persen,nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,0b266d52-ec31-cba2-257f-7f457daa3b8b
+Laju Pertumbuhan (q-to-q) PDB Triwulanan menurut Lapangan Usaha,Persen,>0,,terbatas,fee86f51-a80e-e67b-b27a-7ba4823c0434
+Laju Pertumbuhan (q-to-q) Produk Domestik Bruto Triwulanan menurut Lapangan Usaha,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,bf2557e2-d804-f04d-cadc-6bd7624250ba
+Laju Pertumbuhan (y-on-y) PDB Triwulanan menurut Lapangan Usaha,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,5db43b27-24f5-0fb2-9a1f-84648b48de4a
+Laju Pertumbuhan (y-on-y) Produk Domestik Bruto Triwulanan menurut Lapangan Usaha,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,883d0c36-7693-53d1-8917-16e7a3b52527
+Laju pertumbuhan balas jasa tenaga kerja,Persen,Provinsi,,terbatas,188cec34-1659-6431-48a5-bf4270a0adcb
+Laju pertumbuhan balas jasa tenaga kerja,Persen,Nasional,,terbatas,93e2cdad-80af-9460-41d2-9ee66a08c765
+Laju Pertumbuhan Ekspor Impor,Persen,Nasional,Kompilasi Data Penyusunan Komponen Ekspor Impor Luar Negeri pada PDB Indonesia menurut Pengeluaran,terbuka,33ec07e8-0b6b-4d48-d8f6-a5f67afca66a
+Laju pertumbuhan jumlah kamar tersedia,Persen,Provinsi,,terbatas,4d67bdbb-09ee-35fa-f226-360fe7c228e3
+Laju pertumbuhan jumlah kamar tersedia,Persen,Nasional,,terbatas,59a4e8fd-0d00-d42e-26eb-7e269412397c
+Laju pertumbuhan jumlah kamar tersewa,Persen,Nasional,,terbatas,72dc9ddb-5c0d-5ec5-0444-bc4f1a869716
+Laju pertumbuhan jumlah kamar tersewa,Persen,Provinsi,,terbatas,bd2eda5f-1af4-8877-88e7-19a589aeed7b
+Laju pertumbuhan jumlah order yang sudah diselesaikan,Persen,Nasional,,terbatas,162f5eef-beca-9917-e309-5d14fcd7e449
+Laju Pertumbuhan jumlah order/aktivitas remediasi yang sudah diselesaikan,Persen,Provinsi,Survei Khusus Triwulanan Neraca Produksi Barang Dan Jasa (SKTNP Barang Dan Jasa),terbuka,9c3d2d27-7028-e41c-f970-7ef003dfe1a3
+Laju pertumbuhan jumlah paket terjual,Persen,Nasional,,terbatas,9393b050-9d36-5b19-b7c8-56015a35bea7
+Laju pertumbuhan jumlah paket terjual,Persen,Nasional,,terbatas,f8f30937-84b2-3747-ad74-50c122cf5fbc
+Laju pertumbuhan jumlah pasien rawat inap,Persen,Nasional,,terbatas,56af209e-a4e6-5e62-a7ef-f83368f45a4f
+Laju pertumbuhan jumlah pasien rawat inap,Persen,Nasional,,terbatas,707d6c7c-a365-7b0f-95c5-b7dc386b7161
+Laju pertumbuhan jumlah pasien rawat jalan,Persen,Nasional,,terbatas,a15f8b26-bfb6-99fb-2f53-cd1a20932718
+Laju pertumbuhan jumlah pasien rawat jalan,Persen,Nasional,,terbatas,467b7d96-39cd-75f9-0e8e-c84f455792a1
+Laju pertumbuhan jumlah pengunjung,Persen,Nasional,,terbatas,2801a121-8923-cc95-bba0-0aabb8ff0846
+Laju pertumbuhan jumlah pengunjung,Persen,Provinsi,,terbatas,be8ff4a1-80c8-74ec-d7a3-c3757e265d2e
+Laju pertumbuhan jumlah porsi terjual,Persen,Provinsi,,terbatas,505d784b-fe1f-4f9b-d3d5-3f31da67351c
+Laju pertumbuhan jumlah porsi terjual,Persen,nasional,,terbatas,ae54a609-f95e-9f16-95d1-9fb48b101970
+Laju pertumbuhan jumlah siswa terdaftar,Persen,Nasional,,terbatas,e59abba0-eb0b-7a09-d42f-5a3875dbb4df
+Laju pertumbuhan jumlah tempat tidur,Persen,Nasional,,terbatas,394cf55e-1936-00a5-f724-d77f75ea6fae
+Laju pertumbuhan jumlah tempat tidur,Persen,Nasional,,terbatas,fb21c3f7-b34c-45ba-e076-059c720de845
+Laju pertumbuhan jumlah tempat tidur tersedia,Persen,Nasional,,terbatas,3e81f723-eed9-312d-012b-7e53d0fd6f25
+Laju pertumbuhan jumlah tempat tidur tersedia,Persen,Provinsi,,terbatas,ecebc0d1-f473-62d1-d8ff-d1d1737254ea
+Laju pertumbuhan jumlah tempat tidur tersewa,Persen,Nasional,,terbatas,f709a8dd-3efb-dc3e-debc-2c5be9c3f8e3
+Laju pertumbuhan jumlah tempat tidur tersewa,Persen,Provinsi,,terbatas,28140788-5f94-c36d-cb59-e584973c5860
+Laju pertumbuhan jumlah tiket terjual,Persen,Nasional,,terbatas,a49f64f9-c644-3c85-b636-56d1608ae034
+Laju pertumbuhan jumlah tiket terjual,Persen,Nasional,,terbatas,cac761c0-541e-0e71-4f45-0fe4090d7bc4
+Laju pertumbuhan jumlah unit yang terjual/tersewa,Persen,Provinsi,,terbatas,7f87d057-852c-8957-62eb-084208116d83
+Laju Pertumbuhan Limbah/sampah/daur ulang yang diolah,Persen,Provinsi,,terbatas,50c79d6b-3aa9-78cf-d565-e9739b9c2975
+Laju Pertumbuhan PDB,%,Nasional,,terbatas,80815ae4-7594-6cdc-4772-31ab82598b89
+Laju pertumbuhan pendapatan usaha,Persen,Provinsi,,terbatas,34788812-5f6d-493a-5c59-a06c8f707829
+Laju pertumbuhan pendapatan usaha,Persen,Nasional,,terbatas,81bfd84d-94a1-0745-16f9-ae66ccb7bf20
+Laju pertumbuhan penjualan/pendapatan,Persen,Nasional,,terbatas,301f4cb6-cc25-d79a-d552-6a564fadd4b8
+Laju pertumbuhan peserta didik yang terdaftar,Persen,Provinsi,,terbatas,ae58297a-a0da-0354-0cfe-c2c86163f87c
+Laju pertumbuhan Produk Domestik Bruto (PDB) per tenaga kerja/Tingkat pertumbuhan Produk Domestik Bruto (PDB) riil per orang bekerja per tahun,Persen,"Nasional, Provinsi",Kompilasi Data Indikator Tujuan Pembangunan Berkelanjutan (Sustainable Development Goals) Indonesia,terbuka,4e05d963-c1e1-f788-2d1d-5ee4663409a9
+Laju Pertumbuhan Produk Domestik Bruto Atas Dasar Harga Konstan 2010,Persen,Nasional,Kompilasi Data Produk Domestik Bruto (PDB) Indonesia sisi Pengeluaran,terbuka,e499f126-69ab-0909-492e-835173f4c439
+Laju Pertumbuhan Produk Domestik Bruto Atas Dasar Harga Konstan 2010 Jenis Pengeluaran,Persen,Nasional,Penyusunan Produk Domestik Bruto (PDB) Pengeluaran,terbuka,9cc9f909-bedc-78ac-2975-d56afc5f4feb
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB),Persen,kabupaten/kota,,terbatas,079473b2-7ab4-920c-c156-66b150beb843
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),Persen,kabupaten/kota,Kompilasi PDRB Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,6c7a6039-8c87-1521-bf4c-f04d14ae5a40
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),persen,"provinsi, kabupaten/kota",Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,99cfdaff-082b-c98b-2ca5-cac7c9778d4c
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),Persen,provinsi,Kompilasi PDRB Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,dcf64bcf-1569-7ad4-0727-207c3493017e
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),Persen,provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,f019cf16-3c4d-587c-34b0-5dcd3702255e
+Laju Pertumbuhan Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),Persen,Kabupaten/kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,060ab0b3-468f-23e0-df56-627dc6f21779
+Laju pertumbuhan produksi,Persen,Nasional,,terbatas,1dcb3771-dcf4-5cb1-f609-ee62e1b77c3f
+Laju Pertumbuhan Produksi Es,Persen,Provinsi,,terbatas,bc368cc6-7212-8af8-fcf2-22cefd697fa5
+Laju pertumbuhan rata-rata harga per porsi dari makanan utama,Persen,Provinsi,,terbatas,241424fc-97a0-5fc5-c8ff-5766bc7c9af4
+Laju pertumbuhan rata-rata tarif sewa per kamar,Persen,Provinsi,,terbatas,023e9866-36ef-b845-010b-78c815e4d1c1
+Laju pertumbuhan rata-rata tarif sewa per kamar,Persen,Nasional,,terbatas,0c760656-33c7-970a-7e40-a42f8c5ff422
+Laju pertumbuhan rata-rata tarif sewa per orang,Persen,Provinsi,,terbatas,c743b3c5-cc7f-753a-c5ef-b9ccf4932b57
+Laju pertumbuhan rata-rata tarif sewa per orang,Persen,Nasional,,terbatas,ffb10062-4a5b-42bf-4190-936a72352aca
+Laju pertumbuhan rata-rata tarif sewa ruang karaoke per jam,Persen,Provinsi,Survei Khusus Triwulanan Neraca Produksi Barang Dan Jasa (SKTNP Barang Dan Jasa),terbuka,4e9b7aae-20b5-a3b2-1794-53f1e6963f33
+Laju pertumbuhan rata-rata tarif sewa ruang karaoke per jam,Persen,Nasional,,terbatas,a3d2965a-6de4-e4a8-347a-c94c6ff9956d
+Laju pertumbuhan Tenaga Kerja,Persen,Provinsi,,terbatas,b2880c85-32ad-89f0-c24c-7ffe180a4acf
+Laju pertumbuhan Tenaga Kerja (TK),Persen,Nasional,,terbatas,02dd6be4-82ed-63da-d996-fbf41beb7821
+Laju pertumbuhan tingkat penggunaan tempat tidur,Persen,Nasional,,terbatas,1971d1a4-6293-d22d-07ee-a74d45be63ec
+Laju pertumbuhan tingkat penggunaan tempat tidur,Persen,Nasional,,terbatas,5eca5319-1de4-b9a2-720c-68eab08e32f2
+Laju Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK) Tahun Dasar 2010 Menurut Jenis Pengeluaran,Persen,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB) Indonesia sisi Pengeluaran,terbuka,5972d80a-4540-5cf6-9708-b088e74d588a
+Lending,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,411303f0-af10-fc87-ec48-e6a9318d7bdc
+Low Pay Rate (LPR),Persen,Nasional,Survei Angkatan Kerja Nasional,terbuka,f380d3c4-686e-1cf5-0b77-890ae205ddb3
+Luas Areal Tanaman Semusim,Hektar,Provinsi,Survei Sedia Data Perusahaan Perkebunan melalui Aplikasi SKB-Online (SEDAPP ONLINE) Bulanan,terbuka,8838c422-032b-6c3a-620e-fc7278eabecc
+Luas Areal Tanaman Tahunan,hektare,Provinsi,Survei Sedia Data Perusahaan Perkebunan melalui Aplikasi SKB-Online (SEDAPP ONLINE) Bulanan,terbuka,c285566a-9e5c-1d77-756c-818d05bddc8a
+Luas Lahan Budidaya Perusahaan Budidaya Ikan berbadan hukum,hektar,Nasional,Pencacahan Lengkap Perusahaan Budidaya Ikan,terbuka,f0374e66-ab0a-912c-bc85-0e98d664eada
+Luas panen jagung pipilan kering,Hektare,Provinsi,Survei Ksa Jagung (pendataan Statistik Pertanian Tanaman Pangan Terintegrasi Dengan Metode Kerangka Sampel Area Komoditas Jagung),terbuka,5438bfa7-3f21-e505-12b9-5d81418dcaba
+Luas panen padi,Hektare,Kabupaten/Kota,Survei Ksa Padi (pendataan Statistik Pertanian Tanaman Pangan Terintegrasi Dengan Metode Kerangka Sampel Area Komoditas Padi),terbuka,17cd2040-c7cf-e872-15f4-7893ce56d48f
+Luas Panen Tanaman Sayuran dan Buah-buahan Semusim (SBS),Hektar,Kecamatan,Statistik Pertanian Hortikultura,terbuka,551ad93f-ae95-d165-de0d-22ee614d8626
+Margin Perdagangan dan Pengangkutan (MPP),persen,provinsi,Survei Pola Distribusi Perdagangan di Indonesia,terbuka,7a6c1f9f-5986-869e-9724-b6d3bf16a286
+Moda transportasi utama yang digunakan dalam Perdagangan Antar Wilayah (PAW),persen,provinsi,Survei Perdagangan 2022,terbuka,2ee90f61-7409-a847-b3de-18de7c33dd4f
+Net lending/net borrowing,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,3788c8a8-1f7c-cb49-40f4-7ae2d421ff21
+Net lending/net borrowing,Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,578c4f20-93dd-bb90-e265-2c349e3e95d2
+Net profit margin (NPM),persen,Nasional,,terbatas,5617190b-40a7-ca34-4044-8ecee4c9718c
+Nilai Konsumsi,Rupiah,"Kabupaten/Kota, Provinsi, Nasional",Survei Biaya Hidup,terbuka,653fe038-d658-b3b7-406d-73921187330a
+Nilai pembelian,rupiah,Provinsi,Survei Perdagangan 2022,terbuka,22a71a70-f120-0433-44e4-452d3f1cdd63
+Nilai Pembelian Barang Antar Wilayah,Rupiah,Provinsi,Survei Perdagangan Barang Domestik,terbuka,16f4a662-4755-54b8-0f96-8cd5a7f22d60
+Nilai Pendapatan Disposabel,Juta Rupiah,Nasional,,terbatas,700cdeaa-daff-2f2d-0e55-85598491eccd
+Nilai pendapatan primer,Juta Rupiah,Nasional,,terbatas,ed9a076d-666b-ff1c-dc0b-296a365c2f52
+"Nilai Pengeluaran Bahan Bakar dan Pelumas (bensin, solar, minyak tanah, oli, dll)",rupiah,Provinsi,Pencacahan Lengkap Perusahaan Peternakan Ternak Sapi Perah Tahunan Indonesia,terbuka,c3e40bee-70cc-6067-847c-0e5a97dd0d7e
+Nilai penjualan,rupiah,Provinsi,Survei Perdagangan 2022,terbuka,6bb6407c-0839-fd50-27bf-dda048c07618
+Nilai Penjualan Antar Wilayah,Rupiah,Provinsi,Survei Perdagangan Barang Domestik,terbuka,48265639-80f3-3029-c058-9e79728e71ed
+Nilai Pinjaman Neto,Juta Rupiah,Nasional,,terbatas,29ea7257-9b2e-e99f-fdc6-ae2c708033ba
+Nilai produksi perikanan yang dijual di TPI,Ribu Rupiah,Nasional,Pencacahan Lengkap Pelabuhan Perikanan dan Tempat Pelelangan Ikan,terbuka,b26af378-5cb3-4cc5-07f6-7e3b277a8c8d
+nilai produksi perusahaan,rupiah,nasional,Pencacahan Lengkap Perusahaan Peternakan Ternak Besar dan Kecil Tahunan Indonesia,terbuka,45b206c8-97ac-e3fb-49c9-c2bbdd73a989
+Nilai produksi Tumbuhan/Satwa Liar,Ribu rupiah,Nasional,Pencacahan Lengkap Perusahaan Penangkaran Tumbuhan dan Satwa Liar,terbuka,6311ae29-0118-4b99-d510-220a56ab11cb
+Nilai surplus usaha,Juta Rupiah,Nasional,,terbatas,7c8b80ea-d33e-3564-a39c-3cb107f5d909
+Nilai Tabungan,Juta Rupiah,Nasional,,terbatas,73801961-c517-7c2f-4156-07ffaab04ed7
+Nilai Tambah Bruto,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,0d2cd460-a944-5b75-c805-c569cc7ad7a0
+Nilai Tambah Bruto,Juta Rupiah,Nasional,,terbatas,6c7eae83-2eb8-4cb1-dd7e-18d7b281453b
+Nilai Tambah Bruto (B1g),Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,b857b0d4-eb6c-f857-1261-8cdad90b6197
+Nilai tambah bruto (NTB),Juta Rupiah,Nasional,,terbatas,94147c6e-7262-ad30-9cf8-b88eb2a4a15c
+Nilai tambah pertanian per tenaga kerja menurut kelas usaha tani tanaman/ peternakan/ perikanan/kehutanan,rupiah per tenaga kerja,"Nasional, Provinsi",Kompilasi Data Indikator Tujuan Pembangunan Berkelanjutan (Sustainable Development Goals) Indonesia,terbuka,d60e286f-dc50-de66-9531-0dff1e01bd6e
+Nilai Transaksi E-commerce,Rupiah,Nasional,Survei E-Commerce Indonesia,terbuka,71aefa49-9267-fbcc-94bb-b001898070e2
+Nilai Tukar Nelayan (NTN),tidak ada,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,a090d9a6-bf6d-2d0e-e70f-1020da89e9bb
+Nilai Tukar Pembudidaya Ikan (NTPi),tidak ada,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,aedd1e70-31c4-98b6-b6fb-49b7db1f26d9
+Nilai Tukar Petani,tidak ada,Provinsi dan Nasional,Survei Harga Produsen Perdesaan,terbuka,6b1419b4-0ca9-c68d-6070-370a3df905b5
+Nilai Tukar Petani,-,"Nasional, Subsektor, Provinsi",Survei Harga Perdesaan di Indonesia,terbuka,c44105b7-4ca3-0ad8-b777-6fd027fb0be3
+Nilai Tukar Petani,-,Provinsi dan Nasional,Survei Harga Konsumen Perdesaan,terbuka,09aa4cc3-37a7-2a23-d364-68261d1cee18
+Nilai Tukar Petani Hortikultura (NTPH),-,"Provinsi, Nasional",Survei Harga Perdesaan di Indonesia,terbuka,e853ddf1-011b-fa98-5f65-b191c9e4a40b
+Nilai Tukar Petani Perikanan (NTNP),tidak ada,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,9ba592ed-bcb9-86bc-915c-7a00bcfcb774
+Nilai Tukar Petani Peternakan (NTPT),tidak ada,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,43756c5a-ed5a-cc50-17a2-9963bcc4f52f
+Nilai Tukar Petani Tanaman Pangan (NTPP),tidak ada,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,e87fac04-c25c-b2ef-4b18-67513285fe46
+Nilai Tukar Petani Tanaman Perkebunan Rakyat (NTPR),-,Provinsi dan Nasional,Survei Harga Perdesaan di Indonesia,terbuka,1f512505-293d-3d90-c8be-aab1767f6e03
+NTB Atas Dasar Harga Berlaku,Juta Rupiah,Nasional,,terbatas,1909b88f-b1b2-69e1-6860-98a0156a8511
+NTB Atas Dasar Harga Konstan,Juta Rupiah,Nasional,,terbatas,9115bcf7-03a6-5b16-54e9-515cac4c8f02
+Output,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,b232d570-34dd-5579-1980-92be48758334
+PDB Lapangan Usaha atas Harga Berlaku,Milliar Rupiah,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,b180a7f9-2426-09d7-527a-d4d78f8e1492
+PDB Lapangan Usaha atas Harga Konstan,Milliar Rupiah,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,11828d5e-e8ec-31b3-a2e4-89a4d54d605f
+Pekerja dengan Jam Kerja Berlebih,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,a92d3a83-5401-d7b9-f22d-0a8e7c333e39
+Pendapatan Disposabel,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,90cc29f0-470d-8f26-13ff-592a3ac27d32
+Pendapatan disposabel,Juta Rupiah,Nasional,,terbatas,e79e18c6-d56f-7d23-cbba-b021defe6fcd
+Pendapatan disposabel bruto (B6g),Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,0ff2eb64-12c8-6a22-4616-4b3c7e4c3856
+Pendapatan Domestik,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,70e3f86d-78aa-5a82-d37f-7a10ccff690b
+Pendapatan industri pengolahan mikro dan kecil,ribu rupiah,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,77ade9d9-c2db-e3fa-706d-09bc0d86b922
+Pendapatan Kepemilikan Domestik,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,4fffe6ab-7a7f-d205-1861-11c92f73b1f7
+Pendapatan Kepemilikan ke Luar Negeri,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,fb4e0cfc-40c1-69dc-ffe1-31b4dd695ec4
+Pendapatan Nasional Bruto,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,760a3937-85d9-9cde-3f4c-f359131aa31f
+Pendapatan Nasional Bruto (PNB),Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,981c1266-ddb1-108c-b99d-450a2127ae1a
+Pendapatan primer,Juta Rupiah,Nasional,,terbatas,2ff635be-2af5-83ab-90ad-511322670c3b
+Penduduk Bekerja Menurut Status Pekerjaan Utama,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,795037ef-e4b3-6129-f75c-37a2a676cc35
+Pengeluaran industri pengolahan mikro dan kecil,ribu rupiah,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,0ddbb5e7-8f13-160d-3627-e77a9e46e690
+Pengeluaran Konsumsi Rumah Tangga,miliar rupiah,Nasional,Kompilasi Data Penyusunan Pdb Pengeluaran Komponen Pengeluaran Konsumsi Rumah Tangga (pkrt),terbuka,fbd4e5a1-2937-a369-6f7d-68f0a72fe7ef
+Pengeluaran Perlindungan Eksternal,Juta Rupiah,Nasional,,terbatas,466392d7-bbf1-0635-6f1c-25344fc875a9
+Pengeluaran perusahaan penangkapan ikan yang berbadan hukum,Juta Rupiah,Nasional,,terbatas,4229b23e-c17c-7664-c223-e27bcb63bc88
+Pengeluaran perusahaan penangkapan ikan yang berbadan hukum,Juta Rupiah,Nasional,Pencacahan Lengkap Perusahaan Penangkapan Ikan,terbuka,1e1bda2e-8ca9-688d-7523-962d76f787cf
+Penggunaan Energi Domestik Neto,Joule,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,c7f3ccd3-30b6-fb1c-ba7b-a2e568f360c8
+Penyesuaian atas perubahan pada hak pensiun dari Luar Negeri,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,ad82934a-11b6-dcec-06dd-217619a730ea
+Persentase Anak 0-5 Bulan yang Menerima ASI Eksklusif,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional dan Modul Konsumsi Pengeluaran,terbuka,24902135-13e9-7d37-b7aa-ff8612533ec0
+Persentase Anak Berusia 0-5 Bulan yang Mendapatkan ASI Eksklusif,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,bad3e853-c961-2b0b-d9da-971f7f619948
+Persentase Anak Berusia 0-5 Bulan yang Mendapatkan ASI Eksklusif,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,96fad28f-3c63-6c6a-ccda-231a33696543
+Persentase Anak Berusia 12-23 Bulan yang Mendapatkan Imunisasi Dasar Lengkap,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,6d82f921-745c-0be5-82fc-439b21fef179
+Persentase Anak Berusia 12-23 Bulan yang Mendapatkan Imunisasi Dasar Lengkap,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,65eeab9e-470c-5ce0-8710-4dd8a3c5f2e0
+Persentase Anak Usia 10—17 Tahun yang Bekerja,persen,Nasional,Survei Angkatan Kerja Nasional Februari 2024,terbuka,4b3f40cf-f58e-a35e-f47a-2ca3e5be6ddb
+Persentase Anak Usia 10—17 Tahun yang Bekerja,persen,Nasional,Survei Angkatan Kerja Nasional,terbuka,90a0ffb7-8862-e565-4a45-9bdfeee5b6fc
+Persentase anggota legislatif laki-laki,Persen,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Penyusun Indeks Ketimpangan Gender di Indonesia,terbuka,de50e430-ff80-812a-80b8-b728e4ed4a2d
+Persentase anggota legislatif perempuan,Persen,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Penyusun Indeks Ketimpangan Gender di Indonesia,terbuka,d0138a56-873b-bc0d-c72f-b884d5c567e3
+Persentase cara pengendalian organisme pengganggu tanaman rumah tangga pertanian tanaman pangan,Persen (%),Provinsi,Survei Ubinan Tanaman Pangan di Indonesia,terbuka,cf25b8e0-5c40-6dcb-0949-6e64db3726d8
+Persentase Data yang Dibutuhkan Konsumen,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,67314b76-cd69-8426-28aa-1607191aff6e
+Persentase Data yang Dibutuhkan Menurut Wilayah PST dan Jenis Perolehan Datanya,Persen,Kabupaten/Kota,,terbatas,45b6c1fc-e2d8-f5aa-2dfa-4d01e40e4d16
+Persentase Ekspor pada International Bunker,Persen,nasional,,terbatas,8fe42e88-f085-b5bd-7932-e9e7c26d7677
+Persentase individu yang memiliki/menguasai telepon seluler,persen,provinsi,Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,5bb7532a-67d2-c147-4536-d0ee77be92ff
+Persentase individu yang mengakses internet,persen,provinsi,Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,b2aae538-df98-dbfa-f786-1f4ce0b96740
+Persentase jenis lahan rumah tangga pertanian tanaman pangan,Persen (%),Provinsi,Survei Ubinan Tanaman Pangan di Indonesia,terbuka,f99fd526-925e-977c-573b-8157902069ad
+Persentase keanggotaan kelompok tani rumah tangga pertanian tanaman pangan,Persen (%),Provinsi,Survei Ubinan Tanaman Pangan di Indonesia,terbuka,9da0bf60-66a0-4e40-ba60-a773342d4cde
+Persentase Komuter,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,8801d3c9-20c5-df88-67df-67bb3b997215
+Persentase Komuter,persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,e28d88d9-6a3f-e5c2-1d05-422d551235d7
+Persentase Konsumen,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,30202ec3-ac85-de49-d84d-e7d4cbb7226a
+"Persentase Konsumen (K/L/OPD) Menurut Wilayah PST dan Penggunaan Data BPS untuk Perencanaan, Monitoring, dan Evaluasi Pembangunan Nasional",Persen,Kabupaten/Kota,,terbatas,95d21c3e-2743-7b9d-e36f-fc396794d798
+Persentase Konsumen Menurut Wilayah PST dan Fasilitas yang Digunakan Untuk Memperoleh Layanan BPS,Persen,Kabupaten/Kota,,terbatas,961646bd-0531-15ae-3e14-aa1404cf9b02
+Persentase Konsumen Menurut Wilayah PST dan Instansi/Institusi,Persen,Kabupaten/Kota,,terbatas,dfa4853b-4954-d068-6f3f-6ff9584d3904
+Persentase Konsumen Menurut Wilayah PST dan Jenis Kelamin,Persen,Kabupaten/Kota,,terbatas,d3a99c7a-b307-dd50-561b-15aec410bca1
+Persentase Konsumen Menurut Wilayah PST dan Jenis Layanan yang Digunakan,Persen,Kabupaten/Kota,,terbatas,18889b9f-dce1-60cc-ea77-8ca5f60c4b2c
+Persentase Konsumen Menurut Wilayah PST dan Kelompok Umur,Persen,Kabupaten/Kota,,terbatas,b1bcc5b5-dd63-fb97-3de1-0c252c8471a5
+Persentase Konsumen Menurut Wilayah PST dan Pekerjaan Utama,Persen,Kabupaten/Kota,,terbatas,5da9a66a-17f7-d979-6403-b14b5cd43443
+Persentase Konsumen Menurut Wilayah PST dan Pemanfaatan Utama Hasil Kunjungan,Persen,Kabupaten/Kota,,terbatas,1746e5d1-4013-b155-9785-98230bbbd6cb
+Persentase Konsumen Menurut Wilayah PST dan Pendidikan Tertinggi yang Ditamatkan,Persen,Kabupaten/Kota,,terbatas,ae7df6fb-0d58-8d94-d61e-6fa4415f6597
+Persentase Konsumen Menurut Wilayah PST dan Penggunaan Data BPS Sebagai Rujukan Utama,Persen,Kabupaten/Kota,,terbatas,38a5302b-4c9a-addf-61e5-46ccb8e83300
+Persentase Konsumen yang Puas Terhadap Akses Data Menurut Wilayah PST,Persen,Kabupaten/Kota,,terbatas,b0f7b00b-63ee-0684-d682-91c2ed4d5087
+Persentase Konsumen yang Puas Terhadap Akurasi Data Menurut Wilayah Penyedia Data,Persen,Kabupaten/Kota,,terbatas,2b25f400-910e-ff47-474b-a7a9cfce8368
+Persentase Konsumen yang Puas Terhadap Data Menurut Wilayah Penyedia Data dan Ragam Data,Persen,Kabupaten/Kota,,terbatas,b3705c51-3a82-ad44-17cb-90fbdb414024
+Persentase Konsumen yang Puas Terhadap Jenis Data Metodologi dan Informasi Statistik dari Wilayah Penyedia Data BPS Pusat Menurut Dimensi Kualitas Data,Persen,Kabupaten/Kota,,terbatas,134bf55f-3cce-9a75-441d-93cb64be7e74
+Persentase Konsumen yang Puas Terhadap Jenis Data Neraca dan Analisis Statistik dari Wilayah Penyedia Data BPS Pusat Menurut Dimensi Kualitas Data,Persen,Kabupaten/Kota,,terbatas,ad47d05b-65f3-6181-9ce1-c0da169cd1e4
+Persentase Konsumen yang Puas Terhadap Jenis Data Statistik Distribusi dan Jasa dari Wilayah Penyedia Data BPS Pusat Menurut Dimensi Kualitas Data,Persen,Kabupaten/Kota,,terbatas,b03df322-be19-71a0-4b5a-4694cbbb9fdd
+Persentase Konsumen yang Puas Terhadap Jenis Data Statistik Produksi dari Wilayah Penyedia Data BPS Pusat Menurut Dimensi Kualitas Data,Persen,Kabupaten/Kota,,terbatas,1d90e324-fa8f-57e7-6a1b-5aa97ec16032
+Persentase Konsumen yang Puas Terhadap Jenis Data Statistik Sosial dari Wilayah Penyedia Data BPS Pusat Menurut Dimensi Kualitas Data,Persen,Kabupaten/Kota,,terbatas,bd8a3825-350f-cba1-ef70-3200ff83832e
+Persentase Konsumen yang Puas Terhadap Kelengkapan Data Menurut Wilayah Penyedia Data,Persen,Kabupaten/Kota,,terbatas,1439b2ee-5239-d9bf-8dd0-1417fcff5c63
+Persentase Konsumen yang Puas Terhadap Kemutakhiran Data Menurut Wilayah Penyedia Data,Persen,Kabupaten/Kota,,terbatas,a899142f-03d8-1ff1-d7ab-87586a0821ad
+Persentase Konsumen yang Puas terhadap Kualitas Data,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,033ab39e-a5fd-b24f-358c-cce555f0a095
+Persentase Konsumen yang Puas terhadap Pelayanan Data dan Informasi Statistik BPS,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,d9fa47fa-945d-1bff-c305-fb7a4521a2a1
+Persentase Konsumen yang Puas Terhadap Pelayanan Menurut Wilayah PST,Persen,Kabupaten/Kota,,terbatas,2ba8b665-2db8-8ba0-57c5-080dcce7c028
+Persentase Konsumen yang Puas Terhadap Pelayanan Menurut Wilayah PST dan Atribut Pelayanan,Persen,Kabupaten/Kota,,terbatas,c62b91be-c892-c061-7e52-92310cb3522b
+Persentase konsumen yang puas terhadap penerapan perilaku anti korupsi,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,21029422-05c9-1d24-c467-83f83903d9c2
+Persentase Konsumen yang Puas terhadap Sarana dan Prasarana,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,71afaa25-8947-6677-b97d-11c51a1f5a17
+Persentase Konsumen yang Puas Terhadap Sarana dan Prasarana Menurut Wilayah PST,Persen,Kabupaten/Kota,,terbatas,0cc08e5e-757a-401f-9c17-a6f0b902faa9
+Persentase Kontribusi Ekspor Produk Industri Berteknologi Tinggi,persen,Provinsi,Kompilasi Data Indikator Tujuan Pembangunan Berkelanjutan (Sustainable Development Goals) Indonesia,terbuka,32904512-b94c-26a4-2e4c-0ab30a538418
+Persentase kunjungan wisatawan,Persen,Nasional,Passenger Exit Survey,terbuka,0bde3fb2-8085-2481-f17b-58ab1a99442a
+Persentase kunjungan wisatawan mancanegara,Persen,Nasional,Survei Pengeluaran Wisatawan Mancanegara Nasional/Passenger Exit Survey Nasional,terbuka,49b43482-e1b8-2c60-9c3e-0ddbd4b5fe53
+Persentase lulusan pendidikan tinggi yang mendapatkan pekerjaan dalam 1 tahun setelah kelulusan,Persen,Nasional,,terbatas,b3dd350b-81c5-1c8c-bd2e-338cdf9ab4b1
+Persentase lulusan pendidikan vokasi yang mendapatkan pekerjaan dalam 1 tahun setelah kelulusan,Persen,Nasional,,terbatas,9cfa4dc0-c835-fbe1-a1f9-e3eb7f83caf7
+Persentase Migran Keluar Risen,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,16c9b3cd-07ab-3ddd-3c22-c39e3ef670f8
+Persentase Migran Keluar Risen,Persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,b54a160d-3431-294a-62d8-8f49e937812b
+Persentase Migran Keluar Seumur Hidup,persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,05c52407-efa7-594d-d7a6-1c60815b2718
+Persentase Migran Keluar Seumur Hidup,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,72b29a70-dc73-bba2-5a71-0d4d5ac389eb
+Persentase Migran Keluar Total,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,428024f9-97bb-25d7-a37c-365ac74956c8
+Persentase Migran Masuk Risen,persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,f76460b4-33f5-f942-e4a9-eae11bc1df4f
+Persentase Migran Masuk Risen,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,1e44f2ed-bc0e-8868-da48-a85dd3326563
+Persentase Migran Masuk Seumur Hidup,Persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,1dce07d8-057a-eda9-e188-deb602dd83b4
+Persentase Migran Masuk Total,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,b3fc1c59-fbd6-e059-1b83-c3a9d63fd20e
+Persentase Migran Neto Risen,Persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,8b3d5850-e91d-bfb5-7ca1-937a614577fc
+Persentase Migran Neto Risen,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,86f08347-470f-06af-fa5f-e4b6aba6b409
+Persentase Migran Neto Seumur Hidup,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,1b8c86ea-5ecf-682c-a437-8d60c1f12737
+Persentase Migran Neto Seumur Hidup,persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,ca7b2b4a-ee98-84bf-ccc9-5ce136f10e8d
+Persentase Migran Neto Total,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,d5c5a77f-10ab-9ec1-5f2c-15e3d64a0d99
+Persentase Observasi Harga Gabah di Bawah Harga Pembelian Pemerintah (HPP),Persen,Nasional,Survei Harga Produsen Gabah,terbuka,c99562d6-9780-a8e7-5cb2-610a4e133d17
+Persentase Pekerja Anak,Persen,Nasional,Survei Angkatan Kerja Nasional Agustus,terbuka,104a4821-95b5-ed2d-cf9f-9bc82a97637b
+Persentase pekerja disabilitas sebagai pekerja formal,Persen,Nasional,Survei Angkatan Kerja Nasional,terbuka,d9c30f39-bcc1-3b81-a87e-4217791cec1d
+Persentase pekerja lulusan pendidikan menengah dan tinggi yang bekerja di bidang keahlian menengah tinggi,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,15beb1f5-7093-6eac-a65a-c9c704bb70a2
+Persentase pekerja lulusan pendidikan menengah dan tinggi yang bekerja di bidang keahlian menengah tinggi,Persen,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,89710a75-719f-3832-d929-33fed439dc37
+Persentase Pencarian Data Menurut Wilayah PST dan Level Data,Persen,Kabupaten/Kota,,terbatas,48404ec8-d213-de8e-cb28-314509cec02a
+Persentase Pencarian Data Menurut Wilayah PST dan Periode Data,Persen,Kabupaten/Kota,,terbatas,6dc3ae02-7265-c057-338c-3fd6935591a8
+Persentase Pencarian Data Menurut Wilayah PST dan Ragam Data,Persen,Kabupaten/Kota,,terbatas,14196bd2-f948-a59a-8490-2ebc28dc77f9
+Persentase Penduduk Berumur 0–59 Bulan (Balita) yang Pernah Diberi Imunisasi,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional dan Modul Konsumsi Pengeluaran,terbuka,c66285f8-c943-2115-c6d1-0b7a473d2bcd
+"Persentase Penduduk Berumur 15—24 Tahun yang Sedang Tidak Sekolah, Bekerja, atau Mengikuti Pelatihan (NEET)",persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,6328ef35-46be-18b5-fbec-94e095e9ac98
+"Persentase Penduduk Berumur 16—30 Tahun yang Sedang Tidak Sekolah, Bekerja, atau Mengikuti Pelatihan (NEET)",Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,5a6c7010-5acb-f0a7-f3cb-d9a5b1be709b
+Persentase Penduduk Buta Huruf,Persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,0feb9d0f-89a7-e846-6647-3e59664fbfc2
+Persentase Penduduk Lanjut Usia (Lansia),persen,kabupaten/kota,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,1ded0ff1-6915-60e8-3e97-7668c14c4516
+Persentase Penduduk Lansia,Persen,"Nasional, Provinsi, Kabupaten/Kota",,terbatas,b95ab192-30b8-1f2d-96c8-efe83174b7c3
+Persentase Penduduk Miskin,persen,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Statistik Kemiskinan dan Ketimpangan Indonesia,terbuka,b8d99ac9-22d3-8e35-1fcb-6b1acf3a6d8f
+Persentase Penduduk Miskin,persen,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Penghitungan dan Analisis Kemiskinan Makro di Indonesia,terbuka,2d5b7660-7db5-31bb-7db3-d09d201e0c6e
+Persentase Penduduk Miskin di Daerah Tertinggal,persen,Nasional,Kompilasi Data Indikator Tujuan Pembangunan Berkelanjutan (Sustainable Development Goals) Indonesia,terbuka,da055ca6-9e12-9384-0b52-68c338ae1bd7
+Persentase penduduk umur 5 tahun ke atas yang bisa berbahasa asing,Persen,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,7c0b7d58-2378-3d02-7548-098030630721
+Persentase penduduk umur 5 tahun ke atas yang bisa berbahasa Indonesia,Persen,provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,4092bb5b-0ff9-584f-ea75-7a0ce05caf30
+Persentase penduduk umur 5 tahun ke atas yang menggunakan bahasa daerah,Persen,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,de18e797-676b-4e73-6638-705659d73277
+Persentase Penduduk Umur >=15 Tahun yang Merokok,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,06995af1-4fbf-2ee6-dd8d-291dc03c6c3f
+Persentase Penduduk Umur >=15 Tahun yang Merokok,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,159d1905-b793-ec00-aa88-0df76265161e
+Persentase Penduduk yang Memiliki Asuransi Swasta,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,97cacc47-c24c-aa76-9caa-5c6d8e1ea17a
+Persentase Penduduk yang Memiliki Asuransi Swasta,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,c1f5e025-ee3f-9cb2-db1b-fd12266d0ee5
+Persentase Penduduk yang Memiliki BPJS Kesehatan Non-Penerima Bantuan Iuran (Non-PBI),persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a9c1963b-e93b-e21f-8ea7-523aa20d7cf1
+Persentase Penduduk yang Memiliki BPJS Kesehatan Non-Penerima Bantuan Iuran (Non-PBI),persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,dd75ee78-6671-3752-92e8-31b3f5f5fb76
+Persentase Penduduk yang Memiliki BPJS Kesehatan Penerima Bantuan Iuran (PBI),persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,64b0b691-2f13-9186-1b7f-cf3c2579609e
+Persentase Penduduk yang Memiliki BPJS Kesehatan Penerima Bantuan Iuran (PBI),persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a3a38952-cd3c-828e-642c-11e323a0d1ce
+Persentase Penduduk yang Memiliki Jaminan Kesehatan Perusahaan/Kantor,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,04af769c-aa44-fb53-c545-76d9d04c0ebf
+Persentase Penduduk yang Memiliki Jaminan Kesehatan Perusahaan/Kantor,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,42182abb-4c66-2cbb-1249-92f7591f6c19
+Persentase Penduduk yang Memiliki Jaminan Kesehatan Perusahaan/Kantor,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,57c4dee0-6c6c-d687-e12c-f997f8ca5037
+Persentase Penduduk yang Memiliki Jamkesda,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,8af25c7f-7880-bb89-8800-d9c7b09996ce
+Persentase Penduduk yang Memiliki Jamkesda,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,05408e9d-5a64-55ee-feb3-4e84c65475bb
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,4b3f2487-6925-cf1d-dc0a-1278d3978e31
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,64625e85-33de-da41-4823-0e53f5d2f265
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Rawat Jalan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,14e8bff7-4d53-faf1-e916-9051842be205
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Rawat Jalan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,6a6ffc52-7cc7-4e3e-0e3d-8c0f3a1b5860
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Alasan Lainnya,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,50d45245-51ae-38b1-7cae-ef5f818c65fa
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Alasan Lainnya,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,d773d4ec-6b49-98a4-24eb-47b2354abf1f
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Khawatir Terpapar Covid-19,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,4895ef00-92a7-8a2a-b940-9df87fdb2427
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Mengobati Sendiri,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,26fffb6a-2b57-a771-c121-9c7e1ee693c1
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Mengobati Sendiri,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,59aa2e29-29d4-6e25-2058-3e23bf36c8e9
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Merasa Tidak Perlu,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,2234727d-c55c-88bb-6601-ec16d0c29d61
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Merasa Tidak Perlu,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,462933f6-f97b-ca1b-95b4-924b8c97e4d0
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Ada Sarana Transportasi,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,6ba18e2f-cd43-39b8-79a9-6b17ec4616a3
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Ada Sarana Transportasi,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,ecd633d2-8844-721e-0551-8fa09f638da6
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Ada yang Mendampingi,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,0f82845d-de23-a6da-ecf3-bfff75105a77
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Ada yang Mendampingi,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,ffc328fc-83cf-0bce-9554-c7b46592b94a
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Punya Biaya Berobat,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,58d1513b-9c32-7ef1-79e0-dc1d4b7bb264
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Punya Biaya Berobat,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,5fb456bd-a843-9da2-54a3-a372ec3da5e7
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Punya Biaya Transpor,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,d5e11448-4507-2d64-4a74-736a7b6ae429
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Tidak Punya Biaya Transpor,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a41e7860-36b1-efd5-1ce8-2b1ce7a3300a
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Waktu Tunggu Pelayanan Lama,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,0948642e-56a1-4969-4d50-66aaee3ebd2a
+Persentase Penduduk yang Mempunyai Keluhan Kesehatan dan Tidak Rawat Jalan Karena Waktu Tunggu Pelayanan Lama,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,f4cbef28-2986-e309-eef8-0157c1fc09cf
+Persentase Penduduk yang Mudah Mengakses Transportasi Publik,Persen (%),"Nasional, Provinsi, dan Kabupaten/Kota",Kompilasi Data Penduduk yang Mudah Mengakses Transportasi Publik,terbuka,917ab1e4-e87c-7948-3247-c72e050925ec
+Persentase Pengeluaran Perlindungan Lingkungan,Persen,Nasional,,terbatas,a9792ded-bb3c-e219-82cd-458e701b1c31
+"Persentase pengguna data yang menggunakan data BPS sebagai dasar perencanaan, monitoring, dan evaluasi pembangunan nasional/daerah",Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,a38d273f-4bbc-815b-a341-8a9627805e0c
+Persentase Penggunaan Energi Terbarukan,persen,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,45b9a996-c714-f8e8-50bc-87b82920cecd
+Persentase Perolehan Data,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,08077668-cc06-4c3c-cc9a-025620de8401
+Persentase Perolehan Data Menurut Wilayah PST dan Wilayah Penyedia Data,Persen,Kabupaten/Kota,,terbatas,7518a821-047b-f5e8-f890-98bd20e68f70
+Persentase pola tanam jajar legowo rumah tangga petani padi,Persen (%),"Nasional, Provinsi",Survei Ubinan Tanaman Pangan di Indonesia,terbuka,63ad5395-3707-02a4-6c06-95ddb1fa502b
+Persentase Produksi Barang dan Jasa Lingkungan,Persen,Nasional,,terbatas,80d4d3d5-d2f0-41f9-9e30-6b24a156879a
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak Berupa Arang/Briket,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,3f9e5861-d5db-3505-9124-087d4f472377
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Arang/Briket,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,f20b0874-a706-fc42-7dc8-111fe5c95f0d
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Gas/Elpiji,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,123e4b1d-4569-2742-f098-82690462cc7c
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Gas/Elpiji,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,327957e1-63af-8b67-7035-026984398ca3
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Kayu Bakar,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,e228eb06-1aea-d1cc-15c0-c1d711e0bb3e
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak Berupa Kayu Bakar,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,0fbee64b-cbae-38f6-3c76-063930d9f8ba
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Lainnya,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a380069c-9949-42be-3c9e-691fad82c7b5
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak Berupa Lainnya,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,35207b1a-f402-4eb5-0079-e74d97737aa9
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Listrik,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,dad56a6f-a029-75c0-0bb5-052d23f6fbd0
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak Berupa Listrik,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,46f0a189-66c0-55a5-45ab-ac6731a55868
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak berupa Minyak Tanah,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,766296d8-5968-8d38-0309-f762e3d4d81e
+Persentase Rumah Tangga dengan Bahan Bakar Utama untuk Memasak Berupa Minyak Tanah,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,cf9e43a3-a213-2322-7ea4-e90a312f1c67
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar Bersama/Komunal,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,40032503-c2f0-938c-d417-bac83f4d23fe
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar Bersama/Komunal,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,c833c518-a54c-990a-d55f-3ed6c4b4deb7
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar Berupa MCK Umum,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,0395699a-01b6-887b-73bb-3bd44ef83d40
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar berupa MCK Umum,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,ef392cde-c412-1816-f913-8737d37ddba1
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar Sendiri,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,dd527374-783d-dee6-0fd0-90f98b68e2c9
+Persentase Rumah Tangga dengan Fasilitas Tempat Buang Air Besar Sendiri,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,23ca0cf8-39a6-f2e4-cd73-ab4ce3e2aab5
+Persentase Rumah Tangga dengan Status Penguasaan Bangunan Tempat Tinggal Kontrak/Sewa,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,d23ac4d6-c140-3b0b-6791-4d628238667d
+Persentase Rumah Tangga dengan Status Penguasaan Bangunan Tempat Tinggal Kontrak/Sewa,persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,2f679a03-548b-f47e-b7c2-689b38926029
+Persentase Rumah Tangga dengan Status Penguasaan Bangunan Tempat Tinggal Milik Sendiri,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a109ebd0-f483-8546-b21e-1766d6b46746
+Persentase Rumah Tangga dengan Status Penguasaan Bangunan Tempat Tinggal Milik Sendiri,persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,9e97311c-aa9b-661b-c694-c297e26f974a
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Air dalam Kemasan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,6523d1aa-6d82-842c-226b-f31915528310
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Air dalam Kemasan,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,c1c65746-4879-9141-e1d8-d0d224d4e0ea
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Lainnya,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,e84dfafe-95cc-90cd-5c7b-9d562ff2ad19
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Lainnya,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,33934f36-0784-8399-51c1-a4b17ea1f08a
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Leding,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,91e39a1b-ecc9-ff97-9bb6-cbbcc37c96c5
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Leding,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,7ed8fdab-af12-eca4-8cf0-2f7ac4d7554e
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Mata Air Tak Terlindung,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,b532d047-0c4f-21ed-517c-da4161d254f4
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Mata Air Tak Terlindung,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,da669dd3-52a3-7c70-3d27-311f10d80353
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Mata Air Terlindung,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,34273e04-0bfb-01c4-e63a-d01801960720
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Mata Air Terlindung,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,f3673c9e-38d9-de9f-ae1b-37d3e2932991
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Mata Air Terlindung,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,d1b66cae-e003-e06e-04cc-e5b9fbfd653f
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Sumur Tak Terlindung,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,8e2b42f0-10ea-a704-dd9c-9b6a99bcf481
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Sumur Tak Terlindung,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,b1b7c519-6c81-4bdb-22ed-c9be56502ef1
+Persentase Rumah Tangga dengan Sumber Air Minum Berupa Sumur Terlindung,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,faf76a47-7b91-baa2-5d7a-9092a888698f
+Persentase Rumah Tangga dengan Sumber Air Minum berupa Sumur Terlindung,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,d3475a6f-7bb8-c954-1f63-4051d9c906bd
+Persentase Rumah Tangga dengan Sumber Penerangan Berupa Bukan Listrik,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,64e29785-3149-4a13-2631-853505e603c5
+Persentase Rumah Tangga dengan Sumber Penerangan berupa Bukan Listrik,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,a15308c4-8837-d2c2-7b56-1dd8b189d0cd
+Persentase Rumah Tangga dengan Sumber Penerangan Berupa Listrik Non-PLN,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,1160d3f0-7225-3d53-8de9-df18e96d60ee
+Persentase Rumah Tangga dengan Sumber Penerangan berupa Listrik Non-PLN,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,76afe691-79e3-af59-a99a-ce45297f4b45
+Persentase Rumah Tangga dengan Sumber Penerangan berupa Listrik PLN,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,1ca6d781-dbb3-0d7b-acad-3c4f04abc8e9
+Persentase Rumah Tangga dengan Sumber Penerangan berupa Listrik PLN,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,86a5a27f-3859-1a29-1274-a1bd5325f4cf
+Persentase Rumah Tangga Usaha Pertanian,persen,Provinsi,Survei Kesejahteraan Petani Indonesia,terbuka,30eff098-8a13-d0c3-3add-59716652095e
+Persentase Rumah Tangga Usaha Pertanian,persen,provinsi,Survei Kesejahteraan Petani Indonesia,terbuka,6cc796a7-938c-cace-5ef5-680a6dcea16b
+Persentase Rumah Tangga Usaha Pertanian (RTUP) dengan Pemenuhan Kategori Lama Sekolah,Persen,Provinsi,Survei Kesejahteraan Petani Indonesia,terbuka,2eb64391-6340-26bf-7b59-a5a0b5ccc184
+Persentase Rumah Tangga Usaha Pertanian (RTUP) dengan Pemenuhan Tingkat Partisipasi Sekolah,Persen,Provinsi,Survei Kesejahteraan Petani Indonesia,terbuka,159c12f1-9d15-d421-0f0b-21b554470401
+Persentase Rumah Tangga Usaha Pertanian (RTUP) yang Memiliki Persetujuan Pembiayaan Kredit,Persen,Provinsi,Survei Kesejahteraan Petani Indonesia,terbuka,34d9ca1e-c37c-f9bd-d65a-94b638de2b4c
+Persentase Rumah tangga yang Memiliki Akses Internet,Persen,Provinsi,Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,6455eb95-4cab-72d6-2ced-9e97ff48d9ce
+Persentase Rumah Tangga yang Memiliki Akses terhadap Hunian yang Layak,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,656e1ad6-5bc2-e37c-b3ae-055321d3f6ba
+Persentase Rumah Tangga yang Memiliki Akses terhadap Hunian yang Layak,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,e5ae3c9f-e7d5-f1ce-21a3-b58981dd5f59
+Persentase Rumah Tangga yang Memiliki Fasilitas Tempat Buang Air Besar namun Tidak Menggunakan,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,1f41777e-a6a0-137c-e237-b82aedf8493f
+Persentase Rumah Tangga yang Memiliki Fasilitas Tempat Buang Air Besar Namun Tidak Menggunakan,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,a2dcf094-0475-c03b-bdd2-bfbfa9c0a7c1
+Persentase Rumah tangga yang Memiliki/Menguasai Komputer,Persen,Provinsi,Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,3d5a1dbe-4a01-2f07-f82c-a607c0a188fa
+Persentase Rumah Tangga yang Menempati Rumah dengan Atap Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,0ee4d8d8-868c-3505-f9e1-bc5029a8d644
+Persentase Rumah Tangga yang Menempati Rumah dengan Atap Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,ab2802e8-37bf-e481-fdd0-6f1d830f5b04
+Persentase Rumah Tangga yang Menempati Rumah dengan Dinding Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,a2c6ad3c-d065-a879-442b-071bad1ead9d
+Persentase Rumah Tangga yang Menempati Rumah dengan Dinding Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,d057d478-21b3-6233-67c6-3e480d784c23
+Persentase Rumah Tangga yang Menempati Rumah dengan Lantai Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,4613357c-18b8-9b10-dca5-48e6a602f6c7
+Persentase Rumah Tangga yang Menempati Rumah dengan Lantai Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,6b00ebb6-b980-fe2b-fdf2-7907d9e96c0c
+Persentase Rumah Tangga yang Menempati Rumah yang Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,00500d34-5ef3-fef7-58e5-12413d6a15b5
+Persentase Rumah Tangga yang Menempati Rumah yang Memenuhi Syarat Ketahanan Bangunan,Persen,Kabupaten/kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,dbc96051-b3af-2910-dad6-0cc6f21885dc
+Persentase Rumah Tangga yang Pernah Mengalami Kekurangan Air Minum untuk Kebutuhan Rumah Tangga selama Minimal 24 Jam,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional dan Modul Konsumsi Pengeluaran,terbuka,250165d8-b901-25c3-637a-2ab50e4397e3
+Persentase Rumah Tangga yang Tidak Memiliki Fasilitas Tempat Buang Air Besar,Persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,0699d324-659d-78ba-6bc0-266f0c5a275d
+Persentase Rumah Tangga yang Tidak Memiliki Fasilitas Tempat Buang Air Besar,persen,Kabupaten/Kota,Survei Sosial Ekonomi Nasional KOR dan Konsumsi Pengeluaran,terbuka,ee98cd98-9b22-8de0-506f-e6836b7e1b0a
+Persentase Tenaga Kerja Aktivitas Lingkungan,Persen,Nasional,,terbatas,4a5512a2-8285-ea15-b330-2eaa0825a246
+Persentase tenaga kerja usaha e-commerce,Persen (%),Nasional dan provinsi,Survei E-Commerce Indonesia,terbuka,eb62ca82-c3ab-55b5-39bf-c028a4757cc6
+Persentase tingkat kesesuaian kepuasan konsumen terhadap pelayanan,Persen,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,4fbafcef-38aa-4b33-863d-74b9b1a6669c
+Persentase usaha e-commerce,Persen (%),Nasional,Survei E-Commerce Indonesia,terbuka,049a981f-7b8b-86df-3b85-b0b1317e1f4d
+Pertumbuhan industri pengolahan mikro dan kecil,persen,"Nasional, Provinsi",Survei Industri Mikro dan Kecil Triwulanan,terbuka,7e9504b2-4492-25ab-a636-d30289783b8d
+Pertumbuhan jasa reparasi dan perawatan mobil,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,f7e2bfce-2f48-cc03-22cc-f302541a8ffd
+Pertumbuhan jasa reparasi dan perawatan sepeda motor,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,a93905d2-e359-8106-e33b-f9a4af3601c4
+Pertumbuhan Konsumsi Internal pariwisata,Persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,3589fe22-5dc0-bd09-aa1d-0abd127c6214
+Pertumbuhan Nilai Tambah Bruto Industri Pariwisata,Persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,03f9aead-66c8-2863-7b9e-07a9fe733a55
+Pertumbuhan perdagangan besar bukan mobil dan sepeda motor,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,8473136f-c281-1733-91dc-e69741f0f672
+Pertumbuhan perdagangan eceran bukan mobil dan sepeda motor,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,13c854d3-f209-2717-47b1-d73ab5ba13e2
+Pertumbuhan perdagangan mobil bekas,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,00cbe8de-0571-f769-2f03-94b831e0ff32
+Pertumbuhan perdagangan sepeda motor bekas,persen,Nasional,Survei Pola Usaha Non Pertanian Indonesia,terbuka,676ca842-1d14-f4ea-b1e7-5e954ad81a73
+Pertumbuhan Produksi Triwulanan Industri Manufaktur Skala Menengah dan Besar,Persen,"Wilayah, kode industri",Survei Industri Besar Dan Sedang Bulanan Indonesia,terbuka,42623759-ef7a-8008-4dfa-05f8c099e2fc
+Pinjaman Neto,Juta Rupiah,Nasional,,terbatas,e7137b8d-2747-f6db-2929-972566fb7d2e
+Precarious Employment Rate (PER),Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,7d20b8ff-fb95-18bc-3dbd-bb1cf92b98aa
+prevalensi disabilitas,persen,nasional,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,debfda6f-e369-2c67-fc3a-1b2cd6b728e2
+Produk Domestik Bruto Atas Dasar Harga Berlaku,Miliar Rupiah,Nasional,Kompilasi Data Produk Domestik Bruto (PDB) Indonesia sisi Pengeluaran,terbuka,03709f77-e25b-d558-59c9-ebd7537ec23d
+Produk Domestik Bruto Atas Dasar Harga Berlaku Jenis Pengeluaran,Miliar Rupiah,Nasional,Penyusunan Produk Domestik Bruto (PDB) Pengeluaran,terbuka,8c844c41-7cb6-90ba-3398-7493bea201f2
+Produk Domestik Bruto Atas Dasar Harga Konstan 2010,Miliar Rupiah,Nasional,Kompilasi Data Produk Domestik Bruto (PDB) Indonesia sisi Pengeluaran,terbuka,dc40b84e-d76f-dd91-49c9-afa1887ec74b
+Produk Domestik Bruto Atas Dasar Harga Konstan 2010 Jenis Pengeluaran,Miliar Rupiah,Nasional,Penyusunan Produk Domestik Bruto (PDB) Pengeluaran,terbuka,154f05ce-c333-7099-8ec8-dd49eb280139
+Produk Domestik Bruto Lapangan Usaha atas Harga Berlaku,Milliar Rupiah,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,a8a0c8ec-ca89-9d66-4047-eeaa2121d05b
+Produk Domestik Bruto Lapangan Usaha atas Harga Konstan,Milliar Rupiah,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,ff4902a2-1b86-c57f-040b-240318bf2b92
+Produk Domestik Bruto menurut Lapangan Usaha,Triliun Rupiah,Nasional,,terbatas,b4d5c0b0-86d9-2f73-61a9-001dec20a7e2
+Produk Domestik Bruto menurut Pengeluaran,Triliun Rupiah,Nasional,,terbatas,807ba937-6af2-7571-0925-097e0f89189c
+Produk Domestik Neto 1 (PDN 1),Rupiah,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,5fbfde66-3bbb-611d-0a15-b14402ee4dd5
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Berlaku (ADHB),miliar rupiah,Provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,865a01a4-659c-915b-dcd4-44d9c47519e1
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Berlaku (ADHB),miliar rupiah,"Provinsi, Kabupaten/Kota",Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,e0ccd476-5db2-9774-7c1b-db00ed574e71
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Berlaku (ADHB),miliar rupiah,Kabupaten/Kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,fa9cecf8-46c6-69d7-fc07-d5cd8c6c90d2
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Berlaku (ADHB) Menurut Jenis Pengeluaran,Miliar Rupiah,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB) Indonesia sisi Pengeluaran,terbuka,70e690f0-afbc-31e6-4a6b-2ae2a3cb1d77
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),miliar rupiah,"Provinsi, Kabupaten/Kota",Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,0a65bd23-a798-96ae-4a61-e104670468d6
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),miliar rupiah,Kabupaten/Kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,3540e2a3-88ea-e9d0-0ae5-beb744558480
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK),miliar rupiah,Provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,321c088c-a753-5bde-09fc-c2557c4279ab
+Produk Domestik Regional Bruto (PDRB) Atas Dasar Harga Konstan (ADHK) Tahun Dasar 2010 Menurut Jenis Pengeluaran,Miliar Rupiah,Provinsi,Kompilasi Data Produk Domestik Regional Bruto (PDRB) Indonesia sisi Pengeluaran,terbuka,210c0f3f-bac7-9cce-72fe-8a422813e7c3
+Produk Domestik Regional Bruto (PDRB) per Kapita,Juta Rupiah per Kapita,kabupaten/kota,Kompilasi PDRB Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,6eec3fdd-5409-32c0-1553-9b41cb66161e
+Produk Domestik Regional Bruto (PDRB) per Kapita,Juta Rupiah per Kapita,provinsi,Kompilasi PDRB Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,26daa2ac-8111-37b3-6aa5-ebe48d9e4293
+Produk Domestik Regional Bruto (PDRB) per Kapita,Juta Rupiah per Kapita,provinsi,Kompilasi Produk Domestik Regional Bruto (PDRB) Provinsi Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,611d0279-d198-30cd-235f-7e76c444d84f
+Produk Domestik Regional Bruto (PDRB) per kapita,Juta Rupiah,kabupaten/kota,,terbatas,65c22601-4df7-5115-6114-111b79ddd423
+Produk Domestik Regional Bruto (PDRB) Per Kapita,Juta Rupiah per Kapita,"provinsi, kabupaten/kota",Kompilasi Data Produk Domestik Regional Bruto (PDRB),terbuka,a2c3f0c8-8f66-3c58-9a85-6e73a8689727
+Produk Domestik Regional Bruto (PDRB) per Kapita,Juta Rupiah per Kapita,Kabupaten/kota,Kompilasi Produk Domestik Regional Bruto (PDRB) Kabupaten/Kota Menurut Lapangan Usaha Tahun Dasar 2010=100,terbuka,a366f53d-aa35-b046-3ec7-c60e4f1aee29
+Produksi beras,Ton,Kabupaten/Kota,Survei Ksa Padi (pendataan Statistik Pertanian Tanaman Pangan Terintegrasi Dengan Metode Kerangka Sampel Area Komoditas Padi),terbuka,d740620b-2005-b478-d00f-e6450b604f07
+Produksi Hasil Hutan Bukan Kayu,"Batang, Liter, Ton, Buah",Pulau,Pencacahan Lengkap Data Kehutanan Triwulanan di Indonesia,terbuka,ca94965d-2f58-f7a5-e96a-69a8df399ee1
+Produksi Kayu Bulat,meter kubik,Pulau,Pencacahan Lengkap Data Kehutanan Triwulanan di Indonesia,terbuka,59df6d1b-564b-4d72-3d14-473507bf2cde
+Produksi Kayu Olahan,m3,Pulau,Pencacahan Lengkap Data Kehutanan Triwulanan di Indonesia,terbuka,11649a42-18b4-8276-cea7-387956ff7be3
+Produksi padi,Ton,Kabupaten/Kota,Survei Ksa Padi (pendataan Statistik Pertanian Tanaman Pangan Terintegrasi Dengan Metode Kerangka Sampel Area Komoditas Padi),terbuka,e58e2b81-4b14-30a4-743d-40daef60176d
+Produksi Tanaman Hias (TH),Tangkai/Pohon,Kecamatan,Statistik Pertanian Hortikultura,terbuka,d5f238a6-f586-17bc-5fad-72b209b7891f
+Produksi Tanaman Sayuran dan Buah-buahan Semusim (SBS),Kuintal,Kecamatan,Statistik Pertanian Hortikultura,terbuka,dca545e1-a298-fd3a-22cf-b041feb1b607
+Produksi Tumbuhan/Satwa Liar,Kg/Ekor/Lembar/Rumpun/Pohon/Buah,Nasional,Pencacahan Lengkap Perusahaan Penangkaran Tumbuhan dan Satwa Liar,terbuka,0a08fe1b-b113-e927-e6f3-c28bad9fd66e
+Produktivitas kacang hijau,Kuintal/hektare,Kabupaten/Kota,,terbatas,6349b0a5-f665-2c52-6d07-8600fd1ef2de
+Produktivitas padi,Kuintal/hektare,Provinsi,Survei Ubinan Tanaman Pangan di Indonesia,terbuka,f8521d19-4469-1425-9193-6892932048c7
+Produktivitas palawija,Kuintal/hektar,Provinsi,Survei Ubinan Tanaman Pangan di Indonesia,terbuka,1b4c6387-9eee-4f63-19bf-06f18d0c8be0
+Produktivitas Tenaga Kerja,Rupiah per orang,nasional,,terbatas,043743ae-f0ed-9ba8-f412-fc74394e4acb
+Produktivitas Tenaga Kerja,Juta rupiah per orang,Nasional,,terbatas,73310838-1e2f-0e01-3290-fcf1642a5531
+Produktivitas tenaga kerja,juta per orang,Nasional,,terbatas,d0f7aeda-c2f1-3df8-3b9d-646269b229ba
+Profit Margin Perusahaan,Persen,Nasional,Kompilasi Data Statistik Keuangan Badan Usaha Milik Negara (BUMN),terbuka,3eda7368-ab18-3f44-8691-bffc8ac8e136
+Proporsi Areal Pertanian Produktif dan Berkelanjutan,-,Nasional,Survei Ekonomi Pertanian (SEP) 2024,terbuka,30bf14ad-b31a-8162-490a-574fb028980f
+Proporsi dari penduduk dewasa yang mendapatkan hak atas tanah yang didasari oleh dokumen hukum dan yang memiliki hak atas tanah berdasarkan jenis kelamin dan tipe kepemilikan,Persen,Provinsi,Sensus Pertanian 2023,terbuka,5fa22d31-6e80-0e4e-89ec-5164543fc9f2
+Proporsi dewasa (usia 15-59 tahun) dengan keterampilan teknologi informasi dan komunikasi (TIK),Persen (%),"Nasional, provinsi",Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,755616c7-9840-beb8-f2d0-878e992a3365
+Proporsi industri mikro dan kecil dengan pinjaman atau kredit,persen,Nasional,,terbatas,62dd921a-759b-7bfb-a5db-45fced364adb
+Proporsi Kawasan Hutan Terhadap Total Luas Lahan,Persen,Nasional,Kompilasi Sistem Terintegrasi Neraca Lingkungan dan Ekonomi Indonesia,terbuka,92dc10dd-b111-d2d0-700b-0af9dfbad402
+Proporsi Korban Kekerasan yang Melapor kepada Polisi,persen,Provinsi,Kompilasi Data Statistik Politik dan Keamanan Indonesia,terbuka,f4da9e07-6784-f8a3-6ea4-0b058186226e
+Proporsi Lapangan Kerja Informal,-,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,7a75beb8-e493-243c-e7fe-16d396155678
+Proporsi lapangan kerja informal,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,ca934e12-c3c8-4d71-03f0-fde6ace7a0f3
+Proporsi nilai tambah industri mikro dan kecil terhadap total industri,persen,Nasional,,terbatas,fe40eb67-f87f-01be-acf7-e9a26c254e78
+Proporsi pekerja formal yang mendapat jaminan sosial,Persen,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,a07d1ffd-17ad-3e62-3aa4-5e2587dbbb10
+Proporsi pekerja formal yang mendapat jaminan sosial,Persen,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,6f8ee80d-2fc7-4f58-3629-67bd9187f71b
+Proporsi pekerja informal yang mendapat jaminan sosial,Persen,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,db891118-2ab9-5d46-18ef-2f4802313a93
+Proporsi pekerja informal yang mendapat jaminan sosial,Persen,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,addd3c27-5325-efa8-91b0-5a62805e46df
+Proporsi pekerja yang bekerja pada bidang keahlian menengah dan tinggi,-,"Nasional, provinsi",Survei Angkatan Kerja Nasional Agustus,terbuka,2647eeff-caef-2d24-45e7-7294fcfe9c45
+Proporsi pekerja yang bekerja pada bidang keahlian menengah dan tinggi,-,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,69993187-3cc7-d877-b4d8-71e8718a28bc
+Proporsi pekerja yang rutin menggunakan internet,persen,Nasional,Survei Karakteristik Usaha,terbuka,73914b06-1878-6201-a1e7-c71d139cd4aa
+Proporsi pekerja yang rutin menggunakan komputer,persen,Nasional,Survei Karakteristik Usaha,terbuka,098da4de-32e1-8f86-319e-83f92e4b0e40
+"Proporsi penduduk bekerja dengan status berusaha sendiri, berusaha dibantu buruh tidak tetap, dan pekerja keluarga/tidak dibayar)",Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,c09cccc6-729f-b6a9-0127-5e86bae9f16a
+Proporsi Penduduk yang Mengalami Kejahatan Kekerasan,-,Provinsi,Kompilasi Data Statistik Politik dan Keamanan Indonesia,terbuka,6f58ba02-4bee-d1cd-f36a-7e6eba8f3743
+Proporsi Penduduk yang Merasa Aman Berjalan Sendirian di Area Tempat Tinggalnya,persen,Provinsi,Kompilasi Data Statistik Politik dan Keamanan Indonesia,terbuka,a4be4dac-9ffd-e8aa-035e-b047c6f18912
+Proporsi perempuan yang berada di posisi managerial,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,6c56149f-01cc-7a83-3002-4eb1dc36b0ff
+Proporsi remaja (usia 15-24 tahun) dengan keterampilan teknologi informasi dan komunikasi (TIK),Persen (%),"Nasional, provinsi",Kompilasi Data Statistik Telekomunikasi Indonesia,terbuka,9c830867-6c20-fa3a-883e-1c500df38e27
+Proporsi Tenaga Kerja pada Sektor Industri Manufaktur,persen,Nasional,Survei Angkatan Kerja Nasional Februari 2024,terbuka,7f16aff9-25aa-30f6-c96a-336839d05e1f
+Proporsi tenaga kerja pada sektor industri pengolahan,persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,563ee455-6c5b-60f5-866e-3d9a3ef00b4c
+Proporsi usaha dengan ekstranet,persen,Nasional,Survei Karakteristik Usaha,terbuka,581a8016-1903-c3fb-5706-64d5ab78d1f5
+Proporsi usaha dengan intranet,persen,Nasional,Survei Karakteristik Usaha,terbuka,efdedeff-55a1-fcb0-6490-5c957f0b6f7a
+Proporsi usaha dengan Local Area Network (LAN),persen,Nasional,Survei Karakteristik Usaha,terbuka,ae195e11-a4c1-ec4d-7ece-1a1898d72413
+Proporsi usaha yang melakukan pemesanan melalui internet,persen,Nasional,Survei Karakteristik Usaha,terbuka,f0ab462b-9bf2-3a56-9949-6c1b08190bcc
+Proporsi usaha yang memiliki website,persen,Nasional,Survei Karakteristik Usaha,terbuka,5c31b242-fcbc-e6f1-9588-788832126c3e
+Proporsi usaha yang menerima pesanan melalui internet,persen,Nasional,Survei Karakteristik Usaha,terbuka,9580fcd5-4501-7407-a239-1a791f2d8777
+Proporsi usaha yang menggunakan internet,persen,Nasional,Survei Karakteristik Usaha,terbuka,92ee60ec-4ca6-8949-e3be-44cd96f2dd81
+Proporsi usaha yang menggunakan internet berdasarkan tipe akses,persen,Nasional,Survei Karakteristik Usaha,terbuka,59493b8b-c7e9-8bdf-2e1c-f7f84f2abb33
+Proporsi usaha yang menggunakan internet berdasarkan tujuan,persen,Nasional,Survei Karakteristik Usaha,terbuka,13b565c8-ad7c-56a6-04da-975a8b992486
+Proporsi usaha yang menggunakan komputer,Persen,nasional,Survei Karakteristik Usaha,terbuka,23eeb79b-2a2a-98a8-4829-d12c98396726
+Rasio Belanja Terhadap Pendapatan,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,2c87501b-c42b-84eb-d00f-cf754f5dbacc
+Rasio Efektifitas Penerimaan Pajak,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,68b5acff-643e-e3c6-31d9-1e0f75429376
+Rasio Efektivitas Pendapatan Asli Daerah,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,845e4d25-0a52-478a-74a7-a428a6471a14
+Rasio input primer,-,Nasional,,terbatas,c4e93f98-c361-c8bc-37c2-0a19356d9385
+Rasio Jenis Kelamin,Laki-Laki Perseratus Perempuan,Kabupaten/kota,,terbatas,97b525d5-ca61-d3f3-184e-a6942deb25a6
+Rasio Jenis Kelamin,Laki-Laki Perseratus Perempuan,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,cf022dd4-d655-5ca1-7b39-b5d9e5db61ce
+Rasio Jenis Kelamin,laki-laki perseratus perempuan,kabupaten/kota,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,dd1f4df5-ee90-a2db-2bd9-74039cf511a7
+Rasio Kemandirian,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,921bc67e-e269-dff2-7a2b-deb3a6309feb
+Rasio Kepadatan Penduduk,orang per kilometer persegi,Provinsi,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,7239142f-7562-74c7-bc4d-a0edb68dadb8
+Rasio Ketergantungan,-,kabupaten/kota,Survei Penduduk Antar Sensus (SUPAS) 2025,terbuka,cbe2ac58-2e39-6d39-32ca-9f187fbf2d88
+Rasio Ketergantungan,-,Kabupaten/Kota,,terbatas,cdc0cf07-664f-4851-70eb-d95bf547f138
+Rasio Ketergantungan,-,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,dc688680-2cb7-00d1-0d0d-128a6f882507
+Rasio kewirausahaan,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,0c5808de-8479-93b5-a646-cdd3e2d3b9da
+Rasio kewirausahaan,persen,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,118ba730-5683-178a-6581-d124d4403959
+Rasio Kewirausahaan Perempuan,persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,621aa93e-8e93-b762-7480-991f5056729d
+Rasio Konsumsi Antara,-,Nasional,,terbatas,6beb0791-e98b-2a8a-81c6-92ebf2339d77
+Rasio Konsumsi Antara,-,Nasional,,terbatas,98882149-d5f5-17a4-5256-6563876b0fab
+Rasio Konsumsi Antara,Persen,Nasional,,terbatas,0756aaaf-174a-17b7-4c65-6da9468bfa92
+Rasio konsumsi antara,-,Nasional,,terbatas,0ef0ab76-7cde-f207-2196-cbcdea9c0a71
+Rasio Konsumsi Antara,Persen,nasional,,terbatas,10a262c5-aa85-57b2-6430-3456678ab808
+Rasio Likuiditas,Persen,Nasional,,terbatas,2606a1b3-d92e-53fc-4229-de030a43ff7b
+Rasio Margin Perdagangan,Persen,Nasional,,terbatas,8ae3a31e-b661-8753-8ef5-0445260629ba
+Rasio Market Surplus Perdagangan Eceran (RMS-PE),-,Nasional,,terbatas,73e7f6d9-b318-4d34-80e7-fcf1af210e13
+Rasio Marketed Surplus Perdagangan Besar (RMS-PB),-,Nasional,,terbatas,56a7000a-a453-84a1-1378-9f408687f1ae
+Rasio nilai tambah bruto,Persen,Nasional,,terbatas,679e381f-f36d-2e7d-6820-fd852a33204a
+Rasio Nilai Tambah Bruto,-,Provinsi,,terbatas,9a953561-7916-234e-6124-02ce9234d24d
+Rasio Nilai Tambah Bruto,-,Nasional,,terbatas,a57996a7-360c-d242-4ef4-20e2c5309e60
+Rasio Nilai Tambah Bruto,Persen,nasional,,terbatas,e0e3abe9-06f0-9ed4-2bae-cbc813bf4854
+Rasio Nilai Tambah Bruto (NTB),-,Nasional,,terbatas,171a4140-220d-2ce5-2375-f6dfc0bb2929
+Rasio Penduduk Bekerja Terhadap Penduduk Usia Kerja/Employment to Population Ratio (EPR),persen,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,af464009-5a44-31b7-f8a1-5b8ebcdc86d2
+Rasio Penduduk Bekerja Terhadap Penduduk Usia Kerja/Employment to Population Ratio (EPR),persen,provinsi,Survei Angkatan Kerja Nasional,terbuka,bcbd173b-c56e-0ee7-17d7-bedf33f3abd1
+Rasio Penduduk Bekerja Terhadap Penduduk Usia Kerja/Employment to Population Ratio (EPR),persen,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,e416543a-a58e-eb98-ee6b-e6e711ecc525
+Rasio Penerimaan Pajak,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,8028adf3-7eea-7358-a7d1-cd0f37748e26
+Rasio Produk Pariwista,persen,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,af5e40a0-c83a-75e4-18d4-157c4ad4f6fc
+Rasio Stok Migran Internasional (Kewarganegaraan),-,Nasional,Long Form Sensus Penduduk 2020,terbuka,65e9d14f-5715-6c85-92c2-000ac768472f
+Rasio Stok Migran Internasional (Tempat Lahir),-,Nasional,Long Form Sensus Penduduk 2020,terbuka,fb4a8640-1ba6-38cf-15d8-79e0c16ae6b9
+Rasio Tingkat Partisipasi Angkatan Kerja (TPAK) pemuda perempuan terhadap laki-laki,persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,72c93560-9854-6964-4aeb-8482c83071fe
+Rata-Rata Aset,Miliar Rupiah,Nasional,,terbatas,18124254-1b22-0977-6092-6f916e5e9e97
+rata-rata berat hidup ternak,kg per ekor,kabupaten/kota,Pencacahan Lengkap Pemotongan Ternak Bulanan Indonesia,terbuka,5b37e95b-8e91-a379-413e-c20c5b5570f0
+Rata-rata ekuitas,Miliar Rupiah,Nasional,,terbatas,12e957f2-80b8-267a-7fc4-c0c60579776f
+Rata-Rata Harga Beras di Penggilingan,Rupiah/kg,Nasional,Survei Harga Produsen Beras di Penggilingan,terbuka,029ddc33-88fc-9c9d-3070-1f0017f129ad
+Rata-rata harga beras di tingkat perdagangan besar (grosir) Indonesia,Rupiah per kg,Nasional,Survei Harga Perdagangan Besar di Indonesia,terbuka,ecb26ff3-904b-6422-78aa-673f12268c5f
+Rata-rata Harga Gabah,Rupiah/kg,Nasional,Survei Harga Produsen Gabah,terbuka,f66c88fe-0b48-f1b9-8249-4994e16ac74c
+Rata-Rata Harga Konsumen/Eceran,Rupiah,"Kabupaten/Kota, Provinsi, atau Nasional/Indonesia",Survei Harga Konsumen di Indonesia,terbuka,5b9b082f-52ad-daca-77b1-667ea385ee7b
+Rata-rata jam kerja per hari industri pengolahan mikro dan kecil,Jam,Provinsi,Survei Industri Mikro Dan Kecil Tahunan di Indonesia,terbuka,70e79f34-f898-d7f8-3770-d2b7eecf4359
+Rata-rata lama kunjungan wisatawan,Malam,Nasional,Passenger Exit Survey,terbuka,14c07f54-e7b7-05d7-c17f-33691df7a4d4
+Rata-rata Lama Kunjungan Wisatawan,malam,Nasional,Kompilasi Data Statistik Wisatawan Mancanegara,terbuka,d0ca23fd-99d1-84ab-a55f-7b70e3fdef14
+Rata-Rata Lama Perjalanan Wisatawan,malam,Nasional,Survei Wisatawan Nusantara,terbuka,7cc5eaf8-7633-7cb1-3f27-2388b1f83ab6
+Rata-rata Lama Sekolah (RLS),tahun,"nasional, provinsi, kabupaten/kota",Kompilasi Data Statistik Indeks Pembangunan Manusia,terbuka,3d64e8c7-1359-9782-8a6c-562c04c5bd87
+Rata-rata masa tunggu lulusan pendidikan tinggi mendapatkan pekerjaan,Bulan,Provinsi,Survei Angkatan Kerja Nasional,terbuka,93680591-21e3-c6ee-a6e0-d1358da50020
+Rata-Rata Pendapatan Perusahaan,Miliar Rupiah,Nasional,,terbatas,8e6e2051-a96d-f90a-0663-f0ddf2fec80b
+Rata-Rata Pendapatan Petani Skala Kecil,rupiah,Provinsi,Survei Ekonomi Pertanian (SEP) 2024,terbuka,9b966c59-bbff-b9d3-73ad-9bdc811d2301
+Rata-rata pengeluaran kunjungan wisatawan,"Rupiah, USD",Nasional,Passenger Exit Survey,terbuka,254ac091-0b5e-01a1-a40e-7876f9f299ef
+Rata-rata pengeluaran perjalanan wisatawan,"Rupiah, USD","Nasional, Provinsi",Survei Wisatawan Nusantara,terbuka,7a014438-081b-44f0-a65c-3324f062180d
+Rata-Rata Pengeluaran Riil per Kapita Setahun yang Disesuaikan,ribu rupiah per kapita,"nasional, provinsi, kabupaten/kota",Kompilasi Data Statistik Indeks Pembangunan Manusia,terbuka,2cb43cd0-e22c-40ae-8f2b-f0c47ce36e0a
+Rata-Rata Pengeluaran Wisatawan Mancanegara,dolar Amerika Serikat,Nasional,Survei Pengeluaran Wisatawan Mancanegara Nasional/Passenger Exit Survey Nasional,terbuka,387b3174-cded-0ab8-0f9e-711ea2539f16
+rata-rata produksi karkas ternak yang dipotong,kg,provinsi,Pencacahan Lengkap Pemotongan Ternak Bulanan Indonesia,terbuka,31b0db06-82ab-f539-868b-1592dcfe0426
+Rata-rata Produksi Listrik Yang Dibangkitkan,MwH,Provinsi,Survei Captive Power di Indonesia,terbuka,725d3960-3f66-dba2-3e49-eae6b501ebc4
+Rata-rata SHU,Rupiah,Nasional,Survei Statistik Lembaga Keuangan,terbuka,379beeaf-9ab9-108d-deb1-edb5635cdc89
+Rata-rata tingkat kepentingan konsumen terhadap pelayanan,- (skala 10),Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,ffb04c78-a9c0-b105-c251-09af9abd2246
+Rata-rata tingkat kepentingan konsumen terhadap penerapan perilaku anti korupsi,-,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,9b1d6de3-0515-b363-080c-3b9f1d996c55
+Rata-rata tingkat kepuasan konsumen terhadap pelayanan,-,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,9f2cb2df-df91-2bb2-9848-0006eea453c0
+Rata-rata tingkat kepuasan konsumen terhadap penerapan perilaku anti korupsi,-,Kabupaten/kota,Survei Kebutuhan data (SKD),terbuka,fd590572-2cfa-a75c-2936-139da1107ea8
+Rata-Rata Upah Buruh/Karyawan/Pegawai,Rupiah,Kabupaten/Kota,Survei Angkatan Kerja Nasional,terbuka,267403cd-6944-1a02-883b-e1a105bc86e4
+Rata-Rata Upah pada Jenis Pekerjaan,Rupiah,Provinsi,Survei Angkatan Kerja Nasional,terbuka,38890eae-3829-53ce-6003-0968f61a0d14
+Rata-rata Volume Pupuk NPK Cair yang Digunakan oleh Perusahaan Pertanian Berbadan Hukum,Liter,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,3aa6284d-dbd3-236f-5a21-14a4e0b8eefd
+Rata-rata Volume Pupuk NPK Padat yang Digunakan oleh Perusahaan Pertanian Berbadan Hukum,Kg,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,3c40ff95-873c-46c5-f79a-661fcbc54e59
+Recent Net Migration Rate (Angka Migrasi Neto Risen),-,"Nasional, Provinsi",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,28c44be1-6d49-b7dd-ff02-49b2c227fa05
+Relative Standard Error/RSE,Persen,Kabupaten/Kota,Long Form Sensus Penduduk 2020,terbuka,c174be3e-a424-9758-7c03-5ad91fc92381
+Return on Assets (ROA),persen,Nasional,,terbatas,184cb748-5a78-fd82-fe84-09c3fcda53c6
+Return On Assets Perusahaan,Persen,Nasional,Survei Statistik Keuangan Badan Usaha Milik Daerah (BUMD),terbuka,8954baee-56c9-b603-c98a-4402f4e93e5b
+Return On Equity Perusahaan,Persen,Nasional,Survei Statistik Keuangan Badan Usaha Milik Daerah (BUMD),terbuka,d6fb96d7-9105-0da0-2933-b018b2d5e2be
+Shannon Diversity Index,-,nasional,,terbatas,d2d77a99-13f2-b7e5-ac47-847c7af2bc4b
+Share dari Pekerja yang Mendapat Upah di Sektor Nonpertanian,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,d0804c41-0ec3-17bf-654d-de2c88256e86
+Skor dimensi fisik,-,Sumatera dan Sulawesi,Survei Pasar 2023,terbuka,64bbdd7e-edf3-49f6-0d7c-dd4c4879b5b4
+Species Evenness,-,nasional,,terbatas,827ba70d-b368-e6b5-85d1-2674dc3cdd5a
+Sumber Pertumbuhan (c-to-c) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,04da84ca-3dde-27bf-b28c-7d548094c4c4
+Sumber Pertumbuhan (q-to-q) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,904dd1e8-1736-411e-d41f-c4d08a97cb95
+Sumber Pertumbuhan (q-to-q) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,fcab7bbe-e0f7-6879-9d99-a1c6c5d15ee5
+Sumber Pertumbuhan (y-on-y) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan Produk Domestik Indonesia Bruto Indonesia Triwulanan,terbuka,93cd04ac-1626-fd4d-ba75-4868ac6fe933
+Sumber Pertumbuhan (y-on-y) Produk Domestik Bruto Triwulanan,Persen,Nasional,Kompilasi Data Penyusunan PDB Indonesia Triwulanan,terbuka,3aa887d9-c9ae-592b-45ae-6050218c491d
+Sumber Pertumbuhan Ekonomi (Ekspor Impor),Persen,Nasional,Kompilasi Data Penyusunan Komponen Ekspor Impor Luar Negeri pada PDB Indonesia menurut Pengeluaran,terbuka,693de7d5-b61b-0f39-3948-2fb2ae3bc2e2
+Surplus usaha,Juta Rupiah,Nasional,,terbatas,dce527af-06a9-8c36-3982-61aa1af1fc05
+"Surplus Usaha, Bruto (B2g)",Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,c5ca2736-31f0-594b-9ea4-6245c85175df
+Tabungan,Juta Rupiah,Nasional,,terbatas,d607c21d-656c-49d3-a7b5-9b8b01a3811f
+Tabungan Bruto,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,ee8444a5-182b-6e4b-dcfe-4d786b1ab5c6
+Tabungan Bruto (B8g),Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,053e2157-d0d9-833a-83e5-3baeaeed8e3a
+Terlaksananya sensus penduduk dan perumahan,-,Nasional,Kompilasi Data Indikator Tujuan Pembangunan Berkelanjutan (Sustainable Development Goals) Indonesia,terbuka,8194e9cb-29db-4214-3b3d-cc4011f9e776
+Tingkat Kemandirian Pemerintah Desa/nagari,Persen,Kabupaten/Kota,Survei Statistik Keuangan Pemerintah Desa,terbuka,d80e4248-9591-baa5-f854-1faf6ec1ef6f
+Tingkat Kemandirian Pemerintah Kab/Kota,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Kabupaten/Kota,terbuka,0b2912b3-07d2-82a0-524f-d8ad74add952
+Tingkat Kemandirian Pemerintah Provinsi,Persen,provinsi,Kompilasi Data Statistik Keuangan Pemerintah Provinsi,terbuka,dabecdb4-d6ec-c8b9-5145-5dd15ffab119
+"Tingkat Kepentingan, Tingkat Kepuasan, Tingkat Kesesuaian, dan Gap Pelayanan Menurut Wilayah PST dan Atribut Pelayanan",Persen,Kabupaten/Kota,,terbatas,3887b872-45fb-baba-e0c1-312e6702e899
+Tingkat Partisipasi Angkatan Kerja (TPAK),persen,PROVINSI,Survei Angkatan Kerja Nasional Februari 2024,terbuka,a4202984-a8b4-fe9c-e757-46e15bf394df
+Tingkat Partisipasi Angkatan Kerja (TPAK),persen,Kabupaten/Kota,Survei Angkatan Kerja Nasional,terbuka,11d644a1-6b4f-83b2-ec55-a02201980ffa
+Tingkat Partisipasi Angkatan Kerja (TPAK),persen,Kabupaten/kota,Survei Angkatan Kerja Nasional Agustus,terbuka,5f8a3fb0-6536-f7be-fd11-12198f644890
+Tingkat Partisipasi Angkatan Kerja Perempuan,Persen,Kabupaten/Kota,Survei Angkatan Kerja Nasional,terbuka,26bb13c5-424a-02ed-fdff-0f657995ef50
+Tingkat Pengangguran Terbuka,persen,kabupaten/kota,Survei Angkatan Kerja Nasional,terbuka,619f5131-dfed-87b0-f135-e8898d62622c
+Tingkat Pengangguran Terbuka,persen,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,86e8ecc7-8553-a5e6-075d-d0b64f29777a
+Tingkat Pengangguran Terbuka,persen,Kabupaten/Kota,Survei Angkatan Kerja Nasional Agustus,terbuka,c2b54c8b-d3ce-584a-9e24-a17fbd566429
+Tingkat Pengangguran Terbuka (TPT) Menurut Tingkat Pendidikan,Persen,"Nasional, provinsi",Survei Angkatan Kerja Nasional,terbuka,789965cc-e5ec-2770-f286-860b5dc929a4
+Tingkat Pengangguran Terbuka (TPT) Usia Muda,Persen,Provinsi,Survei Angkatan Kerja Nasional,terbuka,1458b366-53e7-76c8-d8c1-756be83edbfd
+Tingkat Penghunian Kamar (TPK),persen,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,ba952016-0c92-dc29-4632-ddc2edd3f0ab
+Tingkat Penghunian Tempat Tidur Hotel,-,Provinsi,Survei Perusahaan/Usaha Jasa Akomodasi Bulanan (VHTS),terbuka,7e3ce96b-6858-20ee-ec17-ec0787b69987
+Tingkat Penyelesaian Pendidikan Jenjang SD/Sederajat,persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,44ebf391-1af0-d057-2148-437e8741acb0
+Tingkat Penyelesaian Pendidikan Jenjang SMA/Sederajat,persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,aae14d9f-a22f-10d5-96a4-4a346e80f747
+Tingkat Penyelesaian Pendidikan Jenjang SMP/Sederajat,persen,Provinsi,Survei Sosial Ekonomi Nasional KOR Dan KP,terbuka,cb945ac9-ea2a-41b7-dd1b-5bcac623f63f
+Tingkat Penyerapan Belanja,Persen,Kabupaten/Kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,c96a3a40-faf7-d4cd-d289-0fe8b547e765
+Tingkat Penyerapan Pendapatan,Persen,Kabupaten/kota,Kompilasi Data Statistik Keuangan Pemerintah Daerah di Indonesia,terbuka,f0126aae-583c-3080-7b61-42126c251bc2
+Tingkat Setengah Penganggur,persen,"nasional, provinsi",Survei Angkatan Kerja Nasional,terbuka,0d848f24-d80e-52be-25f2-a7ae40dfcc9a
+Tingkat Setengah Penganggur,persen,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,79826ec5-2b2c-e08c-859b-c86fe24036ee
+Tingkat Setengah Penganggur,persen,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,9a130ec2-a9a5-7c70-20c9-1bb2677703a5
+Total Aset/Kewajiban Finansial,Triliun Rupiah,Nasional,Kompilasi Data Neraca Institusi Terintegrasi Indonesia,terbuka,cc5c4730-da7a-6e4d-d5c8-a8f38273fb5c
+Total Belanja Modal Perlindungan Lingkungan,Juta Rupiah,Nasional,,terbatas,567c7c35-77f8-9b3a-c254-b253519b2a7a
+Total Berat Bersih Ekspor,Kilogram,Nasional dan provinsi,Pendataan Perdagangan Internasional Di Lintas Batas Laut Republik Indonesia,terbuka,845ce3cf-8615-41c7-1236-7630af7ca3ba
+Total Berat Bersih Ekspor,Kilogram,Nasional dan provinsi,Kompilasi Data Statistik Ekspor di Indonesia,terbuka,138258ff-34c4-2591-8717-d707509c3257
+Total Berat Bersih Impor,Kilogram,Nasional dan provinsi,Kompilasi Produk Administrasi Data Statistik Impor,terbuka,6f85e6c2-726c-ba41-b83f-b3801ed25cca
+Total Nilai Ekspor,USD,Nasional dan Provinsi,Pendataan Perdagangan Internasional Di Lintas Batas Laut Republik Indonesia,terbuka,4dc58484-80a5-21b2-a46f-5bc9057b1bd0
+Total Nilai Ekspor,USD,Nasional dan Provinsi,Kompilasi Data Statistik Ekspor di Indonesia,terbuka,6a3f2fa9-8490-5183-7f02-9527b8fc7d3b
+Total Nilai Impor,USD,Nasional dan provinsi,Kompilasi Produk Administrasi Data Statistik Impor,terbuka,6c9caf59-8032-0df2-f0a8-7f4c99b856cb
+Total Penerimaan Perusahaan Budidaya Ikan berbadan hukum,Juta rupiah,Nasional,Pencacahan Lengkap Perusahaan Budidaya Ikan,terbuka,d79ea3a5-846c-4f8c-9633-91d10fe61e26
+Total Penerimaan Perusahaan Budidaya Ikan berbadan hukum,Juta Rupiah,Nasional,,terbatas,f16906de-9b96-28ed-ce8a-d1728d2e77e9
+Total penerimaan perusahaan penangkapan Ikan berbadan Hukum,Juta Rupiah,Nasional,,terbatas,a98b3e98-c51f-bab9-bf75-d5fa32225167
+Total penerimaan perusahaan penangkapan Ikan berbadan Hukum,Juta rupiah,Nasional,Pencacahan Lengkap Perusahaan Penangkapan Ikan,terbuka,2fb8b3e8-ae55-18e0-3bd6-213f9f5f0fe3
+Total Pengeluaran Lainnya,rupiah,Provinsi,Survei Tahunan Perusahaan Industri Manufaktur di Indonesia,terbuka,f4752161-98e1-d644-f851-2db3928fdff6
+Total Pengeluaran Perusahaan Budidaya Ikan berbadan hukum,Juta Rupiah,Nasional,,terbatas,4aaaaf11-b960-fb1a-633f-ade094432acf
+Total Pengeluaran Perusahaan Budidaya Ikan berbadan hukum,Juta Rupiah,Nasional,Pencacahan Lengkap Perusahaan Budidaya Ikan,terbuka,74e3038a-4f8d-2b9a-b899-7040d9db65d2
+Total Pengeluaran Usaha,rupiah,"Nasional, Provinsi",Pencacahan Lengkap Perusahaan/Usaha Jasa Akomodasi Indonesia (VHTL),terbuka,e781ad69-9798-5525-0b5c-6af8a8eb17b5
+Tourism Direct Gross domestik Product (TDGDP),MIliar Rupiah,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,3015794d-5059-635d-4c17-5fcb8ab7e9f6
+Tourism Direct Gross Value Added (TDGVA),Miliar Rupiah,Nasional,Kompilasi Data Penyusunan Neraca Satelit Pariwisata Nasional/Tourism Satellite Account (TSA),terbuka,f4ef7e77-4985-a3d8-9d44-22a408788f30
+Transfer Berjalan ke Luar Negeri,Triliun Rupiah,Nasional,Kompilasi Data Sistem Neraca Sosial Ekonomi Indonesia,terbuka,efe25e2d-dad9-d75b-e1fc-573b50d0fc53
+Umur Harapan Hidup saat Lahir (UHH),tahun,"nasional, provinsi, kabupaten/kota",Kompilasi Data Statistik Indeks Pembangunan Manusia,terbuka,8b1bbf79-8172-a4d1-9a16-f4085ba50ef0
+Umur Harapan Hidup saat Lahir (UHH),Tahun,"Nasional, Provinsi, Kabupaten/Kota",Kompilasi Data Proyeksi Penduduk Hasil SP2020,terbuka,eef143c5-ab24-9bd3-980b-df1888dfc307
+Upah rata-rata per jam pekerja,Rupiah per jam kerja,Provinsi,Survei Angkatan Kerja Nasional Agustus,terbuka,327276f9-2f18-9b4b-381c-6c965d73d8a3
+Upah rata-rata per jam pekerja,Rupiah,Provinsi,Survei Angkatan Kerja Nasional,terbuka,9e970f4b-472b-6bb3-cafc-187408ff1943
+Upah rata-rata per jam pekerja,Rupiah per jam kerja,Provinsi,Survei Angkatan Kerja Nasional Februari 2024,terbuka,7919a5f9-a4dd-6788-7a40-4733c8fc927d
+Usaha Pertanian Perorangan di Wilayah Perkotaan,unit,Kabupaten/Kota,Sensus Pertanian 2023,terbuka,46ac40e6-2c08-dcf5-95a1-5d17497409b3
+Volume pembelian,kilogram,Provinsi,Survei Perdagangan 2022,terbuka,be850044-2f1d-a937-36a4-93c1c6f05069
+Volume pembelian barang dari luar provinsi,Ton,provinsi,Survei Perdagangan Barang Domestik,terbuka,accac273-d30f-b18e-16cc-143efcd161a4
+Volume penjualan,kilogram,Provinsi,,terbatas,b9286a6d-56dd-2b84-1825-448193810370
+Volume penjualan barang ke luar provinsi,Ton,Provinsi,Survei Perdagangan Barang Domestik,terbuka,b3d1f3b5-ce47-6721-030b-2e356e5558f5
+Volume Produksi ikan di Pendaratan Ikan Tradisional(PIT),Kuintal,Nasional,Pencacahan Lengkap Pendaratan Ikan Tradisional,terbuka,92418143-6cc1-e0af-6249-f00c067d898a
+Volume produksi jagung pipilan kering,Ton,Provinsi,Survei Ksa Jagung (pendataan Statistik Pertanian Tanaman Pangan Terintegrasi Dengan Metode Kerangka Sampel Area Komoditas Jagung),terbuka,c02c3b3d-2e70-1848-e4be-a8354a6de987
+"Volume Produksi Per Tenaga Kerja Menurut Kelas Usaha Tani Tanaman, Peternakan, Perikanan, Kehutanan",USD PPP per hari kerja,Provinsi,Sensus Pertanian 2023,terbuka,a73a6128-00ef-0457-59ab-1fc38d45ae27
+Volume Produksi Perikanan Laut Yang Dijual di TPI,Kuintal,Nasional,Pencacahan Lengkap Pelabuhan Perikanan dan Tempat Pelelangan Ikan,terbuka,09e3d6fd-8f15-e2b2-447a-4ee5296376ef

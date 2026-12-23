@@ -1,0 +1,1 @@
+{"request":"/v1/api/list/model/hs-code?type=1&keyword=0999&limit=100","status":200,"body":{"status":"OK","data-availability":"available","data":[{"page":1,"pages":0,"per_page":100,"count":0,"total":0},[]]}}

@@ -1,0 +1,50 @@
+[project]
+name = "acuandata-library"
+version = "0.1.0"
+description = "Optional search in BPS definitions, methodology and publications for AcuanData, built on LightRAG."
+readme = "README.md"
+# onnxruntime has no packages for Python 3.15 yet. uv fetches a fitting Python by itself.
+requires-python = ">=3.11,<3.15"
+license = "MIT"
+dependencies = [
+    "lightrag-hku==1.5.8",
+    "mcp>=2.4,<3",
+    "numpy>=2",
+    "onnxruntime>=1.23",
+    "pypdf>=6",
+    "tokenizers>=0.22,<1",
+    "typing-extensions>=4.12",
+]
+
+[project.scripts]
+acuandata-library = "acuandata_library.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.18", "pytest>=8.4", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+extend = "../../pyproject.toml"
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S603"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["lightrag.*", "onnxruntime.*", "tokenizers.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "-m", "not model"]
+markers = ["model: needs the 118 MB embedding model (run with -m model)"]

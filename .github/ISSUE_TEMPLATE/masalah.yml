@@ -1,0 +1,20 @@
+name: Tidak bisa dipasang atau tidak berjalan / Installation or other problem
+description: Galat, pemasangan yang gagal, atau perilaku yang tidak diharapkan / Errors, failed installation, unexpected behaviour
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Jangan menulis API key atau data pribadi. Periksa dulu tangkapan layar sebelum dilampirkan.
+        Do not include an API key or personal data. Check screenshots before attaching them.
+  - type: textarea
+    attributes: { label: Apa yang Anda lakukan dan apa yang terjadi / What you did and what happened }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Bunyi pesan galat / Text of the error }
+  - type: input
+    attributes: { label: Aplikasi dan versi / Application and version, placeholder: "Claude Desktop 1.2, AcuanData 0.1.0" }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Sistem operasi / Operating system, options: [Windows, macOS, Linux] }
+    validations: { required: true }

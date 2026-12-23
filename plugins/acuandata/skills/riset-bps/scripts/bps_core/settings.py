@@ -1,0 +1,70 @@
+"""Where the API key and the cache live."""
+
+from __future__ import annotations
+
+import os
+import re
+import sys
+from pathlib import Path
+
+from .errors import BpsError
+
+KEY_VARIABLE = "BPS_API_KEY"
+KEY_HELP = (
+    "Create a free key at https://webapi.bps.go.id/developer/ and give it to this program through the "
+    f"{KEY_VARIABLE} environment variable, the key field of the installed extension, or the file {{path}}. "
+    "Never paste a key into a chat."
+)
+
+
+def key_file() -> Path:
+    base = os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config"
+    return Path(base) / "acuandata" / "bps_api_key"
+
+
+def cache_dir() -> Path | None:
+    """Folder for cached responses, or None when caching is switched off."""
+    if os.environ.get("ACUANDATA_CACHE", "").lower() in {"off", "0", "false", "no"}:
+        return None
+    if os.environ.get("XDG_CACHE_HOME"):
+        base = Path(os.environ["XDG_CACHE_HOME"])
+    elif sys.platform == "win32":
+        base = Path(os.environ.get("LOCALAPPDATA") or Path.home())
+    else:
+        base = Path.home() / ".cache"
+    return base / "acuandata"
+
+
+def load_key() -> str:
+    """Return the API key from the environment, then from the private key file."""
+    key = os.environ.get(KEY_VARIABLE, "").strip()
+    # A host that has no value for a setting may pass the placeholder through unchanged.
+    if key.startswith("${"):
+        key = ""
+    path = key_file()
+    if not key and path.is_file():
+        key = path.read_text(encoding="utf-8").strip()
+    if not key:
+        raise BpsError("auth", "No BPS API key is configured.", KEY_HELP.format(path=path))
+    return _checked(key)
+
+
+def save_key(key: str) -> Path:
+    """Write the key to the private key file, readable only by its owner."""
+    path = key_file()
+    key = _checked(key.strip())
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.unlink(missing_ok=True)
+    with os.fdopen(os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as file:
+        file.write(key + "\n")
+    return path
+
+
+def _checked(key: str) -> str:
+    if not re.fullmatch(r"[A-Za-z0-9]+", key):
+        raise BpsError(
+            "auth",
+            "The BPS API key contains characters that BPS keys do not have.",
+            "Copy the key again from https://webapi.bps.go.id/developer/ without quotes or spaces.",
+        )
+    return key

@@ -1,0 +1,40 @@
+# Development tools only. The product is plugins/acuandata, which needs no packages. The official MCP SDK is here
+# to test the server with an independent client.
+[project]
+name = "acuandata-dev"
+version = "0"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["mcp>=2.4,<3", "mypy>=1.18", "pytest>=8.4", "ruff>=0.14"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+src = ["plugins/acuandata", "plugins/acuandata/skills/riset-bps/scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "S", "PTH", "C4", "RET"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S607"]
+"packaging/**" = ["S607"]
+# These annotations are read at runtime on Python 3.9.
+"**/bps_core/models.py" = ["UP006", "UP007", "UP035", "UP045"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "plugins/acuandata:plugins/acuandata/skills/riset-bps/scripts:tests"
+explicit_package_bases = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "-m", "not live"]
+pythonpath = ["plugins/acuandata", "plugins/acuandata/skills/riset-bps/scripts"]
+markers = ["live: calls the real BPS WebAPI and needs an API key (run with -m live)"]

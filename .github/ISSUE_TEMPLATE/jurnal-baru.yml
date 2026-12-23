@@ -1,0 +1,14 @@
+name: Usulan jurnal atau kampus / Suggest a journal or campus
+description: Menambah acuan penulisan, atau memperbaiki yang sudah berubah / Add writing rules, or correct outdated ones
+labels: [journal]
+body:
+  - type: input
+    attributes: { label: Nama jurnal atau kampus / Name of the journal or campus }
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: Tautan resmi / Official links
+      description: Panduan penulis, template, kebijakan AI / Author guidelines, template, rules on AI
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Yang perlu diperhatikan / What matters most }

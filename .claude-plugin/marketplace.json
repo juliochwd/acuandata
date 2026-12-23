@@ -1,0 +1,12 @@
+{
+  "name": "acuandata",
+  "owner": { "name": "juliochwd", "url": "https://github.com/juliochwd" },
+  "description": "AcuanData: official Indonesian statistics from the BPS WebAPI for research. Unofficial.",
+  "plugins": [
+    {
+      "name": "acuandata",
+      "source": "./plugins/acuandata",
+      "category": "research"
+    }
+  ]
+}

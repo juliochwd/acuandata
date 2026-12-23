@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+*.key
+bps_api_key
+
+# Third-party and personal documents (copyright of their owners)
+Template_Jurnal_JSTAR*.docx
+
+# Working notes that name individual published articles; their lessons are in the skill
+research/
+
+# Material for the directory submission, prepared outside this repository
+pengajuan/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Packages built from this repository
+*.mcpb
+*.zip
+
+# Reports of `claude plugin eval`
+plugins/acuandata/evals/results/
+
+# Operating system and local tools
+.DS_Store
+.claude/

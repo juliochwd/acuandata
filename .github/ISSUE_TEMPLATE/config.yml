@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Celah keamanan atau API key bocor / Security problem or leaked key
+    url: https://github.com/juliochwd/acuandata/blob/main/SECURITY.md
+    about: Jangan ditulis di laporan terbuka / Do not report it in a public issue
+  - name: Pertanyaan tentang data BPS / Questions about BPS data
+    url: https://www.bps.go.id
+    about: Proyek ini bukan layanan resmi BPS. Tanyakan isi data ke BPS / This project is not run by BPS

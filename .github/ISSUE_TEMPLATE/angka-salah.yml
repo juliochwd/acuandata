@@ -1,0 +1,20 @@
+name: Angka, satuan, periode, atau sitasi salah / Wrong figure or citation
+description: Laporan terpenting untuk proyek ini / The most important kind of report
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: Jangan menulis API key atau data pribadi. / Do not include an API key or personal data.
+  - type: textarea
+    attributes: { label: Pertanyaan yang diajukan / Question asked }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Ref tabel / Table ref, placeholder: "var:3500:497" }
+  - type: textarea
+    attributes: { label: Hasil yang didapat / Result }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Angka yang benar dan halaman BPS yang menunjukkannya / Right figure and the BPS page showing it }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Aplikasi dan versi / Application and version, placeholder: "Claude Code 2.1, AcuanData 0.1.0" }
