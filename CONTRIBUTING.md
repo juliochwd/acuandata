@@ -42,14 +42,19 @@ recordings before you commit them. `uv run pytest -m live` compares a few known 
 ## Evaluation cases
 
 `plugins/acuandata/evals` holds a few cases for `claude plugin eval`: a figure with its source, a figure that does not exist,
-a paragraph with mistakes, and two questions for which the skill must stay silent. The first two need the real server and your key.
-Each run uses your own Claude account, so start with one case and one run:
+a paragraph with mistakes, and two questions for which the skill must stay silent. They need no API key and no connection to
+BPS: the tools answer from recordings in `evals/mocks`, or in the `mocks` folder of a case. Each run uses your own Claude
+account, so start with one case and one run:
 
 ```bash
-claude plugin eval plugins/acuandata --case poverty-rate-with-source --runs 1 --ablation none --mocks off --allow-tools "mcp__plugin_acuandata_acuandata__*" --no-publish
+claude plugin eval plugins/acuandata --case poverty-rate-with-source --runs 1 --ablation none --no-publish
 ```
 
-Reports go to `evals/results/`, which Git ignores.
+Reports go to `evals/results/`, which Git ignores. Do not add `--mocks off`: an evaluation passes no API key to the server, so
+every question to BPS would fail.
+
+`tests/test_evals.py` holds the arguments of each recorded answer and checks that the server still gives exactly that answer.
+After a change to a tool or its text, renew the recordings with `uv run pytest --record tests/test_evals.py`.
 
 ## Where things belong
 

@@ -1,0 +1,524 @@
+{
+ "tools": [
+  {
+   "name": "bps_search",
+   "title": "Search BPS",
+   "description": "Find BPS tables, publications, press releases or news by keyword.\n\nResults carry the ref that the other tools take. National tables often list all provinces, and a province website lists its regencies, so figures for one region can sit on either level.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "Indonesian keywords, e.g. penduduk miskin.",
+      "minLength": 2
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "table",
+       "publication",
+       "press_release",
+       "news"
+      ],
+      "description": "Material to search.",
+      "default": "table"
+     },
+     "region": {
+      "type": "string",
+      "description": "Whose website: Indonesia, a region name or code, or 'all'.",
+      "default": "Indonesia"
+     },
+     "released_from": {
+      "type": "string",
+      "description": "Earliest release date, YYYY-MM-DD.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "released_to": {
+      "type": "string",
+      "description": "Latest release date, YYYY-MM-DD.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "page": {
+      "type": "integer",
+      "description": "Page number.",
+      "minimum": 1,
+      "default": 1
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Search BPS",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_browse",
+   "title": "Browse BPS topics",
+   "description": "List what BPS offers on a topic, for when keywords find nothing or an overview is wanted.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "topic": {
+      "type": "string",
+      "enum": [
+       "subjects",
+       "tables",
+       "yearbook",
+       "indicators",
+       "census",
+       "sdgs",
+       "publications",
+       "press_releases",
+       "news",
+       "infographics"
+      ],
+      "description": "subjects: list of subjects with ids. tables: tables of a region, with their years. yearbook: tables of Daerah Dalam Angka. indicators: newest headline values of Indonesia or a province. census: population and agricultural censuses. sdgs: Sustainable Development Goals datasets."
+     },
+     "region": {
+      "type": "string",
+      "description": "Indonesia, a province, regency or city name, or a four-digit BPS code, e.g. 3578.",
+      "default": "Indonesia"
+     },
+     "within": {
+      "type": "string",
+      "description": "Narrows the topic. tables: a subject id or title. yearbook, publications, press_releases, news, infographics: words in the title. census: a census id such as sp2020. sdgs: a goal number or words."
+     },
+     "year": {
+      "type": "integer",
+      "description": "Release year of publications and press releases."
+     },
+     "page": {
+      "type": "integer",
+      "description": "Page number.",
+      "minimum": 1,
+      "default": 1
+     }
+    },
+    "required": [
+     "topic"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Browse BPS topics",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_lookup",
+   "title": "Look up BPS codes",
+   "description": "Find region codes, HS codes of traded goods, ports, partner countries, and the meaning of indicators.\n\nCodes are spelled as BPS does. A concept gives the ref of a note with definition, formula, unit, changes of method and common mistakes; open it with bps_get_document.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "region",
+       "hs",
+       "port",
+       "country",
+       "concept"
+      ],
+      "description": "Kind of code, or concept for notes on what an indicator means."
+     },
+     "text": {
+      "type": "string",
+      "description": "Name, part of a name, or code. For a concept, the term BPS uses.",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "kind",
+     "text"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Look up BPS codes",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_describe",
+   "title": "Describe a BPS table",
+   "description": "Show what a table contains before its figures are used.\n\nReturns the available years, row and category labels, columns with units and definitions, BPS notes, and warnings about base years, boundary changes, methods and preliminary figures.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "string",
+      "description": "Ref from a search or browse result, e.g. var:3500:497, or a bps.go.id table address."
+     },
+     "language": {
+      "type": "string",
+      "enum": [
+       "id",
+       "en"
+      ],
+      "description": "Language of labels. Indonesian is more complete.",
+      "default": "id"
+     }
+    },
+    "required": [
+     "ref"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Describe a BPS table",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_get_data",
+   "title": "Get BPS figures",
+   "description": "Read figures of a dynamic, static, yearbook, census or SDGs table, exactly as published.\n\nA null cell has no published value; flags explain the marks of BPS, and empty lists whole periods without figures. Nothing is estimated or filled in. A cut-off list is no ranking: for the highest or lowest use sort, with level where regions are compared.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "string",
+      "description": "Ref from a search or browse result, e.g. var:3500:497, or a bps.go.id table address."
+     },
+     "start_year": {
+      "type": "integer",
+      "description": "First year. Without years only the latest year is returned.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "end_year": {
+      "type": "integer",
+      "description": "Last year. Defaults to the latest year when start_year is given.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Row labels or codes to keep, e.g. region names. Whole words of a label match too, with a warning."
+     },
+     "categories": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Categories to keep. In yearbook tables these are the columns, in census data also the indicators."
+     },
+     "periods": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Periods within the year to keep, e.g. Maret, Triwulan I or Tahunan."
+     },
+     "area": {
+      "type": "string",
+      "description": "Only for census data: area whose own and next-level figures are returned."
+     },
+     "level": {
+      "type": "string",
+      "enum": [
+       "province",
+       "regency_or_city",
+       "regency",
+       "city",
+       "district"
+      ],
+      "description": "Keep only regions of this level. Needed where a table mixes provinces with regencies and cities."
+     },
+     "sort": {
+      "type": "string",
+      "enum": [
+       "highest",
+       "lowest"
+      ],
+      "description": "Rank all rows by their figure before limit cuts the list, for questions about the highest or lowest. Totals are left out. The rows may differ in one thing only, so choose one year, category and period."
+     },
+     "language": {
+      "type": "string",
+      "enum": [
+       "id",
+       "en"
+      ],
+      "description": "Language of labels. Indonesian is more complete.",
+      "default": "id"
+     },
+     "offset": {
+      "type": "integer",
+      "description": "Rows to skip.",
+      "minimum": 0,
+      "default": 0
+     },
+     "limit": {
+      "type": "integer",
+      "description": "Rows to return.",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 200
+     }
+    },
+    "required": [
+     "ref"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Get BPS figures",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_get_trade",
+   "title": "Get export and import figures",
+   "description": "Read foreign trade of Indonesia by HS code, in US dollar and kilogram, for recent years only.\n\nBPS returns one record per port and country. This tool adds them up per year and group and says how many records went into each figure, the largest value first within a year. A port is where goods left or entered, not where they are made.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "flow": {
+      "type": "string",
+      "enum": [
+       "export",
+       "import"
+      ],
+      "description": "Direction of trade."
+     },
+     "hs_codes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Two-digit chapters such as 09, or longer codes such as 0901 or 09011120.",
+      "minItems": 1,
+      "maxItems": 20
+     },
+     "start_year": {
+      "type": "integer",
+      "description": "First year. Without years only the latest year is returned.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "end_year": {
+      "type": "integer",
+      "description": "Last year. Defaults to the latest year when start_year is given.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "frequency": {
+      "type": "string",
+      "enum": [
+       "annual",
+       "monthly"
+      ],
+      "description": "Detail of the records.",
+      "default": "annual"
+     },
+     "group_by": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "hs",
+        "month",
+        "country",
+        "port"
+       ]
+      },
+      "description": "Split the yearly totals. month needs monthly frequency."
+     },
+     "countries": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Only these partner countries, by their Indonesian names, e.g. Korea Selatan."
+     },
+     "ports": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Only these Indonesian ports, spelled as BPS does."
+     },
+     "offset": {
+      "type": "integer",
+      "description": "Rows to skip.",
+      "minimum": 0,
+      "default": 0
+     },
+     "limit": {
+      "type": "integer",
+      "description": "Rows to return.",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 200
+     }
+    },
+    "required": [
+     "flow",
+     "hs_codes"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Get export and import figures",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_get_document",
+   "title": "Open a BPS document",
+   "description": "Read the abstract, numbers and release date of a publication or press release, with a citation, also in RIS format under ris.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "string",
+      "description": "Ref of a publication, press release, news item or concept, e.g. brs:0000:65907."
+     },
+     "include_download_url": {
+      "type": "boolean",
+      "description": "Also return the temporary PDF link, for reading the document itself.",
+      "default": false
+     }
+    },
+    "required": [
+     "ref"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Open a BPS document",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  },
+  {
+   "name": "bps_save_dataset",
+   "title": "Save a BPS table to a file",
+   "description": "Write all figures of a table to new files: CSV for programs, an Excel workbook, a citation in RIS format for Mendeley, Zotero or EndNote, and a JSON record of the source.\n\nFor repeatable analyses, for tables too long to read here, and when someone wants a file or a citation to import. Existing files are not replaced.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "string",
+      "description": "Ref of a table, or the trade ref from the source of a trade result."
+     },
+     "file_name": {
+      "type": "string",
+      "description": "Name without folder or extension.",
+      "minLength": 1,
+      "maxLength": 100
+     },
+     "folder": {
+      "type": "string",
+      "description": "Full path of an ordinary folder inside the home folder. Default: AcuanData in the Documents folder."
+     },
+     "start_year": {
+      "type": "integer",
+      "description": "First year. Without years only the latest year is returned.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "end_year": {
+      "type": "integer",
+      "description": "Last year. Defaults to the latest year when start_year is given.",
+      "minimum": 1900,
+      "maximum": 2200
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Row labels or codes to keep, e.g. region names. Whole words of a label match too, with a warning."
+     },
+     "categories": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Categories to keep. In yearbook tables these are the columns, in census data also the indicators."
+     },
+     "periods": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Periods within the year to keep, e.g. Maret, Triwulan I or Tahunan."
+     },
+     "area": {
+      "type": "string",
+      "description": "Only for census data: area whose own and next-level figures are returned."
+     },
+     "level": {
+      "type": "string",
+      "enum": [
+       "province",
+       "regency_or_city",
+       "regency",
+       "city",
+       "district"
+      ],
+      "description": "Keep only regions of this level. Needed where a table mixes provinces with regencies and cities."
+     },
+     "sort": {
+      "type": "string",
+      "enum": [
+       "highest",
+       "lowest"
+      ],
+      "description": "Rank all rows by their figure before limit cuts the list, for questions about the highest or lowest. Totals are left out. The rows may differ in one thing only, so choose one year, category and period."
+     },
+     "language": {
+      "type": "string",
+      "enum": [
+       "id",
+       "en"
+      ],
+      "description": "Language of labels. Indonesian is more complete.",
+      "default": "id"
+     }
+    },
+    "required": [
+     "ref",
+     "file_name"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "title": "Save a BPS table to a file",
+    "readOnlyHint": false,
+    "destructiveHint": false,
+    "idempotentHint": false,
+    "openWorldHint": true
+   }
+  }
+ ]
+}
